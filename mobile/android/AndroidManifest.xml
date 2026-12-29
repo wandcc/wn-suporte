@@ -1,0 +1,134 @@
+<?xml version="1.0"?>
+<!-- Qt's template for Qt 6.8 with the permissions of the FluxDesk app.
+     androiddeployqt fills in the values named INSERT. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.github.fluxdeskk.FluxDesk"
+    android:installLocation="auto"
+    android:versionCode="-- %%INSERT_VERSION_CODE%% --"
+    android:versionName="-- %%INSERT_VERSION_NAME%% --">
+    <!-- Invitations, relays and direct connections. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Wi-Fi stays quick during a session, and a long touch vibrates. -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Microphone sharing, and the camera for programs on the computer that is
+         viewed. Android asks the first time each one is turned on. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Sharing this phone: a service that shows a notification for as long as
+         it lasts, and a code that others on the network can look for. The
+         microphone permission above also covers the sound of other apps. Android
+         asks the owner each time before the screen is shared. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true" />
+    <application
+        android:name="org.qtproject.qt.android.bindings.QtApplication"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="FluxDesk"
+        android:description="@string/about"
+        android:allowBackup="false">
+        <!-- Only started through the name below, see Main.java. There is only one of it: a second one, such as
+             for a link in a message, would make Qt start the whole app anew and end every session. -->
+        <activity
+            android:name=".Main"
+            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:windowSoftInputMode="adjustResize"
+            android:exported="false"
+            android:label="FluxDesk">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="-- %%INSERT_APP_LIB_NAME%% --" />
+            <meta-data
+                android:name="android.app.splash_screen_drawable"
+                android:resource="@drawable/splash" />
+            <!-- A shared phone answers while another app is in front. -->
+            <meta-data
+                android:name="android.app.background_running"
+                android:value="true" />
+            <meta-data
+                android:name="android.app.arguments"
+                android:value="-- %%INSERT_APP_ARGUMENTS%% --" />
+        </activity>
+        <!-- The name that versions up to 1.0.1 had, so that icons on the home screen
+             stay. Qt reads its settings under the name that was started. -->
+        <activity-alias
+            android:name="org.qtproject.qt.android.bindings.QtActivity"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:label="FluxDesk">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- flux:// invitations open in the app. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="flux" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="-- %%INSERT_APP_LIB_NAME%% --" />
+            <meta-data
+                android:name="android.app.splash_screen_drawable"
+                android:resource="@drawable/splash" />
+            <!-- A shared phone answers while another app is in front. -->
+            <meta-data
+                android:name="android.app.background_running"
+                android:value="true" />
+            <meta-data
+                android:name="android.app.arguments"
+                android:value="-- %%INSERT_APP_ARGUMENTS%% --" />
+        </activity-alias>
+        <!-- Asks the owner before each time the screen is shared. -->
+        <activity
+            android:name=".Question"
+            android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation|density"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <service
+            android:name=".Sharing"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+        <!-- Lets those who were let in tap and type. Off until the owner turns
+             it on in Android's settings. -->
+        <service
+            android:name=".Control"
+            android:exported="false"
+            android:label="FluxDesk"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/control" />
+        </service>
+        <!-- Pictures from the other computer in this phone's clipboard. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.qtprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/qtprovider_paths" />
+        </provider>
+    </application>
+</manifest>
