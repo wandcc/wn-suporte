@@ -1,0 +1,3981 @@
+Đang hỏi tại %1
+Phải có người ở đó cho phép.
+Đang tìm %1
+Việc này mất vài giây.
+Không kết nối được với %1
+Không lưu được máy tính này. Hãy kiểm tra dung lượng trống của thiết bị này.
+Giờ hãy chọn Cho phép trên máy tính kia
+Máy đó cũng hiển thị số này. Nếu khác, hãy chọn Hủy.
+Đang kết nối với %1
+Tailscale bảo đảm cho thiết bị này.
+Nhập mã mà máy đó đang hiện.
+Nhập mật khẩu của máy đó.
+Kết nối với %1
+Nhập mật khẩu cố định của máy đó, hoặc mã mà nó đang hiện.
+Nhập mật khẩu cố định của máy đó. Có người đã đặt nó ở bên đó trong Cài đặt, Truy cập.
+Mã
+Mật khẩu hoặc mã
+Mật khẩu
+Mã từ ứng dụng xác thực
+Sáu chữ số từ ứng dụng xác thực
+Lần sau kết nối không cần mật khẩu
+Máy tính đó ghi nhớ thiết bị này, không phải mật khẩu. Có thể hủy điều đó trong phần cài đặt của máy đó.
+Kết nối
+Hỏi người ở đó
+Đang kiểm tra mật khẩu…
+Mật khẩu không đúng. Có phân biệt chữ hoa, chữ thường.
+Mật khẩu đúng nhưng mã không đúng. Mỗi mã dùng được một lần, trong khoảng 30 giây.
+Có người tại %1 đã từ chối.
+%1 chưa nhận thêm yêu cầu sớm như vậy.
+Nhập sai mật khẩu của %1 quá nhiều lần.
+Hãy thử lại sau một phút.
+Hãy thử lại sau %1 phút.
+Không tìm thấy máy tính nào tên %1. Hãy kiểm tra tên, hoặc nhập địa chỉ của nó.
+%1 ở trên internet. Địa chỉ chỉ dùng được trong mạng của bạn, trên Tailscale và qua VPN khác. Với mọi trường hợp khác, hãy dùng mã.
+%1 ở trên Tailscale, nhưng thiết bị này chưa kết nối Tailscale.
+%1 không trả lời. Máy tính đó phải đang bật, có FluxDesk đang mở hoặc đã bật truy cập trước khi đăng nhập. Ở bên đó, Cài đặt, Truy cập, Kết nối bằng địa chỉ phải được bật, và FluxDesk phải mới bằng bản ở đây.
+Thứ trả lời tại %1 không phải là FluxDesk.
+%1 không cho ai vào bằng địa chỉ. Ở bên đó, hãy chọn Hiện mã, hoặc đặt mật khẩu trong Cài đặt, Truy cập.
+%1 hiện không nhận thêm ai được.
+%1 đã ngừng trả lời. Hãy thử lại.
+Thử lại
+Bạn: 
+Máy tính kia: 
+Chưa có tin nhắn nào. Tin nhắn chỉ được giữ trong lúc còn kết nối.
+Bảng nhớ tạm, tệp, tin nhắn
+Trong suốt thời gian kết nối này.
+Bảng nhớ tạm
+Chia sẻ bảng nhớ tạm
+Tệp
+Gửi tệp
+Tệp từ máy tính kia được lưu vào Tải xuống > FluxDesk
+Dừng
+Tin nhắn
+Đã sao chép
+Tin nhắn gửi đến máy tính kia
+Tin nhắn
+Gửi
+Tệp đã nằm trên máy tính kia.
+Máy tính kia không còn cho phép ghi hình.
+Truyền tệp
+Gửi tệp…
+Gửi thêm tệp
+Gửi tệp đến máy tính kia
+Đang đọc %1%2
+Không đủ chỗ cho một bản sao của %1.
+Không đọc được %1. Chỉ gửi được tệp tối đa 1 GB.
+Không gửi được %1.
+Không đủ chỗ cho %1.
+Đang nhận %1 (%2)
+Tệp đã đến nơi nhưng không lưu được vào Tải xuống. Hãy kiểm tra dung lượng trống của thiết bị này.
+Đã lưu vào %1.
+Một tệp từ máy tính kia đang ở %1.
+Số tệp từ máy tính kia: %1, nằm trong %2.
+Người kia đã lấy lại quyền điều khiển, nên không có gì được tự động sao chép.
+Máy tính kia không tự động chia sẻ bảng nhớ tạm.
+Nội dung bạn sao chép chỉ ở lại trên thiết bị nơi bạn sao chép.
+Đang chờ máy tính kia.
+Nội dung bạn sao chép trên thiết bị này có thể dán trên thiết bị kia. Tránh sao chép mật khẩu và dữ liệu riêng tư.
+Văn bản từ máy tính kia đã có trong bảng nhớ tạm của bạn.
+Một hình ảnh từ máy tính kia đã có trong bảng nhớ tạm của bạn.
+Tệp đã sao chép vẫn nằm trên máy tính kia. Hãy gửi chúng từ công cụ phiên của máy đó.
+Nội dung được sao chép ở đó quá lớn so với bảng nhớ tạm dùng chung.
+Nội dung được sao chép ở đó được đánh dấu là riêng tư nên ở lại đó.
+Từ %1
+Dùng lần cuối: %1
+Đánh thức
+Đã gửi yêu cầu đánh thức đến %1. Có thể mất một phút máy mới trả lời.
+Đổi tên
+Bỏ khỏi mục yêu thích
+Thêm vào mục yêu thích
+Nhóm
+Nhãn
+Quên máy tính này
+Đổi tên %1
+Chỉ bạn thấy tên này.
+Chỉ bạn thấy tên này. Máy tính đó tự đặt tên là %1.
+Lưu
+Nhóm mới
+Mỗi nhóm có một phần riêng trong danh sách. Chỉ bạn nhìn thấy.
+Ví dụ: Văn phòng hoặc Gia đình
+Không có nhóm
+Nhãn mới
+Nhãn giúp tìm máy tính trong danh sách dài. Phân cách nhiều nhãn bằng dấu phẩy.
+Ví dụ: linux hoặc build
+Mỗi máy tính có thể có tối đa %1 nhãn.
+Quên %1?
+Bạn sẽ cần lời mời mới để kết nối lại với máy này.
+Để kết nối lại, hãy nhập địa chỉ của nó.
+Quên
+Giữ lại
+Không quên được máy này. Hãy kiểm tra dung lượng trống của thiết bị này.
+Yêu thích
+Nhãn: %1
+Kết nối với 
+Cần lời mời mới
+Tùy chọn khác cho %1
+Tìm theo tên, nhóm hoặc nhãn
+Không có máy tính nào của bạn khớp.
+Mục yêu thích
+Chỉ hiện mục yêu thích
+Chỉ hiện máy tính có nhãn %1
+Thêm %1
+Hiện tất cả nhãn
+Chưa có nhóm
+Máy tính khác
+Các máy tính khác
+Máy tính của bạn, trên thiết bị này
+Hãy kết nối một lần bằng lời mời từ một máy tính. Nếu máy đó cho phép thiết bị này lâu dài, nó sẽ hiện ở đây và mở chỉ bằng một lần chạm.
+Kết nối với máy tính
+Tải %1 cho máy tính của bạn
+Các thiết bị khác của bạn
+Đóng
+Máy tính
+Teams
+Cài đặt
+Kết nối với máy tính khác
+Bạn đã đăng nhập vào một nhóm
+Máy tính của nhóm nằm trong mục Teams. Những máy đã lưu trên thiết bị này sẽ hiện lại khi bạn đăng xuất.
+Trên mạng này
+Máy tính trên mạng này
+Các máy này cho phép người khác tìm thấy. Người ở đó quyết định bạn có được vào hay không.
+%1 giờ đã có danh sách máy tính của bạn. %2 đã cho thiết bị này vào.
+%1 đã rời khỏi danh sách thiết bị của bạn.
+%1 không còn là một trong các thiết bị của bạn. %2 đã đưa thiết bị này ra.
+%1 không còn chia sẻ danh sách với thiết bị này.
+Thiết bị này giờ kết nối được với %1. %2 đã đưa nó vào đó.
+Một thiết bị khác đã đưa thiết bị này ra khỏi danh sách chung. Thiết bị này vẫn giữ các máy tính của riêng nó.
+Đang tìm cách kết nối tốt nhất…
+Ngừng thử
+Hủy
+%1 cần lời mời mới
+Sau đó người ở đó có thể cho phép thiết bị này lâu dài.
+Nhập mã từ %1
+Hiện cùng một danh sách máy tính trên tất cả các thiết bị đó
+Ngôn ngữ
+Theo thiết bị này
+Tự động
+Mạng cục bộ
+Các chữ số có khớp không?
+Hãy đọc cho người ở đó. Họ sẽ cho phép kết nối nếu thấy giống nhau.
+Đang chờ phê duyệt
+Người ở đó có một phút để phê duyệt kết nối này.
+Hãy đăng xuất khỏi nhóm trước
+Lời mời từ ngoài nhóm cần chế độ Cá nhân. Lời mời của nhóm nằm trong mục Teams.
+Hãy kiểm tra lời mời
+Chữ ký của máy chia sẻ không khớp. Hãy xin lời mời mới.
+Nhập mã mà máy tính kia hiển thị, hoặc dán lời mời.
+Liên kết này chưa đầy đủ. Hãy sao chép toàn bộ.
+Đây không phải là mã gồm 12 chữ số, cũng không phải địa chỉ hay tên của máy tính.
+Kiểm tra mã
+Mã có %1 chữ số. Còn %2 chữ số nữa.
+Mã này bị gõ sai. Hãy so lại với màn hình kia.
+Đang tìm máy tính kia
+Giữ mã của máy đó trên màn hình. Việc này mất vài giây.
+Không dùng được lời mời này
+Hãy cập nhật %1 trên cả hai thiết bị rồi thử lại.
+Không máy nào hiện mã đó
+Thiết bị này không có kết nối Internet, và không máy nào trên mạng này đang hiện mã đó.
+Không máy nào trên mạng này đang hiện mã đó. Để tìm xa hơn, hãy cho phép dùng máy chuyển tiếp trong Cài đặt.
+Kiểm tra xem mã còn trên màn hình máy tính kia không, hoặc chọn lại Hiện mã ở đó.
+Hãy xin lời mời khác
+Thiết bị này không mở được lời mời dành cho một địa chỉ mạng duy nhất. Trên máy tính kia, chọn Tự động hoặc Chỉ cùng mạng trong phần Chia sẻ rồi gửi lời mời mới.
+Đang kết nối
+Đang tìm máy tính kia trên mạng này…
+Hãy xin lời mời mới
+Thiết bị này đã mất quyền truy cập vào %1. Hãy quên máy tính đó và kết nối bằng lời mời.
+Kết nối mới
+Đang kiểm tra quyền truy cập đã lưu…
+Kết nối đã kết thúc
+Không kết nối được
+Lời mời mới
+Đã ngắt kết nối
+Đang kết nối lại
+Đã mất kết nối. Phiên sẽ tự tiếp tục ngay khi máy chia sẻ phản hồi.
+Đang đánh thức %1
+Máy đó không trả lời, nên thiết bị này đánh thức máy qua mạng. Phiên sẽ mở ngay khi máy sẵn sàng, có thể mất một hai phút.
+Đang kết nối lại với %1
+Máy đó đang khởi động lại, hoặc có người đang đăng nhập hay đăng xuất ở đó. Phiên sẽ tự mở lại.
+Đã mất kết nối. Phiên sẽ mở lại ngay khi máy tính đó phản hồi.
+%1 không thức dậy. Có thể máy đã tắt, hoặc card mạng của máy không nhận tín hiệu khi máy ngủ.
+Không liên lạc lại được với %1. Hãy kết nối khi máy đó trở lại.
+Đăng nhập lại vào không gian làm việc để kết nối.
+Máy chia sẻ không phản hồi kịp. Hãy xin lời mời mới.
+%1 không còn cho phép thiết bị này. Hãy xin lời mời mới.
+Chia sẻ điện thoại này
+Mã đã hết hiệu lực vì có người đang kết nối với điện thoại này.
+Điện thoại này không còn được chia sẻ vì bạn đã đăng nhập vào một nhóm.
+Điện thoại này đang được chia sẻ
+Trên máy tính kia, mở %1 và chọn Hiện mã.
+Nhập 12 chữ số vào đây. Liên kết mời cũng được, cả địa chỉ hoặc tên của máy tính trong mạng của bạn hay trên Tailscale.
+Chọn Cho phép trên máy tính kia.
+Mã, liên kết mời hoặc địa chỉ
+Xóa
+Dán
+Người ở đó phê duyệt kết nối và có thể cho phép thiết bị này lâu dài. Thao tác này hiện màn hình của họ ở đây. Để cho họ xem màn hình của bạn, hãy quay lại và chọn Chia sẻ điện thoại này.
+Người ở đó phê duyệt kết nối và có thể cho phép thiết bị này lâu dài. Ứng dụng này không bao giờ chia sẻ màn hình của chính thiết bị này.
+Không có gì để dán
+Trước hết hãy sao chép lời mời, ví dụ từ một tin nhắn.
+Chữ số: %1
+Chưa liên lạc lần nào
+Đã cập nhật
+Liên lạc lần cuối %1 phút trước
+Liên lạc lần cuối lúc %1
+Liên lạc lần cuối ngày %1
+Thiết bị này giờ đã có danh sách của %1.
+Thiết bị kia đã từ chối.
+Thiết bị kia không trả lời. Kiểm tra xem thiết bị có đang bật và còn hiện mã không, rồi thử lại.
+%1 không còn chờ nữa. Hãy hiện mã mới để thử lại.
+Mã đã hết hiệu lực. Hãy hiện mã khác khi bạn sẵn sàng.
+Thiết bị này đang chia sẻ một danh sách rồi. Để chia sẻ danh sách của thiết bị khác, trước hết hãy chọn Ngừng chia sẻ trên thiết bị này.
+Thiết bị kia đã gửi thứ mà phiên bản này không dùng được. Hãy cập nhật cả hai rồi thử lại.
+Việc này đã dừng khi bạn rời ứng dụng. Hãy nhập lại mã khi bạn sẵn sàng.
+Nhập mã này trên thiết bị kia
+Ở đó, mở Máy tính, rồi Các thiết bị khác của bạn.
+Mã: %1
+Mã dùng được một lần, trong 10 phút. Bạn quyết định ở đây trước khi thiết bị kia nhận được danh sách.
+Chia sẻ danh sách với %1?
+Thiết bị đó nhận tên và địa chỉ các máy tính của bạn, còn bạn thấy các máy tính của nó ở đây. Việc đó không cho nó quyền vào máy nào: mỗi máy tính vẫn tự quyết định.
+Chia sẻ
+Không chia sẻ
+%1 giờ đã có danh sách.
+%1 không nhận được danh sách. Thiết bị này đã bị đưa ra trước đó, hoặc có quá nhiều thiết bị.
+Chia sẻ danh sách của bạn với thiết bị đang hiện mã này?
+Chỉ làm việc này với thiết bị của chính bạn. Thiết bị đó nhận danh sách máy tính của bạn với tên, địa chỉ, nhóm, nhãn và mục yêu thích, còn bạn thấy các máy tính của nó ở đây. Mã này không bao giờ cho xem màn hình của ai.
+Chia sẻ danh sách của tôi
+Đang có người kết nối với điện thoại này. Trước hết hãy ngừng chia sẻ.
+Đang tìm thiết bị kia
+Đang chờ thiết bị kia
+Phải có người ở đó chọn Chia sẻ.
+Giữ danh sách máy tính giống nhau trên mọi thiết bị của bạn, gồm cả tên, nhóm, nhãn và mục yêu thích. Các thiết bị báo cho nhau trực tiếp và có mã hóa, không máy chủ nào lưu danh sách.
+Thiết bị khác có danh sách
+Ở đó, mở Máy tính, rồi Các thiết bị khác của bạn, và chọn Hiện mã.
+Mã của thiết bị kia
+Chỉ dành cho thiết bị của chính bạn, vì nó cũng nhận được danh sách của bạn.
+Tiếp tục
+Thiết bị này có danh sách
+Thêm thiết bị khác
+Hiện mã
+Hiện mã ở đây và nhập mã đó trên thiết bị kia.
+Ngừng chia sẻ trên thiết bị này
+Ngừng chia sẻ?
+Thiết bị này giữ các máy tính của riêng nó và quên máy của các thiết bị khác. Các thiết bị khác quên những máy mà chỉ thiết bị này kết nối được.
+Ngừng chia sẻ danh sách
+Xóa thiết bị này
+Khi đó %1 không còn nhận được thay đổi trong danh sách của bạn. Những gì đã có vẫn ở lại đó, kể cả quyền vào các máy tính đã cho phép nó.
+Chưa liên lạc với thiết bị này: %1. Các thiết bị đó vẫn chia sẻ với %2, vì vậy hãy mở FluxDesk ở đó trước, hoặc xóa nó ở đó nữa.
+Xóa %1?
+Xóa
+Xóa cả những thiết bị đã vào qua nó: %1
+Không tạo được mã. Hãy kiểm tra kết nối mạng rồi thử lại.
+Mã có %1 chữ số.
+Mã này dành cho một phiên, không phải cho danh sách của bạn. Quay lại Máy tính và chọn + để nhập mã ở đó.
+Kiểm tra xem mã còn trên màn hình của thiết bị kia không, hoặc chọn lại Hiện mã ở đó.
+Có người muốn kết nối nhưng đã bị từ chối, vì Android không dừng thao tác của người khác trên điện thoại này. Hãy thử lại.
+Android không chia sẻ được màn hình. Hãy thử lại.
+Android đã kết thúc chia sẻ. Điều này xảy ra khi điện thoại bị khóa, hoặc từ thông báo của chính Android.
+Chia sẻ đã kết thúc vì thông báo của nó bị tắt. Thông báo này phải hiện trong suốt thời gian điện thoại được chia sẻ.
+Đang có %1 người khác kết nối. Không ai vào thêm được cho đến khi một người rời đi.
+Android không cung cấp hình ảnh của màn hình này.
+Ai đó
+%1 muốn kết nối
+Mở FluxDesk và so các chữ số.
+Lượt này chỉ được phép một lần. Không lưu được quyền truy cập.
+Họ đã rời đi trước khi bạn trả lời.
+Họ đã rời đi.
+%1 đã rời đi.
+Không thay đổi được. Hãy ngừng chia sẻ để thiết bị đó không vào được.
+Đang có %1 người khác kết nối
+%1 đang dùng điện thoại này
+%1 đang xem màn hình này
+Đang chờ người có mã
+Sẵn sàng cho %1
+Sẵn sàng cho %1 thiết bị
+Ngừng chia sẻ
+Chia sẻ màn hình
+Yêu cầu kết nối
+Người kia có thể
+Dùng điện thoại này
+Nghe âm thanh của máy
+Của những ứng dụng cho phép. Android sẽ hỏi về micrô cho việc này, nhưng micrô vẫn tắt.
+Chia sẻ văn bản đã sao chép
+Nội dung sao chép ở đó có thể dán ở đây. Nội dung bạn sao chép ở đây chỉ được gửi sang đó khi bạn mở %1, vì trước đó Android ẩn đi.
+Sao chép tệp theo cả hai chiều
+Tệp từ bên đó được lưu vào Tải xuống > FluxDesk
+Hiện mã
+Sao chép mã
+Gửi liên kết thay cho mã
+Đã sao chép mã
+Cho phép thiết bị này quay lại bất cứ lúc nào
+Khi đó thiết bị không cần mã hay câu trả lời, nhưng chỉ trong lúc điện thoại này được chia sẻ.
+Cho phép
+Từ chối
+Cho thêm người vào
+Có thể vào bất cứ lúc nào
+Không cần mã, trong lúc điện thoại này được chia sẻ.
+Trước hết hãy bật thông báo
+Một thông báo hiện trong suốt thời gian điện thoại này được chia sẻ, và giúp dừng chỉ bằng một lần chạm. Nếu không có thông báo, %1 không chia sẻ màn hình.
+Mở cài đặt thông báo
+xem màn hình này
+dùng điện thoại này
+nghe âm thanh của máy
+chia sẻ văn bản đã sao chép
+sao chép tệp
+Họ có thể %1.
+Họ có thể %1 và %2.
+Có người muốn kết nối
+Có người đang kết nối
+%1 đã kết nối
+Giờ có thể kết nối tới điện thoại này
+Cho ai đó xem màn hình này và để họ giúp bạn
+Chạm, cuộn và gõ từ bên đó
+Cần bật một công tắc trong cài đặt của Android. Chạm để xem cách làm.
+Cho ai đó xem màn hình của bạn
+Màn hình kia cũng hiện các chữ số này. Nếu khác, hãy chọn Từ chối.
+Ở đó, mở %1 và kết nối bằng mã này. Bạn quyết định ở đây ai được vào.
+Android hỏi có chia sẻ màn hình không. Hãy chọn toàn bộ màn hình.
+Bạn nhận được mã cho một người và tự mình cho họ vào. Một thông báo hiện trong suốt thời gian điện thoại này được chia sẻ.
+Mọi thứ trên màn hình đều có thể bị nhìn thấy, cả thông báo và những gì bạn gõ. Ứng dụng tự bảo vệ sẽ hiện màu đen.
+Hiện không dùng được mã
+Hiện chỉ dùng được liên kết
+Đã mất kết nối. Kết nối có thể trở lại trong vòng hai phút.
+Đang kết nối…
+Dùng điện thoại này
+Xem màn hình
+Mã còn dùng được %1 phút.
+Mã còn dùng được %1 giây.
+Còn %1 giây để trả lời.
+Sau đó thiết bị này lại cần mã và câu trả lời của bạn.
+Thu hồi quyền truy cập
+Xem màn hình và dùng điện thoại này
+Xem màn hình
+Bảng nhớ tạm và tệp
+Lấy lại quyền điều khiển
+Ngắt kết nối
+Cho người khác dùng điện thoại này
+Android có công tắc cho việc này trong mục Hỗ trợ tiếp cận. %1 chỉ dùng nó để chạm, cuộn và gõ thay cho người bạn đã cho vào, và khi gõ thì xem ô văn bản bạn đang ở. Công tắc này tắt cho đến khi bạn bật.
+1. Mở cài đặt và chọn %1 trong mục Ứng dụng đã tải xuống.
+2. Bật lên và xác nhận.
+Android báo rằng chế độ cài đặt bị hạn chế? Điều đó xảy ra với ứng dụng không cài từ cửa hàng. Mở Thông tin ứng dụng, chọn dấu ba chấm ở trên cùng, rồi chọn Cho phép các chế độ cài đặt bị hạn chế. Sau đó công tắc sẽ dùng được.
+Mở cài đặt
+Mở Thông tin ứng dụng
+Vừa xong
+%1 phút trước
+Hôm nay %1
+Hôm qua
+Không tìm thấy camera ở đây
+Cho phép ứng dụng này truy cập camera trong cài đặt hệ thống
+Chương trình khác ở đây đang dùng camera
+Camera trước
+Camera sau
+Điều khiển phiên
+Mở phần điều khiển phiên hoặc kéo về một trong hai cạnh màn hình
+ (âm thanh)
+Bật tiếng
+Mở menu con
+Quay lại
+Đã chọn
+Ứng dụng này xem và điều khiển các máy tính khác. Nó không thể chia sẻ màn hình của thiết bị này.
+Ứng dụng này không thể thêm màn hình.
+Ứng dụng này không thể cung cấp micrô cho ứng dụng khác.
+Micrô %1
+Thiết bị này không hỗ trợ tay cầm chơi game.
+Sao chép
+Cắt
+Hoàn tác
+Chọn tất cả
+Esc
+Enter
+Del
+Chuyển ứng dụng
+Thoát ứng dụng
+Start
+Màn hình nền
+Đóng ứng dụng
+Trình quản lý tác vụ
+Nhập văn bản
+Văn bản được gõ tại vị trí con trỏ trên máy tính kia.
+Văn bản cần gõ
+Gõ
+Mỗi lần gửi được tối đa %1 ký tự. Nội dung này có %2.
+Máy chuyển tiếp của riêng tôi
+Trên máy tính đang dùng chúng, chọn Cài đặt, Kết nối, Máy chuyển tiếp, rồi Xuất vào bảng nhớ tạm. Dán vào đây, hoặc nhập địa chỉ của một máy chuyển tiếp.
+Hiện tại: %1
+Máy chuyển tiếp
+Dùng các máy chuyển tiếp này
+Trong đó không có máy chuyển tiếp nào.
+Không lưu được cài đặt.
+Các máy tính tìm thấy nhau bằng cách nào?
+Qua internet, các máy tính gặp nhau tại một máy chuyển tiếp. Máy này chỉ mang dữ liệu đã mã hóa và không thấy được bạn làm gì. %1 không có máy chuyển tiếp riêng.
+Để dùng hằng ngày. Do bạn hoặc công ty bạn vận hành.
+Máy chuyển tiếp công cộng để thử nghiệm
+Miễn phí, để dùng thử. Dự án iroh vận hành chúng, giới hạn tốc độ và không hứa sẽ duy trì mãi.
+Chỉ trong cùng mạng
+Cũng dùng được với Tailscale hoặc VPN khác. Không cần máy chuyển tiếp.
+Cảm ứng
+Một ngón tay
+Di chuyển con trỏ
+Chạm trực tiếp
+Chạm là nhấp đúng tại chỗ bạn chạm. Phù hợp với nút lớn và máy tính bảng.
+Màn hình hoạt động như bàn di chuột của máy tính xách tay, chạm là nhấp tại vị trí con trỏ.
+Phím dưới hình ảnh
+Ctrl, Alt, Esc, phím mũi tên, F1 đến F12 và nhiều phím khác
+Rung khi chạm lâu
+Phiên
+Sao chép trên thiết bị này và dán trên thiết bị kia, nếu máy tính kia cho phép
+Giữ màn hình luôn bật
+Dùng máy chuyển tiếp nếu cần
+Có mã hóa, dành cho mạng không cho kết nối trực tiếp. Nếu tắt, sẽ không liên lạc được một số máy tính.
+Được thiết lập trên thiết bị này
+Màn hình chính
+Hiện màn hình
+Ảnh nhỏ chụp màn hình từng máy tính như lần cuối bạn thấy. Ảnh chỉ nằm trên thiết bị này.
+Giao diện
+Sáng
+Tối
+Quyền riêng tư
+Chia sẻ số liệu sử dụng ẩn danh
+Phiên bản, hệ điều hành và loại bộ xử lý của bạn, vào những ngày bạn dùng ứng dụng. Không bao giờ gồm tên, mã thiết bị hay bất cứ điều gì về các phiên của bạn.
+Giới thiệu về %1
+Giới thiệu
+Phiên bản %1
+© 2026 Các tác giả FluxDesk. Phần mềm tự do, bạn có thể chia sẻ theo AGPL 3.0, không kèm bảo hành.
+Dự án
+Trang web
+Mã nguồn
+Giấy phép FluxDesk
+Thông báo
+Thành phần
+Thư viện mạng
+GNU LGPL 3.0
+GNU GPL 3.0
+Giấy phép
+Thêm cho nhóm này
+Hỗ trợ các máy tính của nhóm bạn từ đây.
+Máy chủ của nhóm
+Đăng nhập bằng
+Khóa
+Trình duyệt
+Thư mục người dùng
+Đăng nhập trên trang của nhóm bạn. Trang sẽ hiện một khóa dùng được một lần, trong vòng 90 giây. Hãy dán khóa vào đây.
+Mở trang đăng nhập
+Khóa không gian làm việc
+Khóa riêng của bạn
+Tên người dùng
+Tên của bạn trong thư mục người dùng
+Mật khẩu thư mục người dùng
+Mã xác thực
+6 chữ số, nếu nhóm bạn dùng
+Duy trì đăng nhập trên thiết bị này
+Đăng nhập
+Trước hết hãy nhập máy chủ HTTPS của nhóm.
+Không mở được trình duyệt.
+6 chữ số, đổi mới cho mỗi kết nối
+Lời mời dành cho bạn
+Khóa lấy từ trang đó
+Làm mới
+Dùng Cá nhân
+Đăng xuất
+Đã đăng xuất
+Nhập địa chỉ gốc của máy chủ HTTPS.
+Nhập tên người dùng và mật khẩu thư mục người dùng.
+Đang đăng nhập…
+Nhập khóa không gian làm việc của bạn.
+Trực tuyến
+Ngoại tuyến
+Điều khiển
+Chỉ xem
+Chưa máy tính nào cho phép bạn hỗ trợ khi không có người trực.
+Xem đã duyệt trước
+  ·  đến 
+Hiện chưa có.
+Trước hết hãy nhập mã xác thực mới.
+Đang chờ %1 trả lời…
+Lời mời nhóm không hợp lệ.
+Ghi hình
+Không gian làm việc của bạn lưu giữ bản ghi: mỗi bản bạn lưu sẽ được tải lên kho lưu trữ của nó (%1).
+Tải mỗi bản ghi mới lên kho lưu trữ %1
+Không gian làm việc của bạn thu thập bản ghi của nhóm bạn. Người có quyền truy cập kho lưu trữ có thể tải chúng xuống.
+Do không gian làm việc của bạn thiết lập.
+1 bản ghi đang chờ kho lưu trữ của không gian làm việc
+Số bản ghi đang chờ kho lưu trữ của không gian làm việc: %1
+lần thử tiếp theo lúc %1
+Quá nhiều bản ghi đang chờ kho lưu trữ của không gian làm việc. %1 chỉ được giữ trên thiết bị này.
+Đang tải %1 lên kho lưu trữ %2.
+Đã dừng tự động tải lên kho lưu trữ. %1 chỉ được giữ trên thiết bị này.
+%1 không lưu trữ được trong vòng một tuần nên chỉ được giữ trên thiết bị này.
+%1 đã bị thay đổi hoặc di chuyển nên không được lưu trữ.
+Đang kiểm tra %1 trước khi tải lên
+Bản ghi đã thay đổi hoặc không còn dùng được.
+Phản hồi từ kho lưu trữ không hợp lệ.
+Không gian làm việc đang giữ một bản tải lên khác.
+Đang tải %1 lên kho lưu trữ của không gian làm việc · %2%
+Đang xác minh %1 trong kho lưu trữ của không gian làm việc
+Đã lưu trữ %1 vào %2. Không gian làm việc đã xác minh bản tải lên.
+%1 không được lưu trữ: %2
+Màn hình của máy tính kia
+Màn hình của mọi máy tính
+Đã chọn %1%2. Các phím mũi tên di chuyển nó sang một phía của những màn hình khác.
+, màn hình chính,
+Sắp xếp màn hình
+Kéo các màn hình của máy tính kia đến vị trí bạn muốn. Cửa sổ và chuột ở đó sẽ đi từ màn hình này sang màn hình kia tại chỗ chúng chạm nhau.
+Dùng làm màn hình chính
+Màn hình chính có thanh menu hoặc thanh tác vụ, và cửa sổ mới thường mở ở đó.
+Áp dụng
+Đang di chuyển các màn hình ở đó…
+Các màn hình ở đó đã thay đổi. Đây là cách sắp xếp hiện tại.
+%1 giữ cho máy Mac này luôn thức trong lúc ghi hình
+%1 giữ cho máy Mac này luôn thức để các máy tính được phép có thể kết nối
+%1 giữ cho PC này luôn thức trong lúc ghi hình
+%1 giữ cho PC này luôn thức để các máy tính được phép có thể kết nối
+Một phiên đang được ghi hình
+Máy tính khác có thể kết nối đến máy này
+Khách đã gửi đề nghị một tệp không hợp lệ.
+Chọn thư mục cho tệp từ khách.
+Không lưu được vào thư mục đã chọn.
+Không có tệp nào đang được nhận.
+Tệp từ khách không đến nguyên vẹn.
+Không ghi được tệp từ khách.
+Tệp từ khách không khớp mã kiểm tra.
+Không lưu được tệp từ khách.
+FluxDesk · Khách qua trình duyệt
+Chia sẻ một màn hình
+Khách bên ngoài có thể xem màn hình này sau khi được phê duyệt. Không cần tài khoản. Liên kết hết hạn sau năm phút. Phiên kéo dài tối đa 30 phút.
+Sau khi được phê duyệt và chỉ khi ô còn được đánh dấu, khách cũng có thể:
+Âm thanh · nghe những gì máy tính này phát
+Tệp · gửi và nhận tệp tối đa 64 MiB
+Điều khiển · dùng con trỏ, bàn phím và văn bản đã sao chép
+Điều khiển · dùng con trỏ và bàn phím
+Chính sách của không gian làm việc không cho phép việc này.
+Hệ thống này không thể chia sẻ âm thanh.
+Gửi một tệp…
+Nhận tệp
+Tạo liên kết trình duyệt
+Sao chép liên kết riêng
+Cho phép xem
+Dừng và đóng
+Đã sao chép · sao chép lại
+Đang kiểm tra phê duyệt…
+Phê duyệt thất bại.
+Không dùng được màn hình. Mở lại để làm mới.
+Khách qua trình duyệt cần X11. Với phiên Wayland, hãy dùng Chia sẻ.
+Không thể điều khiển màn hình này.
+Không tạo được liên kết riêng.
+Lời mời trình duyệt không hợp lệ.
+Hãy gửi liên kết một cách riêng tư. Màn hình không được ghi lại cho đến khi bạn phê duyệt.
+Đã dừng truyền tệp.
+Không dùng được màn hình hoặc đăng nhập.
+Màn hình đã thay đổi. Điều khiển đang tắt.
+Không ghi lại được màn hình đã chọn.
+%1 · Khách qua trình duyệt · %2
+Đang chia sẻ với khách qua trình duyệt · còn %1 giây
+Mã khách không hợp lệ.
+Trong vòng một phút, xác nhận rằng khách đọc đúng mã này cho bạn. Chỉ cho phép khi khớp.
+Phê duyệt trình duyệt đã hết hạn.
+Khách đã ngắt kết nối.
+Khách đã gửi dữ liệu nhập không hợp lệ. Điều khiển đang tắt.
+Máy tính này không thể chia sẻ âm thanh.
+Đã ngừng gửi tệp.
+Gửi tệp cho khách qua trình duyệt
+Chọn một tệp đọc được, tối đa 64 MiB, có tên dùng được trên mọi hệ thống.
+Tệp đã thay đổi trong lúc đọc. Hãy thử lại.
+Ngừng gửi
+Đang chờ khách nhận %1.
+Khách đã nhận %1.
+Khách đã từ chối %1.
+Đã ngừng gửi %1.
+Đang gửi %1 · %2%
+Khách đề nghị gửi một tệp có tên hoặc kích thước không hợp lệ. Tệp đã bị từ chối.
+Khách muốn gửi %1 (%2). Chỉ nhận những tệp mà bạn đang chờ.
+Khách đã rút lại %1.
+Khách đã ngừng gửi %1.
+Tệp từ khách bị thiếu một số phần.
+Đã lưu %1.
+Đang nhận %1 · %2%
+Lưu tệp từ khách qua trình duyệt
+Đang nhận %1…
+Đã từ chối %1.
+Không thêm được hình mờ cho màn hình này.
+Không mã hóa được màn hình này.
+Không chuẩn bị được khung hình cho trình duyệt.
+Mỗi lần chọn tối đa 1.000.000 tệp với tổng dung lượng không quá 1 TiB.
+Chọn các tệp hoặc thư mục đọc được trên máy tính này.
+Các tệp đến nơi không đúng như mong đợi.
+Ghi tệp thất bại.
+Không lưu được vào thư mục cho tệp nhận được.
+Không lưu được %1.
+Sắp xong rồi
+Không lưu được máy tính này. Xem lý do trong nhật ký.
+Đây là địa chỉ của máy tính này.
+Tailscale bảo đảm cho máy tính này.
+Hiện nội dung tôi gõ
+Máy tính đó ghi nhớ máy này, không phải mật khẩu. Có thể hủy điều đó trong phần cài đặt của máy đó.
+%1 ở trên Tailscale, nhưng máy tính này chưa kết nối Tailscale.
+Đã mất
+Camera của bạn đang tắt
+Đang chờ video từ phía bên kia
+Chỉ điểm
+Mũi tên
+Hình tròn
+Vẽ
+Xóa đánh dấu
+Nhấp vào hình camera bên kia để chỉ điểm. Rời khỏi thẻ này sẽ tắt camera của bạn.
+Bật camera của tôi
+Hãy cho phép truy cập camera trong Cài đặt hệ thống để gửi video.
+Không có camera khả dụng. Hãy kiểm tra thiết bị và quyền truy cập.
+Camera không cho hình. Có thể ứng dụng khác đang dùng.
+Tắt camera của tôi
+Đang chia sẻ camera của bạn. Nhấp vào video bên kia để chỉ điểm. Rời khỏi thẻ này sẽ ngừng chia sẻ.
+Camera của bạn đang tắt.
+Chọn một dấu và đặt lên hình camera bên kia. Dấu bám theo vật khi camera di chuyển. Nhấp chuột phải vào dấu để xóa.
+Đợi một lát trước khi đặt dấu khác.
+Người kia đã đánh dấu trên hình camera của bạn. Tắt camera sẽ xóa mọi dấu.
+Chỗ đó quá ít chi tiết để bám theo. Hãy đặt dấu lên cạnh hoặc góc của vật.
+Một dấu đã mất vật bám theo nên bị ẩn. Nó sẽ hiện lại nếu vật xuất hiện lại. Nếu không, hãy đặt lại.
+Một dấu chưa đến được camera bên kia. Hãy đặt lại.
+Nhập mã này trên thiết bị kia, trong Máy tính, Các thiết bị khác của bạn.
+Đang tìm thiết bị kia…
+Gỡ %1
+Xóa thiết bị
+Mã này dành cho một phiên, không phải cho danh sách của bạn. Hãy nhập mã ở Trang chủ.
+Máy tính này không có kết nối Internet, và không máy nào trên mạng này đang hiện mã đó.
+Hiện không máy tính nào đang hiện mã đó. Kiểm tra xem mã còn trên màn hình không, hoặc chọn lại Hiện mã ở đó.
+Mã có %1 chữ số. Mã này có %2.
+Tương phản cao, sáng
+Tương phản cao, tối
+Cát
+Than hồng
+Rừng
+Đại dương
+Màn hình xanh lá
+Đen trên nền trắng
+Mã nguồn chung
+Làm lại
+Thêm hoặc bỏ dấu chú thích
+Dòng có hơn %1 ký tự là quá dài đối với cửa sổ này.
+Tab: %1
+Dấu cách: %1
+Mới
+Đang chia sẻ
+%1 · từ %2
+Mới · %1
+Trong tài liệu này: %1
+%1 (bạn)
+đã tạo tài liệu này
+chỉ xem
+%1 hiện không thấy trang này.
+Cùng tiếp tục
+Chưa đặt tên
+Bạn chỉ có thể xem tài liệu này.
+%1 chia sẻ “%2” với bạn.
+Mở
+Tài liệu mới
+Mở tệp
+Máy tính này
+Tìm trong tên và nội dung
+Tìm kiếm
+Tài liệu trên máy tính này
+Không đọc được tài liệu này.
+Hiện hoặc ẩn danh sách
+Tên tài liệu
+Chỉ xem
+Giao diện và mặc định
+Thêm
+Cùng nhau viết mã
+Mọi người trong phiên thấy từng chữ ngay khi được gõ và cũng có thể viết. Tài liệu ở lại trên máy tính này cho đến khi bạn xóa.
+Tìm
+Phân biệt chữ hoa, chữ thường
+Khớp nguyên từ
+Biểu thức chính quy
+Trước
+Sau
+Thay thế bằng
+Thay thế
+Thay thế tất cả
+Biểu thức quá phức tạp
+Đã thay thế %1
+Ngôn ngữ của tài liệu
+Cách thụt lề các dòng
+Cách kết thúc dòng trong tệp: LF trên Mac và Linux, CRLF trên Windows
+Mở tệp…
+Lưu vào tệp
+Lưu vào tệp khác…
+Sao chép toàn bộ văn bản
+Toàn bộ văn bản đã có trong bảng nhớ tạm.
+Tạo bản sao
+Xóa…
+Tìm…
+Thay thế…
+Tìm mục tiếp theo
+Tìm mục trước đó
+Đi đến dòng…
+Dòng
+Tăng thụt lề
+Giảm thụt lề
+Di chuyển lên
+Di chuyển xuống
+Sao chép lên trên
+Sao chép xuống dưới
+Xóa dòng
+Chữ lớn hơn
+Chữ nhỏ hơn
+Chữ bình thường
+Giao diện và mặc định…
+Đóng cửa sổ
+%1 đã chuyển tài liệu này sang chỉ xem. Nội dung bạn viết trong thời gian đó nằm trong %2.
+%1 – Mã nguồn chung
+Đang được gửi đến đây…
+Đang trực tiếp với %1
+Tiếp tục với %1 khi bạn kết nối lại
+Hiện không chia sẻ. Người khác có thể vẫn có bản sao.
+Chỉ trên máy tính này
+Khi mục này bật, chỉ bạn viết được. Người khác thấy toàn bộ và có thể sao chép.
+%1 đã tạo tài liệu này và quyết định ai được viết.
+Dòng %1, cột %2
+Đã chọn %1
+tự động
+Đã lưu trên máy tính này
+Không lưu được.
+Biểu thức không hợp lệ
+Không tìm thấy gì
+%1 trên %2
+Tìm thấy %1
+%1 muốn tiếp tục với tài liệu này. Những gì bạn viết từ lần trước đến nay cũng sẽ được gửi sang đó.
+%1 đã có tài liệu này. Người ở đó phải đồng ý trước khi hai bên cùng tiếp tục.
+%1 đã chuyển tài liệu này sang chỉ xem. Thay đổi cuối cùng của bạn đến quá muộn.
+Chỉ xem. %1 quyết định ai được viết.
+%1 không thể tham gia. Việc này cần FluxDesk bản mới trên máy tính, và không gian làm việc có thể tắt tính năng này. Tài liệu này vẫn ở trên máy tính của bạn.
+Chọn người cùng bạn làm việc trên tài liệu này
+%1 (không thể tham gia)
+Chưa có ai kết nối. Hãy kết nối với một máy tính, hoặc cho ai đó kết nối với máy tính này.
+Ngừng chờ %1
+Đổi tên của bạn…
+Đi đến chỗ người này
+Đi theo người này
+Được viết
+Tìm ngôn ngữ
+Ngôn ngữ
+Tự động, theo tên và nội dung
+Văn bản thuần
+Tab, rộng bằng %1 dấu cách
+%1 dấu cách
+Xóa
+Xóa “%1” khỏi máy tính này?
+Những người bạn đã chia sẻ vẫn giữ bản sao của họ.
+Đi đến dòng
+Số thứ tự dòng
+Không mở được “%1”: %2
+“%1” không phải là văn bản.
+“%1” lớn hơn 100 MB, quá lớn đối với cửa sổ này.
+Đã lưu thành %1
+Một chương trình khác đã thay đổi “%1” từ khi tệp được mở ở đây. Thay thế tệp bằng văn bản này?
+Bạn
+Tên của bạn
+Người khác thấy tên này cạnh con trỏ của bạn. Nếu để trống, tên máy tính này sẽ được dùng.
+Hiển thị ở đây
+Như FluxDesk
+Màu sắc
+Chỉ dành cho bạn. Người khác có màu riêng.
+Phông chữ
+Cỡ chữ
+Tự xuống dòng khi dòng dài
+Số thứ tự dòng
+Đường kẻ ở mỗi mức thụt lề
+Hiện dấu cách và tab
+Tự đóng ngoặc và dấu nháy
+Dấu thứ hai tự xuất hiện khi bạn gõ dấu thứ nhất.
+Cài đặt ban đầu của tài liệu mới
+Thụt lề
+Kết thúc dòng trong tệp
+LF, cho Mac và Linux
+CRLF, cho Windows
+Người khác chỉ xem
+Họ có thể xem và sao chép cho đến khi bạn cho phép viết.
+Xong
+Phiên này đang được ghi hình.
+Đang ghi hình…
+Đang ghi âm thanh hệ thống…
+FluxDesk · Công cụ phiên
+Chỉ dùng được trong lúc kết nối này.
+Thu hồi công cụ phiên
+Người xem
+Máy tính kia
+%1 chia sẻ “%2” với bạn. Hãy mở bằng Mã nguồn chung.
+Lưu tệp…
+Trước hết hãy hoàn tất lượt truyền hiện tại.
+Camera
+Thiết bị USB
+Chọn nơi lưu trên máy này
+Chọn tệp dở dang từ lượt truyền trước
+Chọn tệp để gửi
+Trò chuyện
+Văn bản
+Tin nhắn ở lại trong cửa sổ này suốt phiên.
+Viết tin nhắn
+Gửi văn bản trong bảng nhớ tạm
+Chọn văn bản tối đa 16 KiB.
+Bạn đã gửi văn bản trong bảng nhớ tạm.
+Sao chép văn bản mới nhất
+Giữ định dạng
+Chia sẻ cả chữ đậm, nghiêng, gạch chân và gạch ngang khi có thể. Nếu không thì gửi văn bản thuần.
+Đồng bộ văn bản mới theo cả hai chiều
+Bật trong mọi phiên. Văn bản và hình ảnh mới sao chép, kể cả thông tin nhạy cảm, sẽ thay thế bảng nhớ tạm bên kia cho đến khi một trong hai người tắt tính năng này.
+Đồng bộ bảng nhớ tạm tự động đang tắt.
+Văn bản và hình ảnh đã sao chép có trên cả hai máy tính. Tránh sao chép mật khẩu và dữ liệu riêng tư.
+Đang đồng bộ văn bản mới theo cả hai chiều. Tránh sao chép mật khẩu và dữ liệu riêng tư.
+Đang chờ người kia bật đồng bộ văn bản.
+Ngừng chia sẻ thư mục
+Máy tính kia hiển thị thư mục dưới dạng một ổ đĩa.
+Đang chờ máy tính kia…
+Đã sao chép văn bản vào máy này.
+Tệp đã sao chép vẫn nằm trên máy tính kia. Dùng Duyệt tệp chia sẻ hoặc lệnh Gửi tệp của máy đó.
+Đã nhận văn bản từ bảng nhớ tạm. Hãy mở công cụ phiên.
+Gửi hình ảnh
+Trước hết hãy sao chép một hình ảnh.
+Không chuyển đổi được hình ảnh này.
+Nhận
+Sao chép hình ảnh
+Đã sao chép hình ảnh vào máy này.
+Hình ảnh trong bảng nhớ tạm · %1%
+Có hình ảnh được gửi đến. Chọn Nhận để xem trước.
+Hình ảnh không hợp lệ.
+Đã nhận hình ảnh. Chọn Sao chép hình ảnh để đưa vào bảng nhớ tạm của bạn.
+Người xem nhận các tệp đã được sao chép ở đây.
+Đang chuẩn bị phần đã chọn...
+Không gửi được %1. %2
+Việc này không còn được phép.
+1 liên kết hoặc tệp không đọc được sẽ không được sao chép.
+%1 liên kết hoặc tệp không đọc được sẽ không được sao chép.
+Có tệp đang chờ. Hãy đóng hộp thoại đang mở, rồi chọn Lưu tệp trong phiên này.
+Lưu tệp nhận được (%1)
+Tùy chọn khác
+Giữ lại tệp .fluxpart khi mất kết nối
+Tiếp tục từ tệp dở dang…
+Chọn tệp dở dang
+Tệp dở dang FluxDesk (*.fluxpart)
+Tiếp tục từ %1
+Xem trước khi in
+Đã có sẵn
+%1 đã có ở đó.
+Chọn thư mục cho %1 mục (%2)
+Thả tệp hoặc thư mục vào đây hoặc vào cửa sổ phiên. Dùng Duyệt để kéo tệp chia sẻ giữa các phiên.
+Thả tệp vào màn hình máy từ xa hoặc một thư mục đang mở để lưu vào đó. Các tệp khác được lưu vào %1.
+Tải xuống > FluxDesk
+Hỏi nơi lưu cho từng tệp
+Mở cửa sổ Lưu trên máy tính này cho mỗi tệp đến. Gồm cả xem trước khi in và tiếp tục tệp dở dang.
+Không có lượt truyền nào đang chạy.
+Thư mục
+Hủy truyền
+Tạm dừng
+%1 - Tệp chia sẻ
+Duyệt
+Chia sẻ thư mục dưới dạng ổ đĩa…
+Chọn thư mục để hiển thị trên máy tính kia
+Chia sẻ thư mục
+Cho phép máy tính kia thay đổi tệp trong thư mục này luôn? Chọn Không để chia sẻ ở chế độ chỉ đọc.
+Gỡ ổ đĩa chia sẻ
+Đang chuẩn bị bản xem trước PDF…
+Không xem trước được PDF này. Hãy dùng tài liệu không mã hóa, tối đa 12 trang.
+PDF đã sẵn sàng. Chọn máy in trên máy này trong cửa sổ xem trước.
+Đã gửi
+ đến %1
+Tiếp tục
+Yêu cầu tệp đã hết hạn. Kéo lại tệp chia sẻ để thử lại.
+Không dùng được nơi nhận. Bản sao tạm đã bị hủy.
+Đang đề nghị gửi %1 cho người nhận.
+Phiên kia đã kết thúc nên không có gì được gửi đến đó.
+Tệp đã thay đổi. Hãy chia sẻ lại danh sách.
+Đã yêu cầu %1 từ %2.
+Không chuẩn bị được %1 cho máy tính kia.
+Đang lưu vào %1 trên máy tính kia.
+Chuyển tiếp tệp chia sẻ
+Nhận %1 (%2) từ %3 và gửi cho %4?
+FluxDesk xác minh một bản sao tạm riêng tư trước khi đề nghị gửi cho người nhận.
+Bảng trắng
+Vẽ ở đây bằng màu xanh. Người xem cũng có thể đánh dấu trên các màn hình bạn chia sẻ.
+Vẽ ở đây bằng màu xanh. Để đánh dấu trực tiếp, dùng Phiên → Đánh dấu màn hình này.
+Xóa cho cả hai
+Chụp và ghi
+Bạn đã cho phép người xem ghi lại những gì họ thấy và lưu ảnh, kèm âm thanh hệ thống được chia sẻ.
+Không cho phép ghi hình nữa
+Lưu những gì bạn thấy thành ảnh hoặc video. Máy tính kia sẽ báo rằng bạn đang làm vậy.
+Màn hình
+Màn hình %1
+Ghi video
+Hãy đợi màn hình đã chọn bắt đầu.
+Lưu ảnh chụp
+Không lưu được ảnh chụp. Hãy đảm bảo màn hình này đang hiển thị.
+Đã lưu ảnh chụp.
+Hiện các bản ghi
+Không mở được thư mục cục bộ.
+Ghi một clip không tiếng
+Ảnh động năm khung hình mỗi giây, dùng cho trò chuyện và tài liệu.
+Ghi âm thanh hệ thống
+Những gì máy tính kia phát, không có hình.
+Video có âm thanh mà máy tính kia chia sẻ với bạn, không bao giờ có micrô. Thư mục và định dạng nằm trong Cài đặt, Ghi hình.
+Người xem không còn ghi hình được trong phiên này.
+Dừng và lưu video
+Dừng và lưu clip
+Dừng và lưu âm thanh
+Máy tính kia không còn cho phép ghi hình. Phần đã ghi được lưu lại.
+Người xem đã bắt đầu ghi.
+Người xem đã ngừng ghi.
+Người xem đã lưu một ảnh chụp.
+Người xem đã bắt đầu lưu âm thanh hệ thống.
+Người xem đã ngừng lưu âm thanh hệ thống.
+Đã nhận tin nhắn. Hãy mở công cụ phiên.
+Hiển thị thư mục được chia sẻ
+Người kia đề nghị chia sẻ thư mục “%1” dưới dạng ổ đĩa%2. Hiển thị trên máy tính này? Các chương trình ở đây có thể mở%3 tệp trong đó cho đến khi phiên kết thúc.
+, chỉ đọc
+ và thay đổi
+Thư mục chia sẻ đã sẵn sàng. %1
+Công cụ phiên
+Chuyển sang chỉ xem
+Xóa quyền truy cập đã lưu
+Thu hồi quyền dùng bàn phím và chuột cho đến hết phiên này.
+Thiết bị này cần mã mới sau lượt kết nối này.
+Lần sau thiết bị này cần được phê duyệt. Ngừng chia sẻ để kết thúc lượt này.
+Không tắt được. Hãy tắt truy cập trước khi đăng nhập trong FluxDesk.
+Không xóa được quyền truy cập đã lưu. Hãy tắt truy cập trước khi đăng nhập trong FluxDesk.
+%1 đã kết nối - FluxDesk
+Tắt hỗ trợ khi không có người trực
+Kết thúc lượt này và từ chối các lượt mới cho đến khi bạn cho phép lại trong Teams, Không người trực.
+Bàn phím và chuột
+Chia sẻ tệp
+%1 tay cầm chơi game
+1 tay cầm chơi game
+Tay cầm chơi game
+Chế độ riêng tư
+Đang kết thúc lượt kết nối…
+Hiện
+Nhập mã mới
+Hiện %1
+Nhập mã mới cho %1
+Máy tính của bạn
+Máy tính trong %1
+Máy tính kia không nhận tệp trong phiên này, nên không dán gì cả.
+Các tệp đã sao chép không đến nơi, nên không có gì để dán.
+Không gửi cùng lúc được hơn %1 tệp và thư mục. Hãy đặt chúng vào một thư mục rồi sao chép thư mục đó.
+Không dán được tệp từ nơi này vào phiên. Trước hết hãy sao chép chúng vào một thư mục trên ổ đĩa của máy tính này.
+Ngừng lấy tệp đã sao chép (%1%)
+Ngừng lấy tệp đã sao chép
+Lấy tệp đã sao chép (%1)
+Lấy tệp đã sao chép
+Có tệp được sao chép trên máy tính kia. Để dán vào máy này, hãy chọn Phiên → Lấy tệp đã sao chép.
+Các tệp bạn đã sao chép ở đó sẽ về máy này khi bạn rời khỏi cửa sổ phiên.
+Các tệp đã sao chép đang được chuyển đến máy này. Sẽ có thông báo khi bạn dán được.
+Đã dừng. Các tệp đã sao chép vẫn ở máy tính kia.
+Các tệp đã sao chép không đến nơi, vì phiên đã kết thúc hoặc không còn chia sẻ chúng.
+Các tệp đã sao chép đang được chuyển từ phiên kia.
+Các tệp đã sao chép không đến nơi.
+Ở đó đã sao chép %1, sẽ không tự chuyển sang. Hãy chọn Phiên → Lấy tệp đã sao chép.
+Không tạo được thư mục riêng cho các tệp đã sao chép.
+Ở đó đã sao chép hơn %1 tệp và thư mục. Hãy đặt chúng vào một thư mục rồi sao chép thư mục đó.
+Máy tính kia không đọc được các tệp đã sao chép.
+Các tệp đã sao chép không còn ở đó để lấy. Hãy sao chép lại.
+Đã tạm dừng
+Đang lấy các tệp đã sao chép
+%1 từ máy tính kia đã có trong bảng nhớ tạm của bạn. Hãy dán vào nơi bạn cần.
+%1 mục từ máy tính kia đã có trong bảng nhớ tạm của bạn. Hãy dán vào nơi bạn cần.
+Không đọc được 1 tệp trên máy tính kia.
+Không đọc được %1 tệp trên máy tính kia.
+Máy tính này đang được dùng từ một thiết bị khác.
+%1 đang dùng máy tính này từ một thiết bị khác.
+Hãy giữ tiếp. Phiên sẽ kết thúc sau %1 giây.
+Để kết thúc phiên và khóa máy tính này, hãy giữ Esc trong ba giây.
+Hãy giữ tiếp. Bàn phím và chuột sẽ hoạt động lại sau %1 giây.
+Bàn phím và chuột ở đây đã bị chặn. Giữ Esc trong ba giây để dùng lại.
+Cáp treo núi Alps
+Không chia sẻ
+Đã thả vào %1.
+ %1 hiển thị nó.
+Đang chờ người ở đó cho phép quyền quản trị viên…
+Đang chờ lời nhắc của Windows ở đó. Phải có người ở đó chấp thuận bằng tài khoản quản trị viên.
+Quyền quản trị viên đang bật. Bàn phím và chuột của bạn cũng dùng được với các chương trình chạy bằng quyền quản trị viên ở đó. Lời nhắc của Windows ở đó vẫn ngoài tầm với.
+Máy chia sẻ không cho phép quyền quản trị viên.
+Máy chia sẻ đang trả lời một yêu cầu khác. Hãy thử lại sau giây lát.
+Hiện không dùng được quyền quản trị viên ở đó.
+Lời nhắc của Windows ở đó đã bị hủy. Quyền quản trị viên đang tắt.
+Không bật được quyền quản trị viên ở đó.
+Máy chia sẻ đã kết thúc quyền quản trị viên.
+Quyền quản trị viên đã kết thúc.
+Quyền quản trị viên ở đó đã kết thúc.
+Windows ở đó đang kiểm tra tài khoản. Nếu Windows hỏi thêm lần nữa, phải có người ở đó chọn Có.
+Tên hoặc mật khẩu đó không đúng ở máy đó. Mỗi lần sai khiến lần thử sau phải chờ lâu hơn.
+Tài khoản đó không phải quản trị viên của máy tính đó.
+Windows ở đó hiện không cho tài khoản này đăng nhập. Có thể tài khoản không có mật khẩu, đang bị khóa, hoặc bị một chính sách chặn.
+Dịch vụ Windows cho việc này đang tắt ở đó. Quản trị viên có thể bật dịch vụ: Secondary Logon.
+Nhập sai tên hoặc mật khẩu quá nhiều lần. Hãy chờ một lúc rồi thử lại.
+Nhập tên theo dạng: tên, DOMAIN\name hoặc name@domain.
+Nhập mật khẩu. Windows ở đó không nhận tài khoản không có mật khẩu.
+Mật khẩu đó dài hơn mức Windows cho phép, hoặc có dấu xuống dòng.
+Quyền quản trị viên
+Khi đó bàn phím và chuột của bạn cũng dùng được với các chương trình chạy bằng quyền quản trị viên ở đó. Người ở đó quyết định trước.
+Người ở đó có mật khẩu
+Hoặc nhập tài khoản quản trị viên của máy tính đó. Người ở đó thấy tên tài khoản, không thấy mật khẩu. Windows ở đó kiểm tra tài khoản, và không bên nào lưu lại.
+Tên tài khoản
+tên, DOMAIN\name hoặc name@domain
+Yêu cầu bằng tài khoản này
+Ai có mật khẩu quản trị viên?
+Người ở đó
+Tôi có
+Windows ở đó hỏi mật khẩu quản trị viên, hoặc chỉ cần đồng ý nếu người đó là quản trị viên.
+Nhập tài khoản quản trị viên của máy tính đó. Người ở đó thấy tên tài khoản, không thấy mật khẩu. Windows ở đó kiểm tra tài khoản, và không bên nào lưu lại.
+Yêu cầu
+Kết thúc quyền quản trị viên
+Đang chờ quyền quản trị viên…
+Yêu cầu quyền quản trị viên…
+Thao tác nhập của bạn trở lại cách thông thường, và các chương trình chạy bằng quyền quản trị viên ở đó sẽ không còn nhận nữa.
+Hỏi người ở đó. Khi họ cho phép và chấp thuận lời nhắc của Windows, bàn phím và chuột của bạn cũng dùng được với các chương trình chạy bằng quyền quản trị viên ở đó. Bạn vẫn không thao tác được trên lời nhắc của Windows.
+Đang bật quyền quản trị viên
+%1 cũng dùng được các chương trình chạy bằng quyền quản trị viên trên máy tính này. Lời nhắc của Windows vẫn ngoài tầm với. Quyền này kết thúc cùng phiên.
+người xem
+Một người xem đã yêu cầu quyền quản trị viên. Không cho phép khi còn người xem khác đang kết nối.
+Cho phép %1 dùng các chương trình chạy bằng quyền quản trị viên?
+Không cho phép
+Tiếp theo Windows sẽ hỏi quản trị viên.
+%1 đã nhập mật khẩu của tài khoản quản trị viên này: %2\nWindows có thể hỏi bạn thêm lần nữa. Hãy chọn Có. Bạn không cần nhập mật khẩu nào.
+Cho đến khi bạn kết thúc, %1 cũng dùng được các chương trình chạy bằng quyền quản trị viên ở đây, như trình cài đặt và cài đặt hệ thống. Lời nhắc của Windows vẫn ngoài tầm với. Quyền này kết thúc cùng phiên.\n\nNếu không trả lời trong 30 giây, yêu cầu sẽ không được cho phép.
+Windows đang kiểm tra tài khoản mà %1 đã nhập. Nếu Windows hỏi bạn, hãy chọn Có.
+Chấp thuận lời nhắc của Windows bằng tài khoản quản trị viên để cấp quyền quản trị viên cho %1.
+%1 đang có quyền quản trị viên. Kết thúc quyền này trong thông báo ở đầu màn hình.
+Quyền quản trị viên không được cho phép.
+Lời nhắc của Windows đã bị hủy. Quyền quản trị viên đang tắt.
+Không bật được quyền quản trị viên. Hãy giữ FluxScreen.exe cạnh FluxDesk.
+%1 đã kết thúc quyền quản trị viên.
+Quyền quản trị viên đã kết thúc vì trình trợ giúp của nó đã dừng.
+Tài khoản mà %1 đã nhập không đúng. Quyền quản trị viên đang tắt.
+Tài khoản mà %1 đã nhập không phải quản trị viên ở đây. Quyền quản trị viên đang tắt.
+Windows không cho tài khoản mà %1 đã nhập đăng nhập ở đây. Quyền quản trị viên đang tắt.
+Dịch vụ Secondary Logon của Windows đang tắt, nên không dùng được tài khoản khác ở đây. Quyền quản trị viên đang tắt.
+Nhập sai tài khoản quá nhiều lần. Quyền quản trị viên đang tắt.
+Dùng ít nhất %1 ký tự.
+Dùng nhiều nhất %1 ký tự.
+Bỏ dấu cách ở đầu và cuối.
+Mật khẩu này dễ đoán. Hãy dùng vài từ không liên quan với nhau.
+Mã từ ứng dụng xác thực
+Quét mã này bằng ứng dụng xác thực trên điện thoại, chẳng hạn ứng dụng bạn dùng cho tài khoản email. Sau đó nhập sáu chữ số mà ứng dụng hiện.
+Mã QR cho ứng dụng xác thực
+Hoặc nhập khóa này vào đó:
+Hãy cất khóa ở nơi an toàn. Với khóa này bạn có thể thiết lập điện thoại khác.
+Bật
+Đó không phải mã hiện tại. Hãy chờ mã tiếp theo. Nếu vẫn sai, hãy kiểm tra giờ trên cả hai thiết bị.
+Kết nối bằng địa chỉ
+Hiện máy tính này không có địa chỉ trong mạng riêng.
+Trên máy tính khác, nhập một trong các địa chỉ sau ở mục Kết nối với máy tính: %1
+Dùng được trong cùng mạng, trên Tailscale và qua các VPN khác. Yêu cầu từ internet không được trả lời.
+Mật khẩu cố định
+Ai biết mật khẩu này đều có thể kết nối khi không có ai ở đây. Sau năm lần nhập sai, thời gian chờ sẽ dài dần.
+Mật khẩu mới
+Để trống để giữ mật khẩu hiện tại
+Ít nhất %1 ký tự
+Gợi ý
+Hỏi thêm mã
+Từ ứng dụng xác thực trên điện thoại của bạn. Khi đó chỉ có mật khẩu thì không ai vào được.
+Tài khoản Tailscale không cần mật khẩu
+FluxDesk hỏi Tailscale trên máy tính này xem máy đang kết nối là của ai.
+Tài khoản
+
+Ở cửa sổ đăng nhập chỉ dùng được mật khẩu, vì ứng dụng Tailscale không chạy ở đó.
+Người vào theo cách này có thể
+Dùng chuột và bàn phím
+Đổi độ phân giải
+Khởi động lại và tắt máy tính này
+Dùng tay cầm chơi game
+Làm tối màn hình ở đây trong khi kết nối
+Mở terminal, mọi tệp và cổng mạng
+Mọi việc tài khoản này làm được trên máy tính này, không cần mật khẩu khác, cả khi màn hình đang khóa.
+Ghi hình phiên
+Khóa máy tính này khi họ rời đi
+Truy cập trước khi đăng nhập cũng dùng thiết lập này, sau khi bạn thiết lập hoặc cập nhật nó trong Khởi động và đăng nhập.
+Khi bạn đang đăng nhập vào một không gian làm việc, chỉ người trong đó mới kết nối được. Thiết lập này áp dụng lại khi bạn dùng Cá nhân.
+Tốt. Hãy ghi lại, vì mật khẩu sẽ không hiện lại.
+Mật khẩu mới sẽ đăng xuất mọi máy tính đã vào bằng mật khẩu hiện tại.
+Máy tính này chỉ giữ những gì cần để kiểm tra, không bao giờ giữ mật khẩu.
+Môi trường desktop này không làm tối được màn hình, cũng không chặn được bàn phím và chuột.
+%1 không phải tài khoản của một người trên Tailscale. Tài khoản có dạng name@example.com.
+Chọn nhiều nhất %1 tài khoản.
+Nhập tài khoản, hoặc tắt mục này.
+Nhập mật khẩu, hoặc tắt mục này.
+
+Không lưu được mật khẩu. Việc này cần 64 MB bộ nhớ trống.
+Không lưu được cài đặt. Xem lý do trong nhật ký.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chưa ai kết nối được bằng địa chỉ cho đến khi quản trị viên chấp thuận thay đổi cho truy cập trước khi đăng nhập.
+Danh sách người được kết nối mà không cần hỏi đã thay đổi. Để áp dụng cho truy cập trước khi đăng nhập, cần quản trị viên chấp thuận.
+%1 không nhận tệp trong phiên này.
+%1 mục
+Thả chuột để sao chép vào màn hình nền của máy tính này
+Sao chép vào %1
+%1 không nhận tệp
+Sao chép vào máy tính này
+FluxDesk · Duyệt tệp chia sẻ
+Chọn tối đa 96 tệp. Chỉ tên và kích thước được chia sẻ. Kéo một hàng vào một phiên để gửi hoặc yêu cầu tệp đó. Rút danh sách để ngừng chia sẻ.
+Bạn chia sẻ
+Bên kia chia sẻ
+Chia sẻ danh sách tệp…
+Rút danh sách
+Yêu cầu tệp đã chọn
+Gửi tệp được yêu cầu
+Xem xét từng yêu cầu trước khi gửi tệp.
+Chia sẻ tên và kích thước tệp
+Danh sách của bạn đã được rút. Các lượt truyền đang chạy vẫn tiếp tục.
+Đã gửi yêu cầu. Đợi lời đề nghị gửi tệp trong mục Tệp.
+Tệp đã thay đổi. Hãy xem lại và chia sẻ lại danh sách tệp.
+Chọn tối đa 96 tệp.
+Chọn các tệp thường, không ẩn, tối đa 1 GiB, tên không trùng và dùng được trên mọi hệ thống. Không gồm liên kết.
+Đã chia sẻ tên và kích thước. Mỗi tệp cần được đề nghị gửi riêng.
+Bên kia đã yêu cầu %1. Chọn Gửi tệp được yêu cầu để chấp thuận, hoặc rút danh sách.
+Bên kia đã rút danh sách.
+Bên kia đã chia sẻ một danh sách. Chọn Tệp → Duyệt để yêu cầu một mục.
+Đã yêu cầu %1. Đang chờ người gửi chấp thuận.
+Chọn một thư mục có tên trên máy này, không chứa liên kết.
+Có thư mục không truy cập được hoặc đã thay đổi.
+Xóa các liên kết, tên không được hỗ trợ và tệp không đọc được khỏi thư mục.
+Chọn thư mục có tối đa 2.048 mục.
+Thư mục có tên bị trùng hoặc quá nhiều thư mục lồng nhau.
+Chọn các tệp đọc được có tổng dung lượng dưới 128 MiB.
+Tệp đã thay đổi trong lúc chuẩn bị truyền.
+Tệp nén vượt quá giới hạn 128 MiB.
+Thư mục đã chọn không có mục nào hiển thị.
+Địa chỉ được phép kết nối
+Điều này được áp dụng thêm vào mọi thứ khác. Chỉ có địa chỉ thì không ai vào được.
+Ai được kết nối
+Mọi người
+Chỉ danh sách này
+Tất cả trừ danh sách này
+Địa chỉ và mạng
+Thêm các mạng của máy tính này
+Hiện máy tính này không ở trong mạng riêng nào.
+Hãy thêm ít nhất một địa chỉ hoặc mạng.
+Quá nhiều mục. Tối đa %1 mục. Một mạng tính là một mục.
+“%1” không phải địa chỉ, cũng không phải mạng. Hãy viết theo dạng 192.168.1.7 hoặc 192.168.1.0/24.
+Mỗi dòng một địa chỉ hoặc mạng. Máy chuyển tiếp ẩn địa chỉ, nên ai đi qua đó chỉ vào được khi đã có kết nối trực tiếp.
+Các thiết bị khác của bạn cũng chỉ chia sẻ danh sách máy tính từ đó.
+Mỗi dòng một địa chỉ hoặc mạng. Máy chuyển tiếp ẩn địa chỉ, nên các địa chỉ này vẫn có thể vào theo cách đó nếu có mã hoặc quyền truy cập đã lưu. Lựa chọn Chỉ danh sách này an toàn hơn.
+Chỉ %n
+Không ai
+Tất cả trừ %n
+Chọn Cập nhật truy cập trước khi đăng nhập trong Khởi động và đăng nhập để dùng ở màn hình đăng nhập.
+Dịch vụ truy cập trước khi đăng nhập chưa biết điều này. Cho đến khi biết, dịch vụ vẫn theo các địa chỉ trước đó.
+Cho phép %1 trên máy Mac này
+Còn một bước trước khi chia sẻ
+macOS yêu cầu bạn cho phép việc này một lần. Bật %1 trong từng cửa sổ mở ra. Trang này sẽ tự nhận biết.
+Mở cài đặt cho %1
+Hiển thị màn hình này
+Trong Cài đặt hệ thống, mục này có tên là Ghi màn hình.
+Trong Cài đặt hệ thống, mục này có tên là Trợ năng.
+Nếu macOS đề nghị thoát và mở lại %1, hãy chọn đề nghị đó. Bạn có thể tiếp tục ngay sau đó.
+Chỉ cho họ xem
+Đã cho phép
+Đã cho phép mọi thứ. Chọn Tiếp tục.
+Đã cho phép. Còn một mục nữa.
+Kiểm tra kết nối
+Đang kiểm tra
+Kiểm tra lại
+Đang kiểm tra kết nối của bạn…
+Máy tính này đang ở trong một mạng
+Internet hoạt động
+Kết nối trực tiếp hoạt động
+Máy tính này đang ngoại tuyến
+Sẵn sàng trên mạng này
+Mạng này yêu cầu bạn đăng nhập
+Chỉ sẵn sàng trên mạng này
+Mọi thứ đã sẵn sàng
+Sẵn sàng, qua máy chuyển tiếp
+Kết nối Wi-Fi hoặc cắm cáp mạng, rồi kiểm tra lại.
+Kết nối Internet đang tắt, nên chỉ máy tính cùng mạng mới kết nối được. Bạn có thể bật trong Cài đặt, Kết nối.
+Mở một trang web trong trình duyệt và đăng nhập vào mạng này, như ở khách sạn hay quán cà phê. Sau đó kiểm tra lại.
+Internet không phản hồi. Máy tính cùng mạng vẫn kết nối được. Kiểm tra kết nối Internet hoặc tường lửa, rồi kiểm tra lại.
+Máy tính khác có thể kết nối đến máy này từ mọi mạng.
+Máy tính khác có thể kết nối đến máy này từ mọi mạng. Mạng này chặn kết nối trực tiếp, nên hình ảnh phải đi đường vòng và có thể chậm hơn một chút.
+Không có mạng
+Kết nối Internet đang tắt
+Internet không phản hồi
+Dịch vụ kết nối gần nhất phản hồi trong %1 ms.
+Kết nối trực tiếp bị chặn ở đây
+Chưa kiểm tra kết nối trực tiếp
+Cách này cũng dùng được. Một máy chuyển tiếp sẽ truyền hình ảnh đã mã hóa.
+Không thể lưu tệp trên máy tính này.
+Máy tính này còn quá ít dung lượng trống.
+Tải xuống đã dừng. Kiểm tra kết nối internet rồi thử lại.
+Mạng của bạn trả về nội dung khác. Nếu mạng yêu cầu đăng nhập, hãy đăng nhập bằng trình duyệt trước.
+Máy chủ tải xuống không phản hồi. Hãy thử lại sau.
+Tệp nhận được bị hỏng. Hãy thử lại.
+Điều khiển con trỏ bằng tay
+Chỉ vào màn hình bằng ngón trỏ. Hình ảnh không bao giờ được hiển thị, lưu hay gửi đi.
+Tải xuống
+Cử chỉ
+Di chuyển
+Giơ ngón trỏ lên và di chuyển. Chỉ ngón này di chuyển con trỏ. Cử động chậm thì chính xác hơn.
+Nhấp
+Chạm ngón cái vào ngón trỏ.
+Nhấp đúp
+Chạm ngón cái vào ngón áp út, giữ các ngón khác giơ lên. Hoặc nhấp nhanh hai lần.
+Nhấp phải
+Chạm ngón cái vào ngón giữa, giữ các ngón khác giơ lên.
+Kéo
+Giữ ngón cái và ngón trỏ chạm nhau rồi di chuyển tay.
+Cuộn
+Giơ ngón trỏ và ngón giữa. Nâng lên để cuộn lên, hạ xuống để cuộn xuống. Càng xa càng nhanh.
+Nắm tay hoặc hạ tay xuống. Chuột của bạn luôn được ưu tiên.
+Tốc độ
+Con trỏ đi bao xa khi ngón tay di chuyển.
+Chậm
+Nhanh
+Độ ổn định
+Ổn định giúp che rung tay. Nhạy bám theo không trễ.
+Nhạy
+Ổn định
+Khoảng cách nhấp
+Các ngón phải gần nhau đến mức nào để nhấp.
+Chạm
+Gần
+Bàn tay
+Tay nào cũng được
+Trái
+Phải
+Tay nào di chuyển con trỏ.
+Tốt nhất ở trên hoặc dưới màn hình, cách khoảng một cánh tay.
+Nhấp đúp bằng ngón áp út
+Nhấp phải bằng ngón giữa
+Cuộn bằng hai ngón
+Đảo chiều cuộn
+Nâng ngón tay lên để cuộn xuống.
+Đổi trái và phải
+Cho camera đã hiện hình bạn như trong gương.
+Camera đã chọn (chưa kết nối)
+Tắt
+Lần đầu sẽ tải %1 MB từ Google. Sau đó hoạt động không cần internet.
+Chưa tải xong
+Đã có %1 trên %2 MB.
+Đang tải phần nhận diện bàn tay
+%1 trên %2 MB. Sẽ tự bật khi xong.
+Đang kiểm tra bản tải về
+Việc này mất một lát.
+Không thể tải xuống
+Không thể trong phiên này
+Wayland không cho ứng dụng di chuyển con trỏ. Đăng nhập bằng X11 để dùng điều khiển bằng tay.
+Cho phép ứng dụng này di chuyển con trỏ
+Bật trong mục Trợ năng của Cài đặt hệ thống. Sau đó sẽ tự tiếp tục.
+Đang bật camera
+Không tìm thấy camera
+Hãy cắm một camera. Nó sẽ tự khởi động.
+Camera không được phép
+Cho phép ứng dụng này dùng camera trong cài đặt quyền riêng tư của hệ thống.
+Camera không cho hình
+Có thể ứng dụng khác đang dùng, hoặc nắp che đang đóng. Vẫn tiếp tục thử.
+Cũng kiểm tra xem hệ thống có cho phép ứng dụng dùng camera không.
+Bản tải xuống có vấn đề
+Tải lại để dùng điều khiển bằng tay.
+Sẵn sàng
+Giơ ngón trỏ lên để điều khiển con trỏ.
+Đang theo tay phải
+Đang theo tay trái
+Chạm ngón cái vào ngón trỏ để nhấp.
+Các ngón đang chạm
+Di chuyển để kéo, hoặc mở ngón để thả.
+Đang cuộn
+Nâng hoặc hạ hai ngón tay.
+Tạm dừng do nắm tay
+Giơ ngón trỏ lên để tiếp tục.
+Chuột đang giữ con trỏ
+Tay sẽ điều khiển lại khi chuột đứng yên.
+Xóa bản tải (%1 MB)
+Do %1 viết dựa trên tài liệu hướng dẫn. Hãy đối chiếu với các mục được trích dẫn.
+mô hình ngôn ngữ của không gian làm việc
+Trợ lý của không gian làm việc không trả lời.
+Trợ lý của không gian làm việc không trả lời: %1.
+Thay vào đó, hãy thử tìm kiếm ngoại tuyến.
+Các mục hướng dẫn này khớp với câu hỏi.
+Hỏi trợ lý của không gian làm việc
+Chỉ gửi câu hỏi trong ô tìm kiếm đến %1, và chỉ khi bạn hỏi.
+Câu trả lời của trợ lý không gian làm việc
+Quay lại câu trả lời
+<p><small>Không gian làm việc trích từ bản tài liệu hướng dẫn của nó.</small></p>
+<p>Đang hỏi trợ lý của không gian làm việc…</p>
+Windows sẽ yêu cầu quản trị viên trên máy tính này. Chấp thuận một lần, những lần sau màn hình sẽ mở mà không hỏi.
+Môi trường desktop của bạn sẽ hỏi trên máy tính này. Hãy chọn màn hình ảo.
+Đang thêm màn hình ảo.
+Màn hình %1
+Chính
+Môi trường desktop đã ghi nhớ
+Chọn màn hình sau khi phê duyệt
+Sẽ không hỏi lại
+Môi trường desktop hỏi màn hình nào
+Môi trường desktop sẽ hỏi · Chỉ xem
+Không được hỗ trợ
+Môi trường desktop của bạn hỏi chia sẻ màn hình nào, và người khác có được dùng hay không.
+Môi trường desktop của bạn hỏi chia sẻ màn hình nào. Nó chỉ cho người khác xem.
+LITE
+Trang chủ
+Lịch sử
+Bản ghi
+Terminal, tệp và đường hầm trên máy tính khác
+Viết mã và văn bản cùng mọi người trong phiên
+Chia sẻ không gian làm việc với người khác
+Trợ giúp
+Trợ giúp và phím tắt    F1
+Tìm nhanh
+Tìm máy tính, cài đặt hoặc câu trả lời    %1
+Bản cập nhật
+Tác nhân AI đang bật
+Tác nhân AI
+Cá nhân
+Không gian làm việc
+Mở không gian làm việc hoặc tham gia nhóm
+Giao diện sáng
+Giao diện tối
+Các thiết bị khác của bạn…
+Giữ danh sách này giống nhau trên tất cả các thiết bị đó
+Bỏ qua thông báo
+Quyền truy cập đã lưu không dùng được. %1
+Truy cập trước khi đăng nhập đang dùng phiên bản khác của %1. Hãy cập nhật trong Cài đặt, Truy cập.
+Tác nhân AI không kết nối được: %1
+Giờ có thể chia sẻ máy Mac này.
+Tùy chọn phiên · Tùy chỉnh
+Tùy chọn phiên
+Máy tính này chỉ cho phép kết nối cục bộ.
+Máy tính này dùng dịch vụ kết nối riêng.
+Kết nối Internet được bật theo cài đặt của máy tính này.
+Tắt tùy chọn này để chỉ kết nối trong cùng mạng.
+Do không gian làm việc của bạn thiết lập
+Được thiết lập trên máy tính này
+Cả hai micrô
+Gửi micrô
+Nhận micrô
+Tắt micrô
+Tay cầm chơi game · không có ở đây
+Dịch vụ Windows che màn hình không phản hồi. Hãy khởi động lại PC này, hoặc thiết lập lại trong Khởi động và đăng nhập.
+Thiết lập chế độ riêng tư trên máy tính này?
+Thiết lập
+Trên môi trường desktop này, chỉ chính hệ thống mới chặn được bàn phím và chuột. Thao tác này thêm một dịch vụ nhỏ để làm việc đó trong lúc người xem làm việc ở đây. Cần quản trị viên chấp thuận một lần. Gỡ dịch vụ trong Cài đặt, Khởi động và đăng nhập.
+Thao tác này thêm một dịch vụ Windows nhỏ có thể che mọi cửa sổ trong lúc người xem làm việc ở đây. Windows yêu cầu quản trị viên một lần. Gỡ dịch vụ trong Cài đặt, Khởi động và đăng nhập.
+Chưa thiết lập được chế độ riêng tư. Hãy chấp thuận bằng tài khoản quản trị viên.
+Chưa thiết lập được chế độ riêng tư. Hãy chấp thuận lời nhắc của Windows bằng tài khoản quản trị viên.
+Hoạt động trong cùng mạng hoặc qua Internet. Không cần thiết lập.
+Cả hai máy tính cần có Internet. Liên kết không chứa địa chỉ cục bộ.
+Tham gia một mạng cục bộ, rồi nhấp Làm mới.
+Quản trị viên của bạn yêu cầu cả hai máy tính ở cùng mạng.
+Kết nối Internet đang tắt. Cả hai máy tính phải ở cùng mạng.
+Cả hai máy tính phải ở cùng mạng. Không cần Internet.
+Còn %1:%2
+Hãy chọn ít màn hình hơn
+Môi trường desktop này cho người khác xem màn hình, nhưng không cho dùng.
+Lần sau chọn màn hình khác
+Môi trường desktop của bạn sẽ hỏi lại. Thiết bị có quyền truy cập đã lưu phải chờ đến khi có người trả lời.
+Không tìm thấy màn hình đang hoạt động. Kết nối một màn hình rồi làm mới.
+Mọi mạng (khuyên dùng)
+Chỉ cùng mạng
+Chỉ qua Internet
+Chỉ qua %1
+Máy tính cá nhân, lịch sử và nhóm
+Hộp thư nhóm
+Đã đăng nhập vào %1. Mở hộp thư để xem lời mời.
+Nhập mã mà máy đó đang hiện, hoặc địa chỉ hay tên của nó.
+Đã chuyển đến hộp thư nhóm của bạn
+Mở hộp thư nhóm
+Chia sẻ máy tính này
+Chia sẻ với %1
+Chọn một thành viên nhóm
+Gửi lời mời
+Chọn người nhận
+Chia sẻ với một thành viên
+Gửi tệp và thư mục theo cả hai chiều. Thả vào đúng chỗ bạn muốn trên màn hình máy từ xa.
+Máy tính này yêu cầu đăng nhập nhóm.
+Không gian làm việc được quản lý
+Đăng nhập vào không gian làm việc được quản lý của bạn để chia sẻ hoặc kết nối.
+Đăng nhập để chia sẻ
+Đã sao chép liên kết
+Đã sao chép liên kết mời
+Sao chép liên kết
+Trợ giúp %1
+Bạn muốn biết điều gì?
+Tìm trong hướng dẫn ngoại tuyến
+Đoạn hướng dẫn phù hợp
+Kết nối hai máy tính
+Trên máy tính bạn muốn dùng, chọn Hiện mã. Nhập mã đó trên máy kia rồi chọn Kết nối. Sau đó chọn Cho phép.
+Truy cập máy tính của bạn bất cứ lúc nào
+Khi được hỏi, chọn Luôn cho máy tính này vào. Từ đó chỉ cần một cú nhấp là kết nối, kể cả sau khi khởi động lại. Thay đổi trong Cài đặt, Truy cập.
+Không kết nối được
+Giữ mã trên màn hình trong lúc bạn nhập. Nếu không phải do vậy, hãy kiểm tra kết nối trên cả hai máy tính.
+Trong phiên: mở menu
+Trong phiên: vào và thoát toàn màn hình
+Trong phiên: gửi hoặc xem tệp
+Trong phiên: đi đến một màn hình
+Trong phiên: xếp kề mọi màn hình
+Trong phiên: máy tính kế tiếp
+Trong phiên: thẻ kế tiếp
+Trong phiên: tình trạng kết nối
+Phần mềm tự do, bạn có thể chia sẻ theo AGPL 3.0, không kèm bảo hành. Xem LICENSE và NOTICE.
+%1 là phiên bản đã sửa đổi của FluxDesk.
+© 2026 Các tác giả FluxDesk. %1
+Kiểm tra kết nối của tôi
+Hiện tệp nhật ký
+Chọn ít nhất một màn hình.
+Máy tính này không ở trong mạng nào. Kết nối Wi-Fi hoặc cắm cáp rồi thử lại.
+Để phê duyệt trước, hãy tắt điều khiển, âm thanh, micrô và mọi công cụ cộng tác.
+Phê duyệt trước một lượt
+Cho phép %1 xem %2 màn hình đã chọn mà không hỏi lại? Họ có %3 phút để tham gia bằng ứng dụng xác thực. Việc xem kết thúc sau tối đa 15 phút. Hãy giữ FluxDesk mở.
+Đã phê duyệt xem trước
+Đã chuyển lời mời
+Đang chờ %1 kết nối qua %2.
+Cả hai máy tính phải ở cùng mạng.
+Ngừng chờ
+Nhập mã này trên máy tính kia
+Đang tạo lời mời
+Đang kiểm tra mạng này…
+xem %1 màn hình
+dùng chuột và bàn phím
+nghe âm thanh
+nghe micrô
+nói tại đây
+dùng camera và micrô của họ ở đây
+trò chuyện
+vẽ lên màn hình
+ghi hình
+chia sẻ camera
+dùng tay cầm chơi game
+bật chế độ riêng tư
+cho mượn thiết bị USB
+ Kết thúc sau %1 phút.
+ Kết thúc sau %1 phút không hoạt động.
+ Hình ảnh có hình mờ.
+Chữ ký của liên kết này không khớp. Hãy xin liên kết mới.
+%1, bằng tài khoản
+Terminal
+Remote Desktop (RDP)
+Cổng…
+SSH bằng tài khoản
+Qua máy chủ SSH của máy tính đó, nơi sẽ hỏi mật khẩu hoặc khóa
+Trước hết hãy nhập mã từ máy tính kia.
+Đang kết nối với máy tính kia
+Đang tìm máy đó trên mạng này…
+Đang tìm đường tốt nhất đến đó…
+Phiên riêng tư
+Cùng mạng
+Đã kết nối   ·   %1
+Đang gửi lời mời
+Đang kiểm tra quyền trong nhóm…
+Không ký được lời mời. Hãy kiểm tra ID của bạn trong mục Máy tính.
+Đang chờ máy tính kia
+Gửi liên kết này đến máy tính kia
+Dùng được từ mọi mạng. Bạn quyết định ai được vào ngay tại đây.
+Internet không phản hồi, nên chỉ dùng được trong cùng mạng. Bạn quyết định ai được vào ngay tại đây.
+Chỉ dùng được trong cùng mạng. Bạn quyết định ai được vào ngay tại đây.
+Không gian làm việc của bạn đã tắt tính năng này. Máy tính này lần nào cũng hỏi.
+Sau đó máy đó có thể kết nối bất cứ lúc nào mà không cần hỏi, kể cả khi không có ai ở đây. Bạn có thể thay đổi trong Cài đặt, Truy cập.
+Quản trị viên chấp thuận riêng cho truy cập trước khi đăng nhập.
+Không lưu được máy tính này.
+Đang kiểm tra quyền
+Đang xác minh lượt đã phê duyệt trước…
+Đang đối chiếu người này với danh sách của máy tính…
+Có người đang hỏi
+Màn hình bên kia cũng hiển thị số này. Nếu khác, hãy chọn Từ chối.
+Người này ở %1 và có mã của bạn. Chỉ cho phép nếu bạn biết đó là ai.
+Đã mời %1. %2
+Đang tiếp tục lượt kết nối…
+Ở đó đang hỏi có cho bạn vào không. Bạn có một phút.
+%1 · %2 · %3 · %4 màn hình
+Cho phép người xem thêm màn hình ảo?
+Thêm màn hình
+Thao tác này mở rộng màn hình nền của bạn và chia sẻ màn hình mới cho đến khi phiên kết thúc. Quyền điều khiển hiện có vẫn giữ nguyên.
+Người xem chính
+Đã thu hồi công cụ phiên.
+Đã thu hồi công cụ phiên. Tệp, bảng nhớ tạm và ghi hình cũng tắt cho các lượt sau.
+Đã thu hồi công cụ phiên cho lượt này. Không tắt được cho lượt sau.
+Đã thu hồi quyền dùng micrô
+Đang gửi và nhận
+Mic đang bật
+Đang nhận mic
+Có thể dùng mic
+%1   ·   Thu hồi quyền truy cập
+Một chương trình ở đây đang dùng camera của họ   ·   Dừng
+Camera của họ sẵn sàng cho chương trình ở đây   ·   Dừng
+Người xem cung cấp camera cho chương trình ở đây. Phê duyệt một lần với quyền quản trị viên.
+Chương trình ở đây chưa dùng được camera của người xem. Xem Cài đặt, Camera.
+Môi trường desktop của bạn hỏi chia sẻ màn hình nào. Hãy trả lời ở đó, và cho phép điều khiển từ xa nếu họ cần làm việc ở đây.
+Điều khiển từ xa không được cho phép khi môi trường desktop của bạn hỏi, nên họ chỉ xem được.
+Không có card đồ họa nào ở đây tạo được video cho người xem này, nên bộ xử lý làm việc đó. Nếu máy này chậm đi, hãy chọn Cân bằng trong Cài đặt.
+Hình ảnh được gửi như ở chế độ Cân bằng, vì máy này không tạo được video mà người xem hiển thị được.
++ %1 màn hình khác
+Gỡ màn hình ảo
+Đang gỡ màn hình ảo...
+Màn hình ảo (%1)
+Vai trò này trong nhóm chỉ được xem.
+Chọn màn hình, âm thanh, tệp và nhiều mục khác
+Hãy ngắt kết nối với máy tính kia trước khi chia sẻ máy này.
+%1 đã tham gia bằng cùng mã. Quản lý mọi người trong mục Người xem.
+Người xem (%1)
+Quản lý từng người xem. Khi bảng này mở, thao tác nhập từ xa bị tạm dừng.
+Ngừng mọi chia sẻ
+Người xem chính · %1
+Có người đang dùng máy tính này
+Có người đang xem màn hình này
+ đang dùng máy tính này
+ đang xem màn hình này
+Tắt micrô
+Sắp xếp tất cả màn hình…
+Cho biết màn hình của mọi máy tính nằm cạnh nhau thế nào. Con trỏ đi từ màn hình này sang màn hình khác theo cách đó.
+Xếp kề mọi phiên tại đây
+Trải các phiên ra mọi màn hình
+Hiện mọi phiên dưới dạng thẻ
+Lặp thao tác bàn phím và chuột đến %1 phiên
+Kết nối đang chờ
+Yêu cầu kết nối hoặc phê duyệt đã hết hạn.
+%1 không quay lại kịp. Hãy hiện mã mới để tiếp tục.
+Đang chia sẻ · Đã bàn giao
+Đang chia sẻ màn hình của bạn
+Quản lý quyền trong mục Người xem. Ngắt người xem chính sẽ kết thúc chia sẻ với tất cả.
+Đã mất kết nối, và các màn hình ở đây đã thay đổi từ đó. Hãy hiện mã mới để tiếp tục.
+Không đổi vai được. Hãy thử lại sau giây lát.
+Không ai kết nối kịp, nên mã không còn dùng được.
+Hiện mã mới
+Mở %1
+Kiểm tra bản cập nhật…
+Điều khiển bằng tay
+Thoát %1
+%1 - Sẵn sàng cho các thiết bị được phép
+%1 - Một tác nhân AI đang làm việc trên máy tính khác
+Máy tính đã lưu
+Kết nối với %1 bằng %2
+Liên kết hoặc lối tắt đó không dùng được ở đây. Thay vào đó, hãy nhập mã từ máy tính kia.
+Hãy kết thúc kết nối hiện tại, rồi mở lại liên kết.
+Lời mời sẽ đến hộp thư nhóm của bạn. Chọn Cá nhân để dùng liên kết.
+Kết nối với %1?
+Bạn đã mở lối tắt của máy này. %1 chỉ kết nối khi bạn chọn Kết nối.
+Máy tính đó không còn được lưu ở đây. Chọn Hiện mã trên máy đó rồi nhập mã tại đây.
+
+Bạn đã kết nối
+Cửa sổ đang mở
+
+Xem tất cả %1
+Quản lý
+Xem tất cả máy tính của bạn
+Quản lý máy tính của bạn
+Máy tính của bạn trên Tailscale
+
+Mã từ máy tính kia
+Mười hai chữ số. Liên kết mời cũng dùng được.
+
+Dán mã hoặc liên kết mời
+Mã đã đầy đủ. Chọn Kết nối.
+Mở SSH đến %1: terminal, tệp và đường hầm.
+Kết nối với máy tính tại %1.
+ID máy chia sẻ đã ký · %1
+Đây là liên kết mời. Chọn Kết nối.
+Xóa mã
+Chưa sao chép gì. Hãy nhập mã.
+Nội dung bạn sao chép không phải là mã, liên kết mời hay địa chỉ.
+
+Tùy chọn
+Thêm tùy chọn chia sẻ
+Dùng máy tính này
+Chỉ xem
+Họ thấy màn hình, dùng chuột và bàn phím, nghe âm thanh và sao chép tệp.
+Họ thấy màn hình và không thể thay đổi gì.
+
+
+
+Hiện một mã để nhập trên máy tính kia
+Cách kết nối hai máy tính
+Mở %1 trên cả hai máy tính.
+Trên máy tính bạn muốn dùng, chọn Hiện mã.
+Nhập mã đó ở đây, chọn Kết nối, rồi chọn Cho phép ở bên kia.
+
+Sao chép địa chỉ
+Không hiện máy tính trên mạng này
+Bạn có thể hiện lại trong Cài đặt, Kết nối.
+Không hiện máy tính trên Tailscale
+Bước %1%2
+, xong
+Hiện cửa sổ
+Cửa sổ đang mở (%1)
+Chọn ai được xem.
+%1 cũng có thể kết nối bất cứ lúc nào.
+1 máy tính
+%1 máy tính
+Hiện một mã để cho người khác vào.
+Chọn Hiện mã trên %1, rồi nhập mã tại đây.
+Đổi tên…
+Đổi tên máy tính
+Tên trên máy tính này
+Đặt lên màn hình nền
+Không tạo được lối tắt trên màn hình nền.
+Lối tắt đến %1 đã có trên màn hình nền của bạn.
+Nhóm và nhãn…
+Xóa khỏi danh sách này…
+Xóa máy tính
+Xóa %1 khỏi danh sách này? Để kết nối lại, bạn cần mã mới từ máy đó.
+Xóa %1 khỏi danh sách này? Để kết nối lại, hãy nhập địa chỉ của nó.
+Không xóa được máy tính này.
+Máy tính kia đã gửi lời mời mà phiên bản này không dùng được. Hãy cập nhật %1 trên cả hai máy tính.
+Không máy nào trên mạng này đang hiện mã đó.
+Không máy nào trên mạng này đang hiện mã đó. Để tìm xa hơn, hãy bật kết nối Internet trong Cài đặt.
+Đã mất kết nối. Phiên sẽ tự tiếp tục nếu máy tính kia phản hồi kịp.
+%1 hiện đang hiển thị %2.
+%1 đã trở về độ phân giải riêng.
+Máy chia sẻ không cho phép độ phân giải khác.
+Máy chia sẻ không thay đổi được màn hình %1.
+Hiện máy chia sẻ không cung cấp độ phân giải đó.
+Đang chờ máy chia sẻ cho phép %1…
+Đã sắp xếp các màn hình.
+Máy chia sẻ đang bận với một thay đổi khác. Hãy thử lại sau giây lát.
+Các màn hình ở đó đã thay đổi trong lúc này. Hãy xem lại.
+Máy chia sẻ không sắp xếp được các màn hình.
+Một màn hình đã đổi sang kích thước mà phiên này không truyền được.
+Máy tính này tắt theo yêu cầu của người xem.
+Máy tính này khởi động lại theo yêu cầu của người xem.
+Đang chờ máy chia sẻ cho phép tắt máy…
+Đang chờ máy chia sẻ cho phép khởi động lại…
+Máy chia sẻ không cho phép.
+Hiện máy chia sẻ không tắt được.
+Hiện máy chia sẻ không khởi động lại được.
+Máy chia sẻ không tắt được.
+Máy chia sẻ không khởi động lại được.
+Máy chia sẻ đang tắt.
+Máy chia sẻ đang khởi động lại.
+Không thể tiếp tục lượt kết nối này nữa.
+Không thể tiếp tục lượt kết nối này nữa. Hãy xin lời mời mới.
+Người xem không chứng minh được lần phê duyệt trước. Hãy gửi lời mời mới.
+Một người xem đã yêu cầu độ phân giải khác. Không cho phép khi còn người xem khác đang kết nối.
+Cho phép %1 đổi màn hình %2 sang %3?
+Màn hình sẽ giữ như vậy cho đến khi phiên kết thúc hoặc bạn chọn Khôi phục màn hình. Các cửa sổ ở đây có thể bị dịch chuyển.
+Đổi độ phân giải
+Cho phép %1 tắt máy tính này?
+Cho phép %1 khởi động lại máy tính này ở chế độ an toàn?
+Cho phép %1 khởi động lại máy tính này?
+Các chương trình ở đây có thể yêu cầu lưu công việc. Phiên sẽ kết thúc và không ai kết nối được cho đến khi máy tính này được bật lại.
+Windows khởi động với trình điều khiển cơ bản và quyền truy cập trước khi đăng nhập của %1. Phiên kết thúc ngay, và lần khởi động lại sau chế độ an toàn sẽ trở lại bình thường.
+Các chương trình ở đây có thể yêu cầu lưu công việc. Phiên sẽ kết thúc ngay. Thiết bị đã lưu sẽ tự kết nối lại khi máy tính này hoạt động trở lại.
+Tắt
+Khởi động lại
+Các màn hình của bạn đã trở về độ phân giải riêng.
+Đã đổi cho người xem: %1.
+%1 đã quay lại sau khi mất kết nối. Lượt kết nối tiếp tục theo phê duyệt cũ.
+Nếu không trả lời trong 30 giây, yêu cầu sẽ không được cho phép.
+Chặn yêu cầu
+%1 giờ cũng được phép kết nối. Thiết bị này do %2 đưa vào.
+Đang chờ người xem quay lại
+Đang chờ %1 quay lại
+Đã mất kết nối. Lượt kết nối sẽ tiếp tục theo phê duyệt cũ nếu cùng thiết bị đó quay lại kịp. Không ai khác dùng được.
+1 màn hình
+%1 màn hình
+Phím tắt trong phiên
+Các phím này dành cho ứng dụng này khi bạn dùng máy tính khác. Mọi thứ khác bạn gõ đều được gửi sang đó. Nhấp vào một ô rồi nhấn các phím, hoặc xóa trống ô để nhường chúng cho máy tính kia.
+Đi đến một màn hình (1 đến 9)
+Không có
+Dùng phím tắt mặc định
+Tốc độ con lăn chuột
+Con lăn hoặc hai ngón tay cuộn xa bao nhiêu trên máy tính khác.
+Đảo chiều con lăn
+Trên máy tính khác, lăn lên sẽ cuộn xuống. Ở đây không có gì thay đổi.
+Đổi nút chuột trái và phải
+Trên máy tính khác, nút phải để chọn và nút trái để mở menu.
+Thay đổi…
+Thay đổi phím tắt trong phiên
+Các phím để mở menu, đi đến một màn hình và nhiều việc khác. Mọi phím còn lại được gửi sang máy tính kia.
+Sẽ mở lại ngay khi có phản hồi: %1
+Không mở
+%1 không còn cho phép máy tính này. Hãy xin mã mới.
+Đã khôi phục kết nối.
+Lựa chọn màn hình không được hỗ trợ. Hãy chọn ít màn hình hơn hoặc màn hình nhỏ hơn.
+Không tạo được danh tính TLS. Hãy kiểm tra hỗ trợ OpenSSL.
+Mạng này không dùng được. Làm mới danh sách hoặc chọn Tự động.
+Dán lời mời FluxDesk đầy đủ.
+Liên kết này dẫn tới Tailscale, nhưng máy tính này chưa kết nối Tailscale.
+Lời mời cục bộ này yêu cầu cùng mạng. Hãy xin liên kết Tự động để kết nối qua Internet.
+Không tạo được lời mời bảo mật.
+Ghép đôi lại hai máy tính này bằng lời mời mới.
+Máy tính đã lưu không hợp lệ.
+Tham gia cùng mạng hoặc xin lời mời mới.
+Không mở được kết nối thiết bị đã lưu.
+Thiết bị kia đã ngắt kết nối.
+Liên kết này chỉ dùng được trong cùng mạng. Tham gia mạng đó hoặc xin liên kết Tự động mới.
+Quản trị viên của bạn chỉ cho phép kết nối trong cùng mạng.
+Kết nối Internet đang tắt. Hãy bật trong Cài đặt hoặc tham gia cùng mạng.
+Không bắt đầu được kết nối. Kiểm tra mạng của bạn rồi thử lại.
+Không nhận thêm được người xem.
+Người xem kia đã rời đi trước khi phiên bắt đầu.
+Máy tính kia hiện không nhận được ai. Hãy thử lại sau giây lát.
+Không liên lạc được máy tính này. Hãy đảm bảo FluxDesk đang mở và bạn vẫn còn quyền truy cập.
+Lời mời qua Internet không hợp lệ.
+Luồng Internet không hợp lệ.
+Kết nối thất bại.
+Người xem này ở ngoài mạng cục bộ đã chọn.
+Địa chỉ của máy đó không được phép kết nối ở đây.
+Máy tính kia đã từ chối kết nối này. Có thể máy đó chỉ nhận kết nối từ một số địa chỉ nhất định.
+Danh tính máy chia sẻ không khớp. Hãy xin lời mời mới.
+Thiết bị kia đã ngừng phản hồi.
+Hàng đợi mạng đã đầy. Giảm tốc độ luồng rồi kết nối lại.
+Thiết bị kia đã ngừng đọc dữ liệu.
+Không ghi được vào kết nối.
+Kích thước tin nhắn không hợp lệ.
+Luồng không hợp lệ hoặc không tương thích.
+Không dùng được màn hình ảo. Các màn hình gốc của bạn vẫn đang kết nối.
+Kiểm tra các màn hình rồi ghép đôi lại.
+Phê duyệt đã hết hạn. Hãy tạo lời mời mới.
+Có người tại máy tính này đã kết thúc phiên.
+Không có âm thanh hệ thống trên thiết bị này.
+Khung hình quá lớn. Hãy giảm độ phân giải chia sẻ.
+Kết nối quá thời gian chờ. Kiểm tra mạng của bạn rồi thử lại.
+Kết nối quá thời gian chờ. Kiểm tra lời mời và mạng.
+Người xem đang ở một địa chỉ không được phép kết nối ở đây.
+Thỏa thuận màn hình ảo đã hết hạn.
+Quyền của nhóm đã hết hạn.
+Đã đạt giới hạn thời lượng phiên.
+Phiên đã đóng do không hoạt động.
+Kết nối bị gián đoạn. Đang chờ mạng...
+Máy tính đó đang điều khiển máy này. Nếu hai máy điều khiển lẫn nhau, con trỏ sẽ chạy vòng tròn. Trước hết hãy ngắt kết nối máy đó.
+%1 cần plugin OpenSSL của Qt và OpenSSL 3 có TLS 1.3. Hãy cài môi trường chạy phù hợp với bộ xử lý này hoặc cài lại %2.
+%1 đang chạy rồi. Mở từ khay hệ thống hoặc thanh tác vụ.
+Nhóm và nhãn
+Chúng sắp xếp danh sách của bạn và giúp tìm %1 trong đó. Chỉ bạn nhìn thấy.
+Phân cách bằng dấu phẩy
+Hãy chạy một lần trong terminal.
+Claude Code
+%1 Các phiên Claude Code mới sẽ tự kết nối. Hãy khởi động lại phiên đang mở.
+%1 Codex tự khởi động trình kết nối của %2 và không cần khóa.
+Gemini CLI
+Chọn Cài vào VS Code, hoặc thêm nội dung này vào mcp.json (MCP: Open User Configuration).
+Chọn Cài vào VS Code, hoặc chạy lệnh này trong terminal.
+Cài vào VS Code
+Chọn Cài vào Cursor, hoặc thêm nội dung này vào ~/.cursor/mcp.json.
+Cài vào Cursor
+~/Library/Application Support/Claude/claude_desktop_config.json
+Claude Desktop
+Thêm nội dung này vào %1 (Settings, Developer, Edit Config), rồi thoát Claude và mở lại.
+GitHub Copilot CLI
+Thêm nội dung này vào ~/.copilot/mcp-config.json.
+Thêm nội dung này vào cấu hình MCP của Windsurf (Cascade, MCP servers, View raw config), rồi làm mới.
+Thêm nội dung này vào tệp cài đặt của Zed (zed: open settings file).
+%1 opencode tự khởi động trình kết nối của %2 và không cần khóa.
+Cline
+Tác nhân khác · HTTP
+Dành cho tác nhân kết nối đến một URL (Streamable HTTP). Khóa nằm trong tiêu đề Authorization.
+Tác nhân khác · lệnh
+Dành cho tác nhân khởi động một lệnh (stdio). Tác nhân khởi động %1 khi cần và không cần khóa.
+vừa xong
+1 phút trước
+%1 phút trước
+lúc %1
+%1 · Tác nhân AI
+Cho phép tác nhân AI
+Các tác nhân như Claude Code, Codex, Cursor hoặc VS Code có thể vận hành %1 trên máy tính này qua MCP: kết nối đến máy tính, xem và điều khiển màn hình của chúng, chia sẻ máy này và đổi cài đặt, giống như bạn. Tính năng tắt cho đến khi bạn bật, và chỉ chương trình trên máy này có khóa mới kết nối được.
+Trên các máy tính cho phép máy này dùng terminal, tác nhân cũng có thể chạy lệnh, sao chép tệp theo cả hai chiều và giao việc cho Claude Code ở đó.
+Kết nối một tác nhân
+Tác nhân
+Thiết lập cho tác nhân này
+Cổng
+Dùng cổng này
+Khóa mới
+Các tác nhân đã thiết lập trước không kết nối được cho đến khi nhận thiết lập mới.
+Khóa trong phần thiết lập cho phép một chương trình vận hành %1. Hãy giữ bí mật. Khóa mới sẽ chặn mọi tác nhân đã được thiết lập bằng khóa cũ.
+%1 không mở được. Hãy sao chép thiết lập.
+%1 đã kết nối.
+%1 dùng công cụ lần cuối %2.
+Một tác nhân
+Đang tắt. Không tác nhân nào vận hành được %1.
+Đang bật. Tác nhân kết nối tại %1.
+Đang bật, nhưng tác nhân không kết nối được: %1
+Claude Code trên máy tính này đã được thiết lập. Các phiên mới sẽ tự kết nối. Hãy khởi động lại phiên đang mở.
+Tác nhân AI
+Tác nhân AI không kết nối được
+%1 đang làm việc
+Tác nhân AI có thể vận hành %1 qua MCP. Nhấp để thay đổi.
+Thêm màn hình ảo
+Cho phép họ dùng camera và micrô của họ ở đây
+Dành cho người được dùng chuột và bàn phím. Khi đó camera và micrô của họ hoạt động trong các chương trình trên máy này, như gọi video.
+Đang tìm…
+Micrô cho chương trình ở đây
+Khi bạn kết nối đến máy tính khác
+Bật camera hoặc micrô trong menu của phiên. Lựa chọn được nhớ cho từng máy tính. Camera chỉ bật khi một chương trình ở đó dùng, và có huy hiệu báo.
+Chưa gỡ được camera: %1.
+Chưa thiết lập được camera: %1.
+Chưa thiết lập được micrô: %1.
+Chưa gỡ được micrô: %1.
+Sẵn sàng. Chương trình ở đây có thể chọn.
+Không thể ở đây: %1.
+Sẵn sàng cho chương trình tìm camera qua PipeWire. Thiết lập để có trong mọi chương trình.
+Thiết lập một lần. Sau đó macOS yêu cầu bạn cho phép trong Cài đặt hệ thống.
+Thiết lập một lần. Cần quản trị viên.
+Sẵn sàng. Chọn “%1” làm micrô trong chương trình ở đây.
+Thiết lập một lần. Cần quản trị viên, và âm thanh ngắt một lát.
+Windows cần cáp âm thanh ảo cho việc này. VB-CABLE là một loại, và nhà phát triển xin quyên góp. Cài xong sẽ tự được nhận.
+Tải VB-CABLE
+Hãy cài pactl của PulseAudio hoặc PipeWire cho việc này.
+Đang chờ bạn phê duyệt…
+Chia sẻ micrô của tôi
+Nhận mic trên %1
+Cho người xem dùng micrô của tôi
+Gửi micrô của tôi đến máy chia sẻ
+Hãy cho phép truy cập micrô trong Cài đặt hệ thống.
+Khử tiếng vọng
+Loại giọng của phía bên kia khỏi micrô của bạn khi giọng đó phát ra loa của bạn.
+Đang nhận micrô của người xem
+Đang nhận micrô của máy chia sẻ
+Đầu ra mặc định
+đầu ra mặc định
+%1 cho ứng dụng khác
+Để dùng cho ứng dụng khác, cài pactl từ PulseAudio hoặc PipeWire
+Đang tìm thiết bị âm thanh…
+Cho ứng dụng khác, với tên “%1”
+Để dùng cho ứng dụng khác, cài %1 hoặc một cáp âm thanh ảo
+Để dùng cho ứng dụng khác, cài một cáp âm thanh ảo như VB-CABLE
+Máy đó ở %1 trên mạng này. Màn hình kia cũng hiện số này. Nếu khác, hãy chọn Từ chối.
+Mã xác minh
+Họ có thể
+Luôn cho máy tính này vào
+Sau đó cũng không cần hỏi, kể cả khi không có ai ở đây. Bạn có thể dừng việc này trong Cài đặt, Truy cập.
+Hệ thống của bạn chưa cho FluxDesk hiển thị hoặc điều khiển máy tính này. Hãy chọn Hiện mã một lần để thiết lập.
+Hiện không chia sẻ được máy tính này. Hãy xem trang Chia sẻ.
+Đang cho vào
+Máy tính kia đang kết nối.
+Máy tính kia không còn chờ nữa. Máy đó có thể hỏi lại.
+Đang chuẩn bị lời mời…
+Sao chép lời mời
+Cho phép điều khiển
+Cho phép người xem
+Thu hồi điều khiển
+Bàn giao
+Ngắt người xem đầu tiên và giữ nguyên quyền cùng giới hạn phiên của người xem này. Những người tham gia bằng liên kết mời cũng bị ngắt.
+Không ký được lời mời người xem.
+Chỉ cùng mạng. Hãy gửi liên kết một cách riêng tư. Những người xem khác có thể thấy màn hình này.
+Hãy gửi liên kết dùng một lần một cách riêng tư. Những người xem khác có thể thấy màn hình này.
+Đã chuyển lời mời. Cả hai máy tính phải ở cùng mạng.
+Đã chuyển lời mời. Đang chờ người xem…
+Đến bằng liên kết mời. Sẽ tham gia khi người xem đầu tiên được cho vào.
+Đang tham gia bằng liên kết mời…
+So mã của người xem trước khi phê duyệt   ·   %1
+Xác nhận người xem ở %1 trước khi phê duyệt.
+Lần sau máy đó phải hỏi lại. Lượt này tiếp tục cho đến khi bạn dừng.
+Đã thu hồi điều khiển. Chỉ xem.
+Người xem chính
+Đã bàn giao cho %1. Xóa người xem chính sẽ ngừng mọi chia sẻ.
+Đã kết nối · bàn phím và chuột
+Đã kết nối · chỉ xem
+tay cầm chơi game
+Người xem đã ngắt kết nối.
+Đang tham gia bằng quyền truy cập đã lưu…
+Mời thêm người xem
+Mỗi người xem được mời ở đây cần phê duyệt riêng. Tất cả những ai mở liên kết mời của bạn sau người xem đầu tiên sẽ tham gia mà không cần phê duyệt và cũng được liệt kê ở đây. Thao tác nhập từ xa tạm dừng khi bảng này mở hoặc còn lời mời đang chờ. Đóng bảng để tiếp tục. Bảng tự đóng sau 30 giây không có hoạt động. Bàn giao sẽ ngắt người xem đầu tiên và giữ quyền của người xem đã chọn.
+Mời người xem
+Cho phép người xem này điều khiển toàn bộ máy
+Cho phép chia sẻ tệp với người xem này
+Cho phép tay cầm chơi game từ người xem này
+Đã hết chỗ cho người xem
+Không còn thành viên nào đủ điều kiện
+Quyền của không gian làm việc đã hết hạn.
+Người xem cá nhân %1
+Người xem %1
+Mượt mà
+Chi tiết nét
+Màu chính xác
+Cân bằng
+Trạng thái
+%1 ms
+%1 Mb/s
+%1    Rảnh    %2 RTT
+%1    %2 fps    %3
+%1 RTT
+%1  ·  %2  ·  %3\n%4  ·  %5  ·  %6\nRTT mạng %7   /   Mã hóa %8   /   Giải mã %9\nACK khung hình   %10 trung vị   /   %11 p95\nTính từ khi khung hình sẵn sàng đến khi gửi cho người xem và nhận ACK trả về.\nKhông gồm thời gian chờ chụp và làm mới màn hình thực.
+Điều khiển từ xa
+Điều nhịp %1 Mbps
+Điều nhịp cục bộ
+Hiệu năng luồng
+Đang chờ
+ACK khung hình  p95
+Trung vị
+RTT mạng
+%1 fps    ·    %2    ·    %3
+Đang chờ cập nhật
+p95   /   60 giây qua
+Mục tiêu 20 ms
+%1 fps
+Video
+Mã hóa
+Giải mã
+Đang chờ video
+Rảnh
+Không ai trả lời khi môi trường desktop của máy này hỏi chia sẻ màn hình nào.
+Việc chia sẻ màn hình đã bị từ chối khi môi trường desktop của máy này hỏi.
+Môi trường desktop của máy này đã ngừng chia sẻ màn hình. Điều đó xảy ra khi có người ở đây kết thúc chia sẻ hoặc màn hình bị khóa.
+Chia sẻ màn hình đã dừng. Tính năng này cần có portal của chính môi trường desktop và PipeWire để hoạt động.
+Không ai ở đó trả lời khi môi trường desktop của máy đó hỏi chia sẻ màn hình nào. Phải có người chọn một lần ở đó và để môi trường desktop ghi nhớ.
+Có người tại máy tính đó đã từ chối chia sẻ màn hình.
+Môi trường desktop của máy tính đó đã ngừng chia sẻ màn hình. Có người ở đó đã kết thúc chia sẻ, hoặc màn hình bị khóa.
+Đang kiểm tra…
+Đang kiểm tra xem có liên lạc được máy tính này không.
+Sẵn sàng kết nối.
+Không phản hồi. Ở đó FluxDesk đã đóng hoặc đang trong một phiên, hoặc máy tính đã tắt.
+Không có quyền truy cập
+Máy tính này không còn cho phép thiết bị này. Hãy xin mã mới.
+Đã kết nối
+Bạn đang có một phiên mở với máy tính này.
+Máy tính này chưa cho thiết bị này vào. Hãy kết nối một lần bằng mã từ máy đó, hoặc bằng địa chỉ và mật khẩu của máy.
+Cần mã mới
+Máy tính này chỉ cho bạn vào một lần với mỗi mã.
+Sẵn sàng kết nối. Máy đó sẽ hỏi mật khẩu, trừ khi đã biết bạn.
+FluxDesk ở đó không trả lời. Nó đã đóng, hoặc kết nối bằng địa chỉ đang tắt.
+tệp lớn hơn %1
+phần đầu của tệp không giống PDF
+tệp có %1 trang, nhiều hơn %2
+trang %1 có kích thước không dùng được
+không sao chép được trang %1
+Windows báo lỗi %1
+Windows không dựng được tệp
+tệp không phải PDF đọc được
+tệp không có trang nào
+không vẽ được trang %1
+tệp không phải PDF đọc được (lỗi QPdfDocument %1)
+bắt đầu in
+bắt đầu trang %1 trên %2
+hoàn tất in
+FluxDesk · Xem trước khi in trên máy này
+lpadmin không chạy nên không thêm được máy in.
+Thêm máy in cần quyền quản trị viên trên máy tính này.
+Thêm máy in cần tài khoản quản trị viên ở đây, hoặc là thành viên của nhóm lpadmin.
+Không thêm được máy in.
+Không dùng được tên của tài khoản này để giới hạn người được in.
+Không chuẩn bị được máy in.
+Tìm công cụ, cài đặt và bản ghi cục bộ
+Tìm trong công cụ, cài đặt và bản ghi cục bộ
+Kết quả
+↑ ↓   Di chuyển          Enter   Mở          Esc   Đóng
+  ·  1 kết quả
+  ·  %1 kết quả
+đã lưu gần đây máy tính kết nối lại %1
+ssh shell lệnh console bảng điều khiển sftp đường hầm tunnel chuyển tiếp cổng %1
+SSH bằng tài khoản trên %1
+Terminal trên %1
+Tệp trên %1
+Remote Desktop trên %1
+rdp windows đăng nhập máy tính từ xa
+Cổng của %1
+viết cùng nhau lập trình cặp trình soạn thảo văn bản ghi chú trực tiếp tài liệu chỉ xem mã nguồn
+Kết nối bằng mã
+lời mời tham gia liên kết từ xa dán truy cập thiết bị nhập chữ số mã
+gửi tệp truyền chuyển thư mục nhận
+chia sẻ máy tính này mời người khác vào
+chia sẻ màn hình tạo lời mời liên kết tùy chọn
+Tất cả máy tính
+thiết bị nhóm tham gia đã xác minh tin cậy id máy chia sẻ ký đánh thức lan rdp vnc
+Thêm máy tính
+mới lưu thiết bị địa chỉ thêm
+đồng bộ cùng danh sách máy tính sổ địa chỉ laptop máy tính xách tay điện thoại
+terminal shell máy chủ console bảng điều khiển lệnh sftp tệp đường hầm tunnel chuyển tiếp cổng socks khóa ssh
+Lịch sử cục bộ
+hoạt động sự kiện phiên xuất ghi chú
+lưu trữ video âm thanh tệp chỉ mục lưu giữ dọn dẹp
+Nhóm · %1
+hộp thư lời mời khách trình duyệt cá nhân đăng xuất
+Thành viên
+người nhận tin nhắn liên hệ
+Thiết bị
+đăng ký đánh thức
+Không người trực
+máy tính của tôi kết nối hỗ trợ không cần hỏi màn hình đăng nhập khởi động lại
+Hỗ trợ
+phiếu yêu cầu hỗ trợ
+Chính sách
+quyền quy tắc
+Kiểm tra hoạt động
+mức sử dụng báo cáo nhật ký
+Tham gia nhóm
+teams nhóm không gian làm việc đăng nhập sso khóa
+gửi tệp truyền thư mục nhận PDF quyền
+Chọn kết nối
+mạng internet lan tự động cục bộ wifi wi-fi địa chỉ
+Quyền dùng chuột và bàn phím
+điều khiển quyền nhập liệu chỉ xem
+Âm thanh và micrô
+âm thanh quyền nghe nói giọng nói
+quyền công cụ tệp bảng nhớ tạm hình mờ trò chuyện ghi hình bảng trắng camera hết giờ giới hạn thời gian lời mời thời hạn
+Mở cửa sổ trên một màn hình cụ thể
+nơi mở vị trí cục bộ màn hình
+Chất lượng hình ảnh
+video chế độ luồng cài đặt weave lossless studio motion codec cân bằng mượt
+Kích thước hình ảnh
+độ phân giải kích thước điểm ảnh chất lượng cài đặt
+Số hình mỗi giây
+tốc độ khung hình fps cài đặt
+Giới hạn tốc độ cho mỗi màn hình
+tốc độ bit điều nhịp mbps cài đặt băng thông mục tiêu
+Kết nối qua Internet
+cài đặt máy chuyển tiếp công cộng riêng n0 mạng từ xa cho phép
+máy chuyển tiếp relay máy chủ riêng tự vận hành công cộng token nhập xuất internet cài đặt
+Proxy
+http socks5 proxy máy chủ công ty mạng tường lửa cài đặt
+kiểm tra mạng internet sự cố tường lửa chậm ngoại tuyến không kết nối được
+Số liệu sử dụng ẩn danh
+đo lường từ xa phân tích quyền riêng tư theo dõi cài đặt chia sẻ aptabase
+Điều khiển
+con lăn cuộn tốc độ chiều đảo tự nhiên đổi nút thuận tay trái phím tắt phím cài đặt
+Camera và micrô
+webcam camera máy ảnh micrô mic cuộc gọi video ảo zoom teams meet cài đặt
+ghi hình video phiên phim quay mp4 webm thư mục tự động cài đặt
+Khởi động và đăng nhập
+khởi động đăng nhập boot máy tính từ xa windows mật khẩu mã pin
+Máy tính được phép
+thiết bị được phép tin cậy luôn cho phép xóa quyền truy cập phê duyệt bất cứ lúc nào
+mật khẩu cố định tailscale vpn địa chỉ ip tên máy tính không người trực không cần mã
+Cỡ chữ và độ tương phản
+trợ năng lớn chữ to phông thu phóng thị lực dễ đọc độ tương phản cao
+Dùng giao diện sáng
+Dùng giao diện tối
+giao diện chế độ màu sắc
+Trợ giúp và phím tắt
+hướng dẫn ghép đôi chỉ dẫn
+Kiểm tra bản cập nhật
+cập nhật nâng cấp phiên bản mới bản phát hành tải xuống cài đặt
+mcp model context protocol claude code codex cursor copilot gemini vs code tác nhân tự động hóa ai trợ lý
+%1:%2 đã cố chuyển phiên tiếp đến %3. FluxDesk không làm theo kiểu chuyển hướng này, vì không kiểm tra được chứng chỉ của máy đó so với chứng chỉ bạn đã tin cậy, và sẽ gửi mật khẩu của bạn cho máy đó. Hãy kết nối trực tiếp đến máy đó.
+máy tính khác
+Không khởi động được luồng kết nối.
+FreeRDP từ chối cài đặt kết nối.
+Không khởi động được FreeRDP.
+Đã ngắt kết nối.
+Đã hủy đăng nhập.
+Máy tính không chấp nhận tên tài khoản hoặc mật khẩu.
+Tài khoản này đã bị khóa trên máy tính.
+Mật khẩu đã hết hạn. Trước hết hãy đổi mật khẩu tại máy đó.
+Tài khoản này không được phép đăng nhập từ xa. Quản trị viên của máy có thể thêm tài khoản vào nhóm người dùng Remote Desktop.
+Không tìm thấy %1.
+Không liên lạc được %1. Kiểm tra xem Remote Desktop đã bật và được tường lửa cho phép chưa.
+Máy tính tại %1 không đồng ý dùng kết nối Remote Desktop bảo mật. FluxDesk cần TLS hoặc Xác thực cấp mạng.
+Kết nối mã hóa đến %1 thất bại.
+Máy tính đã kết thúc phiên. %1
+Remote Desktop thất bại. %1
+Máy tính đã kết thúc phiên.
+Máy tính chỉ hỗ trợ kiểu mã hóa riêng của RDP, mà FluxDesk không dùng.
+Xác thực cấp mạng
+Không chuẩn bị được kết nối.
+Máy tính đã gửi một chứng chỉ mà FluxDesk không đọc được.
+Chứng chỉ của %1:%2 đã thay đổi kể từ khi bạn tin cậy, nên FluxDesk không kết nối. Có thể có người đang chặn kết nối.\n\nĐã tin cậy: %3\nĐược đưa ra: %4\n\nNếu quản trị viên của máy đó đã thay chứng chỉ, hãy so vân tay được đưa ra tại máy đó, rồi chọn Quên chứng chỉ và kết nối lại.
+mục không đọc được
+Bạn không tin cậy chứng chỉ của máy tính, nên FluxDesk không kết nối.
+Màn hình từ xa
+RDP · %1
+Chia sẻ bảng nhớ tạm
+Khi bật, văn bản đã sao chép sẽ chuyển sang bảng nhớ tạm bên kia.
+Kích thước thực
+Ở chế độ Vừa cửa sổ, màn hình máy từ xa đổi theo kích thước cửa sổ khi máy tính cho phép.
+Ctrl+Alt+Del
+Quên chứng chỉ
+Đang kết nối với %1…
+Đã kết nối · %1 × %2 · %3
+Đã kết nối · %1 × %2
+Quên chứng chỉ đã tin cậy của %1:%2? Lần kết nối sau sẽ hiện vân tay mới và yêu cầu bạn kiểm tra.
+Đã quên chứng chỉ. Mở lại RDP để kiểm tra chứng chỉ mới.
+Vừa cửa sổ
+Đăng nhập vào %1
+Nhập một tài khoản Windows của máy tính này. Không lưu gì cả.
+Nhập tài khoản Windows, hoặc để trống mật khẩu để đăng nhập trên màn hình từ xa. Không lưu gì cả.
+Tài khoản
+Không bắt buộc
+Miền
+Kiểm tra chứng chỉ của máy tính
+FluxDesk chưa từng kết nối với %1:%2. Hãy so vân tay với vân tay mà máy đó hiển thị trước khi tiếp tục. Trên Windows, certlm.msc liệt kê dấu vân tay trong Remote Desktop, Certificates. FluxDesk ghi nhớ chứng chỉ này và sau này sẽ từ chối chứng chỉ khác.
+Vân tay SHA-256
+Dấu vân tay Windows (SHA-1)
+Cấp cho: %1\nCấp bởi: %2\nHiệu lực từ %3 đến %4%5
+\nChứng chỉ này đã hết hạn.
+\nChứng chỉ này chưa có hiệu lực.
+Tin cậy và kết nối
+Cho phép terminal, tệp và cổng
+Cho phép ghi hình
+Thiết bị này có thể lưu những gì nó thấy và nghe thành video.
+Khóa máy tính này khi thiết bị rời đi
+Khi đó ai ngồi ở đây cũng phải đăng nhập lại.
+Cho phép các thiết bị khác của người này
+Các thiết bị dùng chung danh sách máy tính với nó khi đó cũng kết nối được, với cùng quyền. Chúng hiện ở đây và mất đi khi thiết bị này bị xóa.
+Cho phép phiên của những người khác đang đăng nhập
+Thiết bị này có thể chọn giữa mọi người đang đăng nhập vào PC này. Cần có truy cập trước khi đăng nhập.
+%1 vẫn làm được việc đó trước khi đăng nhập, vì dịch vụ không trả lời. Hãy tắt truy cập trước khi đăng nhập trong Khởi động và đăng nhập.
+Không xóa được quyền truy cập trước khi đăng nhập. Hãy tắt trong Khởi động và đăng nhập.
+Dịch vụ truy cập trước khi đăng nhập không phản hồi. Dịch vụ có thể vẫn chấp nhận các thiết bị và mật khẩu mà bạn đã xóa ở đây. Hãy khởi động lại PC này, hoặc tắt nó trong Khởi động và đăng nhập.
+Truy cập trước khi đăng nhập vẫn nhận mật khẩu cũ. Hãy tắt nó trong Khởi động và đăng nhập.
+Thiết bị được phép (%1)
+Quyền truy cập đã lưu đang tắt · Do không gian làm việc của bạn thiết lập
+Mọi kết nối đều cần phê duyệt
+Internet hoặc mạng cục bộ
+Tắt cho các kết nối sau này. Cần mã mới để bật lại.
+Không tắt được chia sẻ tệp đã lưu.
+Chia sẻ tệp đang tắt
+Văn bản và hình ảnh sao chép trên máy tính này có thể dán trên máy tính kia. Thay đổi có hiệu lực từ lần kết nối sau.
+Không thay đổi được quyền này.
+Cho phép điều khiển nguồn
+Cho phép thay đổi màn hình
+Khởi động lại hoặc tắt máy tính này mà không hỏi ai ở đây.
+Đổi độ phân giải của màn hình được chia sẻ mà không hỏi ai ở đây.
+Các thiết bị khác của người này chỉ được vào khi truy cập trước khi đăng nhập đang tắt.
+Cả trước khi đăng nhập
+Chưa được chấp thuận cho truy cập trước khi đăng nhập
+Do %1 đưa vào
+Xóa quyền truy cập
+Không xóa được quyền truy cập. Đóng FluxDesk và kiểm tra cài đặt của bạn.
+SSH cho thiết bị có quyền dùng bàn phím và chuột
+Họ có thể kết nối đến máy chủ SSH của máy tính này qua %1. Máy chủ vẫn yêu cầu tài khoản tại đây.
+Thoát FluxDesk
+Đã mất kết nối. Lượt kết nối sẽ tự tiếp tục nếu máy chia sẻ phản hồi kịp. Chọn Ngừng thử để kết thúc.
+Máy đó không trả lời, nên máy tính này đánh thức nó qua mạng. Phiên sẽ mở ngay khi máy sẵn sàng, có thể mất một hai phút.
+Đang chuyển màn hình
+%1 đang chuyển sang màn hình bạn đã chọn. Phiên sẽ tự mở lại.
+Máy chia sẻ không phản hồi kịp. Hãy xin mã mới.
+Lượt này chỉ được cho phép một lần. Không lưu được quyền truy cập. Xem Cài đặt, Truy cập.
+Máy tính này vẫn có thể kết nối mà không cần hỏi, như bạn đã chọn trước đó.
+Không thay đổi được. Đóng FluxDesk để ngừng nhận kết nối.
+Quyền truy cập đã lưu không dùng được. Hãy ghép đôi lại các máy tính.
+Đang kết nối %1
+Thiết bị này có quyền truy cập đã lưu.
+   ·   Chia sẻ tệp
+   ·   Chế độ riêng tư
+Màn hình đã thay đổi. Hãy hiện mã mới cho thiết bị này.
+%1 đang dùng máy tính này
+Một máy tính khác đang kết nối
+Đang có %1 máy tính khác kết nối
+Quản lý từng máy trong mục Người xem.
+Ổ đĩa sắp đầy nên việc ghi hình đã kết thúc. Phần đã ghi được lưu lại.
+Ổ đĩa chứa bản ghi của bạn sắp đầy. Còn trống %1 GB.
+Ổ đĩa đã đầy nên việc ghi hình đã kết thúc.
+Việc ghi hình đã kết thúc vì không ghi tiếp được vào ổ đĩa.
+Không bắt đầu ghi hình được. Hãy kiểm tra thư mục bản ghi trong Cài đặt.
+Máy tính này không có bộ mã hóa video H.264, nên ghi WebM thay vì MP4.
+Máy tính này không có bộ mã hóa video VP9 hoặc AV1, nên ghi MP4 thay vì WebM.
+Việc ghi hình đã kết thúc vì định dạng không chứa thêm được nữa.
+Ghi hình mọi phiên
+Video của từng màn hình tự bắt đầu khi bạn kết nối với máy tính cho phép ghi. Người ở đó thấy rằng bạn đang ghi hình.
+Thay đổi
+Thay đổi thư mục bản ghi
+Thư mục bản ghi
+Không có gì trong đó bị tự động xóa.
+Mở thư mục bản ghi
+Định dạng
+MP4 phát được ở mọi nơi. WebM không vướng bằng sáng chế nhưng tốn nhiều công xử lý hơn.
+Ấn bản này ghi AVI, tốn nhiều dung lượng khi có chuyển động. Ấn bản Full tạo tệp nhỏ hơn nhiều.
+Còn trống %1 GB
+Hiện không có thư mục này.
+Chọn thư mục bản ghi
+Cách vận hành máy chuyển tiếp
+Địa chỉ của máy chuyển tiếp
+Token truy cập
+Token, nếu cần
+Thêm
+Kiểm tra
+Kết nối với từng máy trong giây lát
+Nhập
+Từ tệp…
+Từ bảng nhớ tạm
+Xuất
+Ra tệp…
+Vào bảng nhớ tạm
+Kèm token truy cập
+Ai có token đều dùng được các máy chuyển tiếp này. Máy tính kia cũng cần token.
+Dùng tối đa %1 máy chuyển tiếp.
+Không có token truy cập
+Có token truy cập
+Nhập máy chuyển tiếp
+Máy chuyển tiếp (*.json);;Tất cả tệp (*)
+Không đọc được tệp này.
+Xuất máy chuyển tiếp
+Máy chuyển tiếp (*.json)
+Không ghi được tệp.
+Qua internet, hai máy tính tìm thấy nhau tại một máy chuyển tiếp. Khi không có đường trực tiếp giữa hai máy, máy chuyển tiếp cũng truyền cả hình ảnh. Nó không thấy được bạn làm gì, vì mọi thứ đều được mã hóa đầu cuối. Nó thấy được địa chỉ IP, thời điểm và lượng dữ liệu đi qua.
+Hai máy tính cần có ít nhất một máy chuyển tiếp chung. Hãy xuất các máy chuyển tiếp của bạn ở đây và nhập ở bên đó.
+Hãy thêm địa chỉ của một máy chuyển tiếp, hoặc chọn các máy công cộng.
+Một số mạng chỉ ra được internet qua proxy. Khi đó máy chuyển tiếp, bản cập nhật và không gian làm việc sẽ đi qua proxy. Kết nối trực tiếp giữa hai máy tính thì không bao giờ.
+Loại proxy
+Không dùng proxy
+Của hệ thống này
+Loại
+Địa chỉ proxy
+Tên người dùng
+Tên người dùng, nếu được yêu cầu
+Máy tính này đặt proxy trong FLUXDESK_PROXY, được ưu tiên hơn cài đặt này.
+Đường đến máy chuyển tiếp đã thông.
+Proxy có trả lời nhưng không đến được máy chuyển tiếp.
+Hiện hệ thống này không có proxy.
+%1 không có máy chủ riêng. Trong cùng mạng, và với Tailscale hoặc VPN khác, không cần máy chủ nào. Qua internet, các máy tính gặp nhau tại một máy chuyển tiếp. Máy này chỉ mang dữ liệu đã mã hóa và không thấy được bạn làm gì.
+Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt, Kết nối.
+Nhập địa chỉ của máy chuyển tiếp, ví dụ relay.example.org.
+Địa chỉ của máy chuyển tiếp bắt đầu bằng https://.
+Đây không phải địa chỉ của máy chuyển tiếp. Địa chỉ đó gồm một tên và có thể thêm một cổng, sau đó không còn gì nữa.
+Token truy cập có ký tự mà không máy chuyển tiếp nào chấp nhận. Hãy sao chép lại.
+Nhập địa chỉ proxy.
+Nhập cổng của proxy.
+Tên người dùng hoặc mật khẩu của proxy quá dài.
+Tên người dùng của proxy HTTP không được chứa dấu hai chấm.
+Nhập cả tên người dùng cho proxy.
+Đây không phải địa chỉ proxy. Chỉ nhập tên hoặc địa chỉ IP của proxy.
+Theo hệ thống này
+Không đọc được
+Của ứng dụng này
+Chưa chọn
+%1 máy của tôi
+Đây không phải danh sách máy chuyển tiếp của %1.
+Danh sách này đến từ phiên bản mới hơn. Trước hết hãy cập nhật %1.
+Danh sách có hơn %1 máy chuyển tiếp.
+Hoạt động · %1 ms
+Không trả lời
+Yêu cầu token truy cập khác
+Proxy không trả lời
+Proxy yêu cầu tên người dùng hoặc mật khẩu khác
+Proxy không cho phép địa chỉ này
+Có thứ khác trả lời ở đó, hoặc chứng chỉ không hợp lệ
+Tài liệu
+Phiên FluxDesk
+Không còn cổng cục bộ trống cho máy in.
+Không tạo được thư mục cho tài liệu in.
+Tài liệu đã in
+Đã gửi “%1” đến máy tính kia.
+“%1” không đến được máy tính kia.
+“%1” đã bị từ chối. Máy tính kia đã gửi hơn %2 tài liệu trong một phút.
+Người kia đã ngừng chia sẻ máy in. Máy in đã được gỡ.
+Người kia đã rút lại đề nghị chia sẻ máy in.
+Máy tính kia đã thêm máy in “%1”. Tài liệu in vào đó sẽ chuyển đến đây.
+Người kia không thêm máy in.
+Máy tính kia không thêm được máy in.
+Máy tính kia đã đang bận với một máy in.
+Máy tính kia không thêm được máy in này.
+Máy tính kia đã gỡ máy in.
+Máy tính này không thêm được máy in.
+Đã thêm máy in “%1”. Nội dung mà chương trình ở đây in vào đó sẽ đến người kia.
+Đã gỡ máy in.
+Máy in của bạn không còn được chia sẻ.
+In không cần hỏi trên máy in mặc định của tôi
+Tài liệu từ máy tính kia được in ngay thay vì mở bản xem trước. Chỉ dành cho người bạn tin cậy.
+Gỡ máy in
+Người kia đề nghị chia sẻ máy in của họ.
+Đang thêm máy in…
+Chương trình ở đây có thể in vào “%1”. Mỗi tài liệu sẽ đến người kia.
+Chia sẻ máy in của tôi…
+Rút lại đề nghị
+Ngừng chia sẻ máy in
+Máy tính kia có thể in bằng máy in của bạn sau khi bạn chia sẻ chúng.
+Đang chờ người kia thêm máy in…
+Máy tính kia in vào “%1”. Tài liệu được in ở đây bằng máy in mặc định của bạn.
+Máy tính kia in vào “%1”. Tài liệu mở ở đây trong bản xem trước khi in.
+Chia sẻ máy in của bạn
+Cho phép máy tính kia in bằng máy in của máy tính này?
+Thao tác này thêm ở bên đó một máy in tên “FluxDesk – %1”. Mỗi tài liệu sẽ mở bản xem trước ở đây trước khi in, trừ khi bạn bật in không cần hỏi. Bạn có thể dừng bất cứ lúc nào, và máy in sẽ biến mất khi phiên kết thúc.
+Thêm máy in
+Người kia đề nghị chia sẻ máy in của họ. Thêm máy in tên “FluxDesk – %1” trên máy tính này?
+Chương trình ở đây có thể in vào máy này cho đến khi phiên kết thúc hoặc một trong hai người dừng. Mỗi tài liệu được gửi cho người kia dưới dạng PDF.
+Người kia đề nghị chia sẻ máy in của họ. Trả lời trong công cụ phiên.
+“%1” đã bị bỏ qua vì các tài liệu khác đang chờ bản xem trước đang mở.
+“%1” sẽ mở khi bản xem trước đang mở được đóng.
+Không hiển thị được “%1”. FluxDesk in PDF không mã hóa, tối đa 12 trang và 20 MiB.
+Đã in “%1” trên %2.
+“%1” đã sẵn sàng. Chọn máy in trong cửa sổ xem trước.
+Máy tính
+%1 bị hỏng trong cài đặt nên không được dùng.
+Không gỡ được bảo vệ cho %1 nên không được dùng: %2
+%1 có kích thước không như dự kiến nên không được dùng.
+Không bảo vệ được %1 để lưu: %2
+Không lưu được %1 vào %2: lỗi cài đặt %3.
+%1 tại %2 không phải là tệp riêng tư 32 byte của người dùng này (chế độ %3, chủ sở hữu %4, %5 byte) nên không được dùng.
+Không mở được %1 tại %2: %3
+Không tạo được %1 tại %2: %3
+Không ghi được %1 vào %2: %3
+Đang chờ phê duyệt...
+Đang chờ máy chia sẻ phê duyệt...
+Đang tạo màn hình ảo...
+Không thể thêm màn hình ảo nữa
+Máy tính này không tạo được màn hình ảo.
+Không mở rộng được màn hình nền với bố cục màn hình hiện tại.
+Máy chia sẻ không phê duyệt màn hình ảo.
+Đợi vài giây trước khi yêu cầu thêm màn hình khác.
+Máy chia sẻ không tạo được màn hình ảo. Hãy xem thông báo trên máy chia sẻ.
+Sắp xếp tất cả màn hình
+Đây là màn hình của mọi máy tính đang mở tại đây. Kéo một màn hình đến nơi bạn muốn, hoặc kéo cả máy tính bằng tên của nó.
+Ở chế độ toàn màn hình, con trỏ đi tiếp sang màn hình kế bên khi chạm mép
+Giống các màn hình của tôi
+Đặt các màn hình cạnh nhau giống như cửa sổ của chúng trên màn hình của bạn.
+Cạnh nhau
+%1 giữ nguyên cách sắp xếp màn hình của nó. Con trỏ vẫn đi theo bảng này.
+Gõ vào phiên…
+Chỉ gõ được một dòng tối đa 1.024 ký tự, không có ký tự điều khiển.
+Gõ bí mật tại vị trí con trỏ trong một phiên cho phép điều khiển và nhập văn bản. Không dùng bảng nhớ tạm.
+Không có phiên đang mở nào nhận văn bản gõ vào. Cần có quyền điều khiển, và bên kia phải là máy Windows, macOS hoặc Linux X11.
+Gõ vào phiên
+Phiên
+Gõ bí mật vào %1? Trước hết hãy đặt con trỏ vào ô đó. Không gian làm việc ghi lại việc bạn đã gõ, nhưng không ghi bí mật.
+Phiên đã kết thúc hoặc không còn nhận văn bản gõ vào. Chưa gõ gì cả.
+Đã gõ vào %1. Hãy trả lại thông tin đăng nhập khi bạn dùng xong.
+Điều khiển phiên (%1)
+Ẩn nút
+Hiện lại phần điều khiển bằng %1
+Đã mất kết nối trong giây lát. Việc ghi hình tiếp tục trong một tệp khác.
+Một lần ghi hình đã kết thúc cùng kết nối. Phần đã ghi đến lúc đó được lưu lại.
+Đã lưu thành %1.
+Không ghi được gì.
+Bạn muốn xem màn hình của ai?
+Có nhiều người đang đăng nhập vào %1.
+Màn hình đăng nhập
+Có nhiều người đang đăng nhập vào %1. Bạn có thể tìm lại mục này trong Phiên Windows ở menu của phiên.
+Mở màn hình đăng nhập ở đó. Người đang dùng máy sẽ bị khóa màn hình cho đến khi đăng nhập lại, còn các chương trình của họ vẫn chạy.
+Mở màn hình đăng nhập ở đó?
+Mở
+Màn hình này thay chỗ của %1, người này phải đăng nhập lại và sẽ thấy mọi chương trình vẫn như cũ. Sau đó bạn chọn %2 ở đó và nhập mật khẩu của %2.
+Phiên Windows
+Phiên sẽ đóng rồi tự mở lại với màn hình đó.
+Bộ xử lý video: %1
+Đặt lại mặc định
+Khôi phục cài đặt hình ảnh và kết nối
+Tìm phiên bản mới của %1 và cài đặt
+Thay đổi được tự động lưu.
+Chủ đề
+Chung
+Hình ảnh
+Kết nối
+Truy cập
+Trợ năng
+Hệ thống
+Sáng, tối hoặc theo hệ thống của bạn.
+Theo hệ thống
+%1 mở lại bằng ngôn ngữ bạn chọn.
+Ngôn ngữ sẽ thay đổi vào lần sau bạn mở %1.
+Mở khi tôi đăng nhập
+%1 chờ ở chế độ nền, để máy tính của bạn kết nối được sau khi khởi động lại.
+Cài đặt khởi động của hệ thống đã tắt %1. Trước hết hãy bật ở đó.
+Không thay đổi được. Hãy kiểm tra cài đặt khởi động của hệ thống.
+Mở lại các phiên lần trước
+Các phiên đang mở trước đó sẽ được mở lại khi %1 khởi động, kèm theo cửa sổ và màn hình ảo của chúng.
+Mở cửa sổ trên
+Màn hình nơi các máy tính khác hiện ra.
+Mở các máy tính dưới dạng thẻ trong một cửa sổ
+Mỗi màn hình của máy tính khác có một thẻ thay vì một cửa sổ. Sau đó màn hình nào cũng có thể có cửa sổ riêng.
+Không đổi được ứng dụng mở liên kết mời.
+Mở liên kết mời tại đây
+Liên kết bắt đầu bằng flux:// mở trong %1, được điền sẵn. Bạn vẫn là người chọn Kết nối.
+Giới thiệu và trợ giúp
+Thoát
+Điều gì quan trọng nhất?
+Trò chơi và video
+Thiết kế và các chi tiết nhỏ khi chuyển động
+Giữ đúng từng màu, dành cho mạng nhanh
+Chữ sắc nét và công việc hằng ngày. Khuyên dùng
+Có trong %1 Full
+Gốc
+Hình nhỏ hơn dùng ít dữ liệu hơn. Bản thân màn hình không đổi.
+Nhiều hơn thì mượt hơn. Ít hơn thì tốn ít dữ liệu hơn.
+ Mbps
+Không giới hạn
+Giảm giới hạn tốc độ
+Tăng giới hạn tốc độ
+Mức tối đa một hình được dùng. Dưới mức đó sẽ tự điều chỉnh.
+Người xem được chọn hình ảnh
+Điều gì quan trọng nhất, kích thước và tốc độ, nhưng không bao giờ vượt quá mức đặt ở đây.
+Hoạt động từ mọi mạng. Tắt để chỉ kết nối trong cùng mạng.
+Mọi thứ đều được mã hóa đầu cuối. Máy chuyển tiếp giúp các máy tính tìm thấy nhau và thấy được địa chỉ IP, thời điểm và lượng dữ liệu sử dụng.
+Hai máy tính phải ở trong cùng mạng. %1 sẽ không dùng máy chuyển tiếp.
+Nơi các máy tính tìm thấy nhau qua internet: máy của riêng bạn, hoặc máy công cộng để dùng thử.
+Dành cho mạng chỉ ra được internet qua proxy.
+Kiểm tra ngay
+Kết nối của tôi đã sẵn sàng chưa?
+Cho biết máy tính khác có liên lạc được máy này không, và nếu không thì vướng ở đâu.
+Trong 1 phút
+Trong 2 phút
+Trong 5 phút
+Sau khi mất kết nối
+Người bạn đã cho vào có thể quay lại mà không cần mã mới. Không áp dụng sau khi bạn kết thúc phiên.
+Máy tính của tôi trên Tailscale
+Hiện chúng trên Trang chủ khi Tailscale được cài ở đây.
+Tìm các máy cho phép người khác tìm thấy và hiện chúng trên Trang chủ.
+Máy tính có thể kết nối bất cứ lúc nào
+Thiết bị được phép
+Thiết lập…
+Bằng mật khẩu cố định, hoặc từ máy tính của bạn trên Tailscale. Dành cho lúc không có ai ở đây.
+Người khác trên mạng này tìm thấy được máy tính này
+Máy này hiện trên Trang chủ của họ kèm theo tên. Ai chọn máy này sẽ hỏi bạn trước, và hai bên so một con số.
+Điều kiện bổ sung ngoài mã, mật khẩu hoặc quyền truy cập đã lưu. Ví dụ chỉ mạng của riêng bạn.
+SSH cho các máy tính này
+Những máy được dùng chuột và bàn phím cũng có thể truy cập máy chủ SSH ở đây. Máy chủ vẫn yêu cầu tài khoản.
+Giữ máy tính này luôn thức cho chúng
+Máy không liên lạc được khi đang ngủ. Chỉ áp dụng khi cắm điện. Màn hình vẫn có thể tắt.
+Cho họ vào sau khi khởi động lại, kể cả trước khi có người đăng nhập.
+Cho phép các trợ lý như Claude Code hoặc Codex vận hành %1 qua MCP.
+Bình thường
+Lớn
+Lớn hơn
+Lớn nhất
+Làm chữ và nút to hơn ở mọi nơi trong %1.
+Tương phản mạnh hơn
+Chữ đậm màu hơn và viền rõ quanh mọi thứ.
+Hiện phím tắt
+Bàn phím
+Tab để di chuyển, Space để chọn và Escape để đóng. Mọi thao tác đều làm được không cần chuột.
+VoiceOver đọc mọi nút, ô nhập và thông báo ở đây.
+Narrator, NVDA và các trình đọc màn hình khác đọc mọi nút, ô nhập và thông báo ở đây.
+Orca đọc mọi nút, ô nhập và thông báo ở đây.
+Cài đặt hình ảnh và kết nối đã trở về mặc định.
+Cho video và trò chơi mượt mà. Nếu không có card đồ họa tạo được video, bộ xử lý sẽ làm việc đó, hoặc chuyển sang Cân bằng.
+Giữ rõ chi tiết nhỏ khi chuyển động. Chuyển sang Cân bằng trên máy không hỗ trợ.
+Giữ màu chính xác. Hình chuyển động có thể tốn nhiều dữ liệu.
+Giữ chữ sắc nét và tiết kiệm dữ liệu bằng cách chỉ gửi phần màn hình thay đổi.
+Không gian làm việc của bạn đã tắt tính năng này.
+Chưa có. Mọi kết nối đều hỏi trước. Để cho một máy tính của bạn vào bất cứ lúc nào, hãy chọn Luôn cho máy tính này vào khi máy đó kết nối.
+Được dùng máy tính này
+Chỉ được xem
+không có bảng nhớ tạm
+vào bằng địa chỉ
+cùng mạng
+mọi mạng
+Thay đổi quyền truy cập cho %1
+Chưa đặt tên %1
+Bản sao của %1
+%1 người xem máy tính này
+Một người xem khác
+Tìm lại màn hình và mạng
+Chọn những gì người kia nhận được. Bạn vẫn quyết định ai được vào.
+Chuột và bàn phím
+Âm thanh từ máy tính này
+Quyền dùng micrô
+Thêm quyền
+Trò chơi ở đây thấy tay cầm của người xem. Hoạt động mà không cần quyền bàn phím và chuột.
+Người xem có thể làm tối các màn hình ở đây và chặn bàn phím, chuột này. Cần quyền bàn phím và chuột.
+Người xem có thể chặn bàn phím và chuột này. Môi trường desktop này không có cách an toàn để làm tối màn hình.
+Thiết bị USB · không có ở đây
+Người xem có thể cho mượn khóa bảo mật, đầu đọc thẻ thông minh, máy quét và các thiết bị USB khác. Bạn phê duyệt từng thiết bị.
+Cần máy Linux hoặc Windows có trình khách USB/IP.
+Camera và micrô của người xem hoạt động trong chương trình ở đây, như gọi video. Không có gì ở đây bị bật. Cần quyền bàn phím và chuột.
+Trò chuyện, bảng nhớ tạm, tệp, bảng trắng, ghi hình, giới hạn và hình mờ
+Trò chuyện, ghi hình, giới hạn thời gian và nhiều mục khác
+Họ dùng được mọi màn hình, kể cả màn hình bạn không chia sẻ.
+Họ chỉ thấy các màn hình bạn chọn.
+Màn hình
+Sửa
+Sửa cài đặt hình ảnh
+Cách họ kết nối
+Cài đặt Internet
+Phê duyệt trước một lượt chỉ xem
+Người xem phải dùng ứng dụng xác thực. Không có nhập từ xa hay công cụ. Tối đa 15 phút.
+Mở %1 trên máy tính kia.
+Nhập mã này trong mục Kết nối với máy tính.
+Quay lại đây và chọn Cho phép.
+Lời mời riêng của bạn
+Hiện lời mời
+Ẩn lời mời
+Không ở cùng một nơi? Hãy gửi liên kết.
+Họ dùng chuột, bàn phím và những gì khác bạn chia sẻ.
+Hỏi trước khi máy đó kết nối lại
+Xóa quyền truy cập đã lưu của máy đó. Lần sau bạn lại quyết định.
+Chuyển sang chỉ xem
+Khôi phục màn hình
+Đặt lại độ phân giải mà màn hình của bạn có trước khi người xem thay đổi.
+Đổi vai…
+Yêu cầu xem màn hình của người kia thay vì cho xem màn hình này.
+Trò chuyện và công cụ
+Họ vẫn thấy màn hình, nhưng không dùng được chuột và bàn phím, cho đến khi rời đi.
+Thu hồi quyền dùng micrô
+Người xem (1)
+Mã của bạn
+Mở menu
+Vào và thoát toàn màn hình
+Gửi hoặc xem tệp
+Tình trạng kết nối
+Giữ hoặc thả chuột
+Đi đến một màn hình
+Xếp kề mọi màn hình
+Máy tính kế tiếp
+Máy tính trước
+Thẻ kế tiếp
+Thẻ trước
+Menu cần có phím tắt, vì nút của nó có thể bị ẩn.
+Nhấn thêm một phím cùng với các phím kia.
+Phím Windows được gửi sang máy tính kia. Hãy dùng Ctrl, Alt hoặc Shift.
+Khi nhấn một mình, phím này dùng để gõ. Hãy dùng cùng với %1.
+Command, Option hoặc Control
+Ctrl hoặc Alt
+Máy tính kia cần các phím này.
+Nhấn một chữ số từ 1 đến 9 cùng với các phím kia.
+Các phím này đã dùng cho “%1”.
+Đổi lại, cho %1 xem máy tính này?
+Người ở đó yêu cầu xem máy tính này. Nếu bạn đồng ý, phiên này kết thúc và thay vào đó họ xem màn hình của bạn.
+Người ở đó phải đồng ý. Sau đó phiên này kết thúc và thay vào đó họ xem màn hình của bạn.
+Bạn thấy ai đang ở đây trong cửa sổ %1, và có thể kết thúc ở đó bất cứ lúc nào.
+Đổi vai
+Bạn đang mở các phiên khác mà %1 sẽ thấy. Trước hết hãy đóng chúng.
+Có người đang hoặc sắp kết nối với máy tính này. Trước hết hãy kết thúc kết nối đó.
+Hệ thống của bạn chưa cho %1 hiển thị hoặc điều khiển máy tính này. Hãy chọn Hiện mã một lần để thiết lập.
+%1 không đồng ý đổi vai.
+Đang chờ %1 đồng ý…
+Máy tính kia hiện không hỏi được. Hãy thử lại sau giây lát.
+Đang đổi vai
+%1 sẽ kết nối sau giây lát.
+%1 đề nghị đổi vai. Việc đó cần một phiên chỉ có một người.
+Đổi vai với %1?
+Sau đó bạn thấy màn hình của họ ở đây và dùng được máy tính của họ. Họ không còn thấy màn hình của bạn.
+Sau đó bạn thấy màn hình của họ ở đây. Họ không còn thấy màn hình của bạn.
+Đổi vai cần một phiên chỉ có một người.
+Đã yêu cầu %1 cho xem màn hình của họ.
+Màn hình đăng nhập ở đó sẽ mở sau giây lát. Chọn %1 rồi nhập mật khẩu.
+Máy tính đó đang chuyển sang màn hình kia. Việc này mất một lát.
+Bạn đang thấy màn hình đăng nhập rồi. Hãy chọn %1 ở đó rồi nhập mật khẩu.
+Bạn đang xem màn hình này rồi.
+Có người khác cũng đang kết nối với máy tính đó và sẽ bị chuyển theo bạn. Hãy thử lại khi chỉ còn mình bạn ở đó.
+Người đó không còn đăng nhập ở đó.
+Máy tính đó không còn cho máy này chọn giữa những người đang đăng nhập.
+Máy tính đó không chuyển được sang màn hình kia.
+%1 · không ở trên màn hình nào, sẽ hỏi mật khẩu của %1
+%1 · đang ở tại máy
+%1 · qua Remote Desktop
+Hiện không ở trên màn hình nào. Màn hình đăng nhập sẽ mở và hỏi mật khẩu của người này.
+Đang ở tại máy
+Qua Remote Desktop
+Đang mở Remote Desktop trên %1…
+%1 không trả lời Remote Desktop. Hãy bật ở đó trong Cài đặt, Hệ thống, Remote Desktop. Windows Home không có tính năng này.
+Remote Desktop trên %1 đã mở. Máy tính này kết nối tới đó tại 127.0.0.1:%2.
+Không khởi động được Remote Desktop Connection trên PC này. Ứng dụng RDP khác có thể kết nối tại %1 trong mười phút tới.
+Hãy cài Windows App của Microsoft từ App Store. Ứng dụng RDP khác có thể kết nối tại %1 trong mười phút tới.
+Hãy cài FreeRDP hoặc Remmina bằng trình quản lý gói của bạn. Ứng dụng RDP khác có thể kết nối tại %1 trong mười phút tới.
+Không mở được Remote Desktop.
+Mở thư mục cấp trên
+Mở thư mục chính của bạn ở đó
+Mở thư mục chính của bạn
+Thư mục ở đó
+Thư mục ở đây
+Lọc
+Lọc tệp
+Tệp ẩn
+Tệp ở đó
+Tệp ở đây
+Tên
+Kích thước
+Ngày sửa
+Quyền
+Chủ sở hữu
+Sao chép sang máy kia
+Sao chép mục đã chọn vào thư mục của máy tính này (F5)
+Sao chép mục đã chọn vào thư mục ở đó (F5)
+Thư mục mới
+Tạo thư mục ở đây (F7)
+Tải lên…
+Chọn tệp của máy tính này để sao chép vào thư mục này
+Không có tệp nào ở đây khớp "%1".
+Thư mục này trống.\nThả tệp vào đây để sao chép.
+Ở đây chỉ có tệp ẩn.
+1 mục
+ · %1 mục không hiện
+Sao chép vào thư mục khác…
+Sao chép đường dẫn
+Quyền…
+Thư mục mới…
+Bên cần hiện
+Máy kia
+Các lượt sao chép
+Tiến độ
+Trạng thái
+Dừng các lượt sao chép đã chọn. Sau này có thể tiếp tục từ chỗ đã dừng.
+Làm lại
+Sao chép lại các mục đã chọn, hoặc tiếp tục từ chỗ đã dừng
+Xóa danh sách
+Bỏ các mục đã xong hoặc đã dừng khỏi danh sách này
+Đang mở…
+Không có thư mục đó trên máy tính này.
+Máy tính này không cho FluxDesk xem thư mục này.
+Đã dừng. Có thể tiếp tục từ đây.
+1 tệp, %1
+%1 tệp, %2
+Đã bỏ qua %1: %2
+%1 đến máy tính kia, vào %2
+%1 đến máy tính này, vào %2
+Tiếp tục khi có kết nối trở lại
+%1 mỗi giây
+Đang hoàn tất tệp này…
+Tên không được chứa dấu gạch chéo.
+Xóa %1?
+Xóa %1 mục này?
+ Mọi thứ trong các thư mục cũng bị xóa.
+Máy tính kia không có thùng rác cho việc này, nên không thể hoàn tác.
+Chúng được chuyển vào thùng rác nếu máy tính này có.
+Đang xóa…
+Không chuyển được vào thùng rác: %1
+Trước hết hãy chọn những gì cần sao chép.
+Tải tệp lên
+Sao chép vào
+Chọn một mục để đổi tên.
+Tên mới
+Đang đổi tên…
+Máy tính này không cho phép việc đó.
+Đang tạo thư mục…
+Quyền dưới dạng chữ số, ví dụ 644 cho tệp hoặc 755 cho thư mục hay chương trình
+Nhập ba hoặc bốn chữ số từ 0 đến 7.
+Đang đổi quyền…
+Khớp %1
+Nhập tên hoặc địa chỉ của máy tính.
+Nhập cổng từ 1 đến 65535.
+Nhập tên tài khoản của bạn ở đó.
+Nhập từng máy tính trên đường đi theo dạng user@host hoặc user@host:port.
+Cấu hình OpenSSH của bạn đi đến máy này bằng ProxyCommand, mà FluxDesk không chạy. Chọn Sửa để lưu máy ở đây, rồi nhập các máy trên đường đi vào mục Đi qua.
+Nhập mỗi biến theo dạng NAME=value.
+%1 không cung cấp terminal, tệp và cổng cho máy tính này. Người ở đó có thể cho phép trong Cài đặt, Truy cập. Sau đó hãy kết nối với màn hình của máy đó một lần.
+Hãy kết nối một lần đến màn hình nền của %1, có quyền bàn phím và chuột. Sau đó SSH sẽ tự hoạt động.
+Hãy xin lời mời mới để ghép đôi lại các máy tính này.
+Chỉ liên lạc được %1 trên mạng riêng của máy đó. Hãy tham gia mạng đó.
+Máy tính này không còn được lưu. Hãy xin lời mời mới.
+Cấu hình OpenSSH của bạn đi đến %1 bằng ProxyCommand hoặc theo vòng lặp, mà FluxDesk không làm theo được.
+Không gian làm việc của bạn chỉ cho phép các kết nối của nó trên máy tính này.
+Cổng %1
+Proxy SOCKS: %1 ở đây
+%1 bên kia  →  %2 ở đây
+%1 ở đây  →  %2 bên kia
+Hãy kiểm tra địa chỉ này.
+Không biết tùy chọn -%1.
+Tùy chọn -%1 cần một giá trị.
+Kiểm tra đường hầm %1.
+Tùy chọn -%1 không được hỗ trợ ở đây. Hãy lưu một kết nối để thay đổi cài đặt của nó.
+Nhập ai và ở đâu, ví dụ ssh me@example.org.
+Không máy tính đã lưu nào có ID này.
+Tạo khóa
+Khóa giúp bạn đăng nhập mà không cần mật khẩu. Nửa riêng tư nằm lại trên máy này. Chỉ nửa công khai được gửi đến máy chủ.
+Khuyên dùng
+Tệp
+Cụm mật khẩu
+Nhập lại
+Ghi chú
+Tạo
+Nhập nơi lưu khóa.
+Hai cụm mật khẩu không giống nhau.
+Kết nối SSH mới
+Sửa kết nối SSH
+FluxDesk không dùng các cài đặt sau từ cấu hình OpenSSH của bạn: %1.
+Thay vào đó, hãy nhập các máy trên đường đi vào mục Đi qua.
+server.example.org hoặc 192.168.1.20
+Tên người dùng của bạn ở đó
+Các khóa thường dùng và trình giữ khóa
+Tệp khóa
+Chọn…
+Khóa mới…
+Chọn khóa riêng tư
+Thêm cài đặt
+Đi qua
+me@gateway.example.org, next:2222
+Lệnh
+Chạy thay cho shell
+Biến
+NAME=value OTHER=value
+Đường hầm
+L 8080:intranet:80\nR 9000:127.0.0.1:3000\nD 1080
+Chỉ các tệp khóa này
+Dành cho máy chủ ngắt kết nối khi nhận quá nhiều khóa.
+Dùng trình giữ khóa
+ssh-agent, 1Password, Pageant và các trình khác.
+Cho mượn trình giữ khóa của tôi
+Khi đó quản trị viên của máy chủ có thể đăng nhập nơi khác với tư cách bạn trong lúc bạn đang kết nối. Chỉ dùng cho máy chủ bạn tin cậy.
+Hiện cửa sổ X11 ở đây
+Cần máy chủ X trên máy này, chẳng hạn XQuartz hoặc VcXsrv. Khi đó máy chủ kia thấy và điều khiển được mọi thứ trên đó. Chỉ dùng cho máy chủ bạn tin cậy.
+Nén
+Chỉ có ích khi kết nối chậm.
+Kiểm tra đường hầm "%1". Bắt đầu bằng L, R hoặc D, ví dụ L 8080:intranet:80.
+Không có tệp khóa tại %1.
+Không lưu được kết nối này.
+Không mở được kết nối này.
+SSH · %1
+Mở thêm terminal trên kết nối này
+Xem các tệp ở đó và sao chép
+Cổng
+Truy cập dịch vụ qua kết nối này
+Tìm, phông chữ, khóa và chi tiết
+Thay đổi cài đặt…
+Kết nối lại
+Tìm trong terminal này
+Về phía nội dung cũ hơn
+Về phía nội dung mới hơn
+Terminal mới
+Đóng terminal
+Terminal kế tiếp
+Terminal trước
+Lưu nội dung…
+Lưu nội dung
+Văn bản (*.txt)
+Đặt lại terminal
+Dùng khi terminal có vẻ bị treo hoặc hiện ký tự lạ. Chương trình ở đó vẫn chạy tiếp.
+Dùng Option làm phím Meta
+Chương trình được sao chép vào bảng nhớ tạm của tôi
+Dành cho chương trình ở đó tự sao chép, như tmux và vim. Chúng không bao giờ đọc được bảng nhớ tạm.
+Từ nay đăng nhập bằng khóa…
+Sao chép cho chương trình SSH khác
+Đã sao chép. Dán vào %1. Sau đó ssh, scp, rsync, git và trình soạn thảo trên máy này truy cập được máy đó bằng tên này.
+Lưu kết nối này…
+Đã lưu. Bạn sẽ thấy nó trong mục SSH ở cửa sổ chính.
+Chi tiết kết nối…
+Không còn kết quả cũ hơn.
+Không còn kết quả mới hơn.
+Không có kết quả.
+Máy đã phản hồi trở lại.
+Hiện %1 không phản hồi. Những gì bạn gõ sẽ đến khi máy phản hồi. Kết nối lại sẽ mở shell mới.
+Máy chủ cho biết: %1
+Shell đã kết thúc.
+Chương trình kết thúc với tín hiệu %1.
+Chương trình kết thúc với mã %1.
+Chương trình đã kết thúc.
+%1 · qua FluxDesk
+Đang chuẩn bị…
+Không mở được kết nối này
+Kiểm tra cài đặt của kết nối.
+Chưa kết nối
+Terminal này đã kết thúc. Hãy mở cái mới.
+Không lưu được mật khẩu.
+Trao đổi khóa: %1\nMã hóa: %2\nKhóa của máy tính: %3
+Không dùng từ cấu hình OpenSSH của bạn: %1.
+%1 Đang thử lại. Các terminal mở dưới dạng shell mới.
+Thử ngay
+Khóa của máy tính đã thay đổi
+Đây có đúng là máy cần kết nối?
+Khóa của %1 không khớp với khóa đã ghi nhận.
+Bạn chưa từng kết nối SSH đến %1 từ đây.
+Có thể có người đang giả làm máy này để đọc mật khẩu và mọi việc bạn làm. Chỉ tiếp tục nếu bạn biết vì sao khóa thay đổi, chẳng hạn do cài đặt lại. Đến giờ chưa gửi gì cả.\n\nKhóa mới: %1\nĐã ghi nhận: %2\nTrong %3
+So khóa của máy với khóa do quản trị viên của máy cung cấp, hoặc tiếp tục nếu bạn vừa thiết lập máy.
+Máy tính này có các khóa khác đã ghi nhận (%1), nhưng nó không đưa ra khóa nào trong số đó.
+Chỉ lần này
+Thay khóa
+Tin cậy
+%1 trên %2
+Mở khóa của bạn
+Đăng nhập với tên %1
+Cụm mật khẩu đó không đúng.
+Không được chấp nhận. Hãy thử lại.
+Máy chủ chấp nhận khóa %1. Nhập cụm mật khẩu của khóa. Cụm mật khẩu không rời khỏi máy này.
+Ghi nhớ trên máy tính này
+Được lưu trong %1.
+Mở khóa
+Không dùng khóa này
+Đã có ở đó: %1\nSẽ sao chép: %2
+Giữ cả hai
+Bỏ qua
+Làm tương tự cho phần còn lại
+Đăng nhập bằng khóa
+FluxDesk thêm nửa công khai của khóa vào tài khoản của bạn trên %1. Sau đó bạn có thể đăng nhập mà không cần mật khẩu.
+Tạo khóa mới…
+Thêm khóa
+Đang thêm khóa…
+Không thêm được khóa. %1
+Khóa này đã được cho phép ở đó rồi.
+Đã thêm khóa.
+ Lần đăng nhập sau sẽ dùng khóa này.
+ Để dùng từ nay, hãy lưu kết nối này với tệp khóa %1.
+Máy tính: %1
+%1, qua FluxDesk
+Tài khoản: %1
+Tài khoản: %1, không cần mật khẩu, vì người ở đó đã cho phép
+Đi qua: %1
+Khóa của máy tính: %1
+Trao đổi khóa: %1
+Mã hóa: %1
+Không dùng từ cấu hình OpenSSH của bạn: %1
+Thông báo từ máy chủ:
+Chi tiết kết nối
+Quên mật khẩu
+Đã quên mật khẩu.
+Ghi vào %1?
+Mở %1 trong trình duyệt?
+Mở liên kết
+Một tệp trên máy tính kia đang được thay thế. Nếu kết thúc bây giờ, ở đó chỉ còn một nửa tệp.
+Tệp vẫn đang được sao chép.
+Các cổng của kết nối này cũng sẽ đóng.
+Đang mở %1 terminal.
+Đóng kết nối này
+%1 Đóng kết nối?
+Từ đây truy cập các dịch vụ trên máy tính kia và mạng của nó, hoặc cho nó truy cập một dịch vụ của bạn.
+Mở một cổng…
+Đóng cổng
+Mở trong trình duyệt
+Đang chờ kết nối
+Đang mở · %1 đang dùng
+Mở một cổng
+Truy cập dịch vụ bên kia từ máy này
+Cho máy tính kia truy cập một dịch vụ ở đây
+Proxy SOCKS: duyệt web từ bên kia
+Cổng trống bất kỳ
+Dịch vụ
+Dịch vụ khác
+Trang web, mã hóa
+Trang web của một chương trình, 8080
+Trang web của một chương trình, 3000
+Chia sẻ màn hình (VNC)
+Chia sẻ tệp của Windows (SMB)
+Máy in
+Cả cho các máy khác trên mạng này
+Nếu tắt, chỉ chương trình trên máy này dùng được.
+Cổng trên máy đó
+Hoặc trên máy mà nó kết nối được
+Cổng ở đây
+Máy tính mà nó kết nối được
+Cổng của máy tính này
+Hoặc của máy mà máy này kết nối được
+Cổng ở đó
+Cả cho các máy khác trên mạng bên kia
+Đặt chương trình dùng proxy SOCKS5 127.0.0.1 với cổng này. Khi đó các kết nối của nó bắt đầu từ máy chủ.
+Cổng được mở trên máy tính kia. Các kết nối đến cổng đó sẽ tới địa chỉ bạn nhập ở đây.
+127.0.0.1 nghĩa là chính máy tính đó. Cũng dùng được tên hoặc địa chỉ của máy khác mà nó kết nối được.
+Mở cổng
+Nhập tên hoặc địa chỉ, không phải URL.
+Tắt
+Không thiết lập được. Hãy dùng thư mục FluxDesk đầy đủ và chấp thuận lời nhắc của Windows bằng tài khoản quản trị viên.
+Không thiết lập được. Hãy dùng ứng dụng từ thư mục của nó, không phải từ ảnh đĩa, và nhập mật khẩu quản trị viên.
+Không thiết lập được. Hãy dùng thư mục FluxDesk đầy đủ và nhập mật khẩu quản trị viên.
+Không tắt được. Cần quản trị viên chấp thuận.
+thiết bị bạn đã cho phép
+%1 thiết bị bạn đã cho phép
+bất kỳ ai được kết nối bằng địa chỉ
+những người bạn đã chọn trong %1
+Thiết lập truy cập trước khi đăng nhập
+Truy cập trước khi đăng nhập đã được thiết lập trên PC này, nhưng dịch vụ của nó không phản hồi. Dịch vụ có thể vẫn chấp nhận các thiết bị và mật khẩu đã bị xóa. Hãy tắt hoặc thiết lập lại.
+Truy cập trước khi đăng nhập đã được thiết lập trên PC này, nhưng dịch vụ của nó không chạy. Khi chạy, dịch vụ sẽ theo danh sách gần nhất. Hãy tắt hoặc thiết lập lại.
+Thiết lập lại
+Truy cập trước khi đăng nhập đang bật cho %1. Có thể kết nối tới PC này sau khi khởi động lại, ở màn hình đăng nhập và khi máy đang khóa. Windows vẫn hỏi mật khẩu ở đó.
+Truy cập trước khi đăng nhập đang bật cho %1. Có thể kết nối tới Mac này khi cửa sổ đăng nhập đang hiện, ví dụ sau khi bạn đăng xuất. macOS vẫn hỏi mật khẩu ở đó.
+Truy cập trước khi đăng nhập đang bật cho %1. Có thể kết nối tới máy tính này sau khi khởi động lại và ở màn hình đăng nhập, nơi vẫn hỏi mật khẩu.
+Quản trị viên đã thiết lập truy cập trước khi đăng nhập cho toàn bộ máy tính này. Ai có mật khẩu do họ chọn đều có thể kết nối bất cứ lúc nào, và bạn sẽ thấy khi có người kết nối.
+Một tài khoản hoặc ấn bản FluxDesk khác trên máy tính này đã được thiết lập cho truy cập trước khi đăng nhập. Chỉ có thể thiết lập một.
+Dùng tài khoản này
+Để kết nối tới máy tính này trước khi có người đăng nhập, trước hết hãy cho ai đó kết nối mà không cần hỏi: cho phép một thiết bị, đặt mật khẩu cố định trong Cài đặt, Truy cập, hoặc bật hỗ trợ khi không có người trực trong Teams.
+Truy cập trước khi đăng nhập đã được thiết lập, nhưng dịch vụ của nó không chạy. Cập nhật để khởi động lại.
+Cập nhật truy cập trước khi đăng nhập
+Truy cập trước khi đăng nhập đang dùng phiên bản FluxDesk khác. Hãy cập nhật cho khớp với bản này.
+Danh sách người được kết nối mà không cần hỏi đã thay đổi. Hãy cập nhật truy cập trước khi đăng nhập cho khớp.
+Ai được kết nối mà không cần hỏi cũng có thể kết nối tới PC này sau khi khởi động lại, ở màn hình đăng nhập và khi máy đang khóa. Họ thấy mọi màn hình. Windows sẽ hỏi quản trị viên một lần.
+Ai được kết nối mà không cần hỏi cũng có thể kết nối tới Mac này khi cửa sổ đăng nhập đang hiện, ví dụ sau khi bạn đăng xuất hoặc sau khi khởi động lại mà không bật FileVault. Họ thấy mọi màn hình. macOS sẽ hỏi quản trị viên một lần.
+Ai được kết nối mà không cần hỏi cũng có thể kết nối tới máy tính này sau khi khởi động lại và ở màn hình đăng nhập. Họ thấy mọi màn hình. Việc này cần quản trị viên một lần.
+Trên môi trường desktop Wayland này, nó cũng trả lời khi bạn đang đăng nhập mà không cần nhờ ai chọn màn hình. Nó có màn hình, chuột và bàn phím, nhưng không có bảng nhớ tạm và tệp.
+Đã thiết lập chế độ riêng tư. 
+Đang xử lý. Hệ thống có thể hỏi quản trị viên.
+Không có gì thay đổi. Lời nhắc quản trị viên đã bị hủy.
+Mở %1 khi tôi đăng nhập
+Bật trừ khi bạn tắt. %1 mở ở chế độ nền trong tài khoản đang đăng nhập của bạn, để thiết bị được phép kết nối lại được sau khi khởi động lại.
+Thoát ứng dụng sẽ ngừng các kết nối đã lưu.
+Không đổi được thiết lập khởi động. Hãy kiểm tra các mục khởi động hoặc mục đăng nhập của máy tính.
+Bật %1 trong Cài đặt hệ thống, Cài đặt chung, Mục đăng nhập.
+Bật %1 trong Cài đặt Windows, Ứng dụng, Khởi động.
+Cho phép Ctrl+Alt+Del khi điều khiển bàn phím
+Màn hình ảo mở trên PC này mà không yêu cầu quản trị viên.
+Thêm màn hình ảo trên PC này cần quản trị viên. Hãy chấp thuận ngay để dùng được màn hình ảo khi không có ai ở đây.
+Yêu cầu quản trị viên mỗi lần
+Thiết lập màn hình ảo
+Chưa thiết lập được màn hình ảo. Hãy chấp thuận lời nhắc của Windows bằng tài khoản quản trị viên.
+Không thay đổi được thiết lập màn hình ảo.
+Windows Remote Desktop đang bật trên PC này. Đây là một cách khác để đăng nhập từ xa.
+Windows Remote Desktop là một cách khác để đăng nhập từ xa, nếu ấn bản Windows của bạn hỗ trợ.
+Tên PC · %1
+Trên máy tính kia, lưu tên này trong mục Máy tính và chọn đăng nhập Windows. Hãy dùng mạng tin cậy hoặc VPN.
+Mở cài đặt Windows Remote Desktop
+Mở Cài đặt Windows → Hệ thống → Remote Desktop.
+Chỉ chia sẻ được tài khoản đang đăng nhập. 
+Không truy cập được màn hình mở khóa FileVault sau khi khởi động lại. Chia sẻ màn hình trong Cài đặt hệ thống, cùng với Máy tính → Mở VNC trên máy kia, là một cách khác để đến cửa sổ đăng nhập. Hãy dùng mạng tin cậy hoặc VPN.
+Chỉ chia sẻ được phiên đã đăng nhập, vì bản FluxDesk này không cài được dịch vụ hệ thống ở đây. Để vào màn hình đăng nhập, hãy dùng tính năng đăng nhập từ xa của môi trường desktop qua mạng tin cậy hoặc VPN.
+Dùng cài đặt Startup Applications của môi trường desktop để khởi động Flatpak khi bạn đăng nhập.
+Được gửi vào những ngày bạn dùng %1 và mỗi tháng một lần: phiên bản và ấn bản ứng dụng, hệ điều hành và phiên bản của nó, cùng loại bộ xử lý.
+Không bao giờ gồm tên, mã thiết bị hay bất cứ điều gì về các phiên của bạn.
+Chia sẻ số liệu sử dụng ẩn danh?
+Việc này cho nhà phát triển %1 biết có bao nhiêu người dùng ứng dụng.
+Được gửi vào những ngày bạn dùng và mỗi tháng một lần: phiên bản và ấn bản của %1, hệ điều hành và phiên bản của nó, cùng loại bộ xử lý.
+Không bao giờ gửi: tên, mã thiết bị hay bất cứ điều gì về các phiên của bạn. Quốc gia của bạn được suy ra từ địa chỉ IP. Bản thân địa chỉ không được lưu hay chuyển tiếp.
+Bạn có thể thay đổi trong Cài đặt.
+Chia sẻ số liệu
+Không, cảm ơn
+Đóng thẻ
+Các máy tính đang mở
+Phiên đã kết thúc
+Không trả lời
+Micrô của bạn đang bật ở đó
+Camera của bạn đang bật ở đó
+Có hoạt động mới ở đây
+Đóng %1
+Đóng tất cả các thẻ?
+Thao tác này kết thúc phiên với các máy tính sau: %1
+Đóng tất cả
+Đóng các thẻ khác
+Hiện trong cửa sổ riêng
+Đã mất kết nối.
+Hãy hỏi quản trị viên về địa chỉ HTTPS của không gian làm việc được quản lý.
+Nhập địa chỉ gốc của máy chủ HTTPS và khóa không gian làm việc hợp lệ.
+Chứng chỉ thiết bị yêu cầu HTTPS.
+Không đọc được chứng chỉ thiết bị. Kiểm tra tệp, mật khẩu và thư viện TLS.
+Phản hồi đăng nhập không hợp lệ.
+Hãy đăng nhập lại.
+Phiên đăng nhập trên thiết bị này đã kết thúc. Hãy đăng nhập lại.
+Đăng nhập bị gián đoạn.
+Máy chủ này không có đăng nhập bằng thư mục người dùng.
+Không dùng được không gian làm việc. Kiểm tra địa chỉ, chứng chỉ và kết nối.
+Đăng nhập vào không gian làm việc.
+Thư mục người dùng của không gian làm việc không hợp lệ.
+Điều khiển
+âm thanh
+micrô
+bảng nhớ tạm
+tệp và in ấn
+bảng trắng
+ghi hình
+camera
+Chọn một người nhận trong nhóm ở mục Không gian làm việc.
+Nhóm của bạn yêu cầu kết nối cục bộ. Hãy chọn mạng cục bộ trong phần Chia sẻ.
+Bỏ các quyền vượt ngoài chính sách truy cập của người nhận này.
+Quá nhiều màn hình so với chính sách của nhóm.
+Gửi lời mời nhóm thất bại.
+Không gian làm việc không xác nhận chế độ phê duyệt.
+Máy tính này không cho phép người này hỗ trợ khi không có người trực.
+Hỗ trợ khi không có người trực
+%1 đang kết nối qua %2, có thể xem và điều khiển máy tính này.
+%1 đang kết nối qua %2 và có thể xem máy tính này.
+Kết thúc
+Kết thúc hỗ trợ khi không có người trực
+Phản hồi từ không gian làm việc không hợp lệ.
+Trước hết hãy đăng nhập vào không gian làm việc.
+Đặt tên cho máy tính này và chọn ít nhất một nhóm.
+Không lưu được danh sách trên máy tính này.
+Hỗ trợ khi không có người trực đã bị tắt trên máy tính này.
+Máy tính này không còn cho phép lượt kết nối này.
+Đã kết thúc trên máy tính này.
+%1 không còn nhận ra máy tính này. Để dùng hỗ trợ khi không có người trực, hãy đăng nhập lại vào đó tại đây.
+Môi trường desktop ở đó yêu cầu có người chọn màn hình.
+Không chia sẻ được màn hình nào.
+Nhóm yêu cầu mạng cục bộ.
+Thiếu quyền.
+Yêu cầu hỗ trợ khi không có người trực cho %1 đã bị từ chối. %2
+%1 yêu cầu kết nối qua %2. Máy tính này kiểm tra ai đang yêu cầu lượt này trước khi chia sẻ.
+Truy cập máy tính của chính bạn, và của những người khác đồng ý, khi không có ai ở đó. Tính năng này đang tắt cho không gian làm việc này. Quản trị viên hoặc chủ sở hữu có thể bật tại đây.
+Chính sách không gian làm việc
+Cho phép hỗ trợ khi không có người trực trên máy tính mà người dùng đã bật
+Yêu cầu mã xác thực
+Mỗi lượt đều phải có người nhập, nên lượt truy cập không tự trở lại sau khi khởi động lại.
+Lưu chính sách
+Lưu chính sách và kết thúc các lượt không người trực đang diễn ra?
+Cho phép không gian làm việc của tôi hỗ trợ khi không có người trực
+Tên trong không gian làm việc
+Nhóm được kết nối
+Nhóm khác, ghi đúng tên
+Chỉ những người này
+Chỉ những người này (không bắt buộc)
+Cho phép điều khiển bàn phím và chuột
+Chính sách của nhóm chỉ cho phép xem.
+Chính sách của nhóm không cho phép việc này.
+Hãy cập nhật máy chủ Teams để dùng tính năng này.
+Chia sẻ bảng nhớ tạm với họ
+Cho phép họ ghi lại những gì họ thấy
+Cho phép tôi kết nối từ các máy tính khác của tôi bằng tài khoản này
+Trên môi trường desktop Wayland này, truy cập trước khi đăng nhập là phần trả lời. Nó hiển thị màn hình và nhận chuột, bàn phím, nhưng không có bảng nhớ tạm và tệp.
+Khi FluxDesk đang mở ở đây, những người bạn chọn có thể kết nối mà không cần hỏi, kể cả khi không ai đăng nhập vào không gian làm việc. Người được nêu tên cũng phải thuộc một nhóm đã chọn. Một thông báo nêu tên người đang kết nối và có thể kết thúc lượt đó. Tắt mục này sẽ kết thúc ngay lượt đang diễn ra.
+Đặt tên cho máy tính này, rồi chọn nhóm hoặc máy tính của riêng bạn.
+Môi trường desktop này lần nào cũng hỏi chia sẻ màn hình nào. Hãy chia sẻ máy tính này một lần và để môi trường desktop ghi nhớ lựa chọn của bạn.
+Đang lưu…
+Đã lưu. Truy cập trước khi đăng nhập vẫn theo danh sách cũ. Hãy cập nhật trong Khởi động và đăng nhập.
+Đã lưu. Môi trường desktop này vẫn hỏi chia sẻ màn hình nào. Hãy thiết lập truy cập trước khi đăng nhập, hoặc chia sẻ máy tính này một lần và để môi trường desktop ghi nhớ lựa chọn của bạn.
+Đã bật. Không gian làm việc liệt kê máy tính này khi FluxDesk đang mở.
+Danh sách người được kết nối tới đây đã thay đổi kể từ khi thiết lập truy cập trước khi đăng nhập. Hãy cập nhật, nếu không sẽ không kết nối được tới máy tính này sau khi khởi động lại cho đến khi có người đăng nhập.
+Để kết nối tới máy tính này sau khi khởi động lại, trước khi có người đăng nhập, hãy lưu mục này trước rồi thiết lập truy cập trước khi đăng nhập.
+Khởi động và đăng nhập…
+Đang tắt. Lượt đang diễn ra đã kết thúc.
+Đang tắt trên máy tính này. %1
+Máy tính bạn có thể hỗ trợ
+Người
+Người ở đó thấy thông báo nêu tên bạn và có thể kết thúc lượt này.
+Xin quyền bàn phím và chuột
+Trước hết hãy chọn một máy tính.
+Xác nhận danh tính
+Nhập mã xác thực mới của không gian làm việc.
+Đăng nhập lại vào không gian làm việc.
+Máy tính đã từ chối. Có thể máy đang được dùng, hoặc người dùng máy chưa cho phép bạn.
+Máy tính không trả lời. Hãy thử lại sau.
+Dán nhiều dòng
+Dán %1 dòng? Chương trình ở đó có thể chạy từng dòng ngay khi dòng đến.
+Xóa lịch sử
+Phím cảm ứng
+Bàn phím trên màn hình
+%1, giữ cho đến phím tiếp theo
+Mũi tên trái
+Mũi tên lên
+Mũi tên xuống
+Mũi tên phải
+Thêm phím, như F1 và Delete
+Page up
+Page down
+Print screen
+Gửi Ctrl+Alt+Del
+Opt
+Bàn di chuột
+Trực tiếp
+Chạm để di chuyển con trỏ. Chuyển sang chạm trực tiếp
+Chạm tác động ngay tại chỗ chạm. Chuyển sang bàn di chuột
+Truyền quá thời gian chờ.
+Tệp này quá lớn đối với phiên bản FluxDesk trên máy tính kia. Hãy cập nhật FluxDesk ở đó để gửi tệp lớn hơn 1 GiB.
+Chọn một tệp thường đọc được, có tên dùng được trên mọi hệ thống.
+Không tạo được thư mục tạm riêng tư.
+Không đủ dung lượng trống cho %1 (%2).
+Chọn một tệp thường làm đích.
+Không mở được đích lưu.
+Không tạo được thư mục cho tệp nhận được.
+Chọn đích mới cho lượt truyền có thể tiếp tục.
+Không tạo được tệp dở dang ở đây.
+Chọn một tệp dở dang FluxDesk chưa hoàn tất khớp với tệp đang được gửi.
+Không chuẩn bị được tệp dở dang.
+Kết nối đã kết thúc.
+Vượt giới hạn kích thước xem trước.
+Đã hủy truyền.
+Đang nhận
+Đang gửi
+%1 và %2 mục khác
+Đọc tệp thất bại.
+Bên kia đã từ chối hoặc hủy lượt truyền.
+Vị trí tiếp tục không hợp lệ.
+Tệp dở dang không khớp với tệp đang được gửi.
+Xác nhận truyền không hợp lệ.
+Khối tệp nén không hợp lệ.
+Kiểm tra tính toàn vẹn hoặc giao thức truyền thất bại.
+Đã nhận và xác minh.
+Đã lưu và xác minh tệp.
+Đã lưu
+%1 mục trong %2
+Không lưu được vào đích mới.
+Không lưu được tệp.
+Một lần cập nhật trước đã bị gián đoạn, và các tệp của nó không trở về chỗ cũ được: %1
+Không chuẩn bị được %1.
+Bản tải về không khớp mã kiểm tra của bản phát hành.
+Gói này có vẻ không phải là gói của %1.
+Không thể khởi động trình cài đặt.
+ Có thể phần mềm bảo mật đang chặn. Hãy cho phép %1 ở đó rồi thử lại.
+Trình cài đặt kết thúc với mã %1.
+Bản này không được cài từ gói phát hành nên không thể tự thay thế.
+Windows quản lý bản này dưới dạng gói ứng dụng.
+Trước hết hãy chuyển %1 vào thư mục Ứng dụng. Ở đó có một ứng dụng khác trùng tên.
+Bản này nằm trong thư mục mà chỉ quản trị viên mới thay đổi được.
+Các gói của hệ thống hoặc quản trị viên quản lý bản này.
+GitHub không cho biết phiên bản nào mới nhất. Hãy thử lại sau.
+Không liên lạc được GitHub. Kiểm tra kết nối Internet rồi thử lại.
+Không có kết nối.
+Bản cập nhật cần %1 dung lượng trống trong %2, mà chỉ còn %3.
+Máy chủ gửi nhiều hơn mức bản phát hành ghi.
+Kết nối kết thúc sớm.
+GitHub không cung cấp %1 (%2).
+Bản tải về không khớp mã kiểm tra của bản phát hành, cả hai lần. Không có gì thay đổi.
+Phiên bản mới không khởi động được trên máy tính này.
+Quản trị viên phải cho phép thay đổi này. Không có gì thay đổi.
+Quản trị viên phải cho phép thay đổi này.
+Khôi phục phiên bản
+Có bản cập nhật
+Bản cập nhật đã sẵn sàng
+Khởi động lại để cập nhật
+Đang khởi động lại…
+Cập nhật đã dừng
+Tiến trình cập nhật
+Có gì mới
+Tự động kiểm tra
+Hỏi GitHub phiên bản mới nhất vài lần mỗi ngày. Không cài gì trước khi bạn chọn Cập nhật.
+Trang tải xuống
+Đang tìm bản cập nhật…
+Bạn đang dùng phiên bản %1.
+%1 đã là bản mới nhất
+Đã cập nhật lên %1
+Bạn đang dùng phiên bản %1, bản mới nhất.
+Trước đây bạn dùng phiên bản %1. Cài đặt, thiết bị đã lưu và quyền vẫn như bạn để lại.
+Đã có %1
+Bản tải về nặng %1 MB.
+Mở trang tải xuống
+Cập nhật ngay
+Để sau
+%1 Tải phiên bản mới ở đó và đặt vào chỗ bản này. Cài đặt của bạn vẫn giữ nguyên.
+%1 vẫn hoạt động trong lúc cập nhật, và khởi động lại một lần ở cuối khi không ai đang kết nối. Cài đặt, thiết bị đã lưu và quyền vẫn giữ nguyên.
+ Bản này nằm trong thư mục được bảo vệ, nên hệ thống sẽ yêu cầu quản trị viên một lần.
+ Bản này không đến từ bản phát hành. Phiên bản chính thức được cài bên cạnh và từ đó tự cập nhật.
+ Phiên bản mới được đưa vào thư mục Ứng dụng, nơi nó có thể tự cập nhật.
+ Sau đó macOS lại hỏi quyền Ghi màn hình và Trợ năng. Hãy cập nhật khi bạn có thể xem màn hình của máy Mac này mà không cần %1.
+Đang cập nhật lên %1
+Bạn có thể đóng cửa sổ này và làm việc tiếp. Cập nhật vẫn chạy, và huy hiệu ở trên cùng sẽ đưa cửa sổ này trở lại.
+Đang so với mã kiểm tra của bản phát hành.
+Đang chuẩn bị phiên bản mới
+Đang giải nén và thử xem nó có khởi động được trên máy tính này không.
+Việc tải xuống tự tiếp tục từ chỗ đã dừng.
+Đang tải xuống
+%1 trên %2 MB
+%1 MB
+ · %1 MB/s
+ · còn khoảng %1 giây
+ · còn khoảng %1 phút
+Đang kết nối với GitHub.
+%1 đã sẵn sàng
+Trung tâm phần mềm của bạn sẽ cài đặt.
+Mở trong trung tâm phần mềm
+Chọn Cài đặt hoặc Cập nhật ở đó, rồi mở lại %1. Cài đặt của bạn vẫn giữ nguyên.
+Mọi thứ đã chuẩn bị xong. Chỉ còn khởi động lại nhanh.
+Đang chờ cho đến khi không còn ai kết nối
+Đang chờ bạn
+%1 tự khởi động lại ngay khi không còn phiên, lời mời hay câu hỏi nào đang mở.
+Hệ thống của bạn cần quản trị viên trước, nên %1 chờ đến khi bạn chọn Khởi động lại ngay.
+Khởi động lại ngay
+Khởi động lại ngay sẽ kết thúc các phiên đang mở. Máy tính có quyền truy cập đã lưu sẽ tự kết nối lại sau vài giây. Người đến bằng lời mời cần lời mời mới.
+Chờ một chút.
+Đang thay thế phiên bản trước
+Đang khởi động lại
+%1 sẽ trở lại sau vài giây. Nếu phiên bản mới không khởi động được, phiên bản trước sẽ tự quay lại.
+Cập nhật chưa hoàn tất
+Không tìm được bản cập nhật
+Bạn đang dùng phiên bản %1, và nó vẫn hoạt động.
+Đưa phiên bản %1 trở lại
+Bản cập nhật không khởi động được trên máy tính này, nên phiên bản trước đang chạy từ thư mục lưu giữ nó.
+Quản trị viên phải đưa nó về đúng chỗ một lần. Cho đến lúc đó nó vẫn hoạt động bình thường, và cài đặt của bạn không đổi.
+Đưa về chỗ cũ
+Mở tiến trình cập nhật
+%1 %2 đã có. Nhấp để xem có gì mới.
+Hoàn tất cập nhật
+Truy cập trước khi đăng nhập vẫn dùng phiên bản trước. Nhấp để cập nhật cả phần đó.
+Nhấp để xem có gì mới
+Đã có %1 %2
+Nhấp để xem có gì mới và cập nhật.
+%1 %2 không khởi động được trên máy tính này, nên phiên bản %3 đã được khôi phục. Cài đặt của bạn không đổi.
+Thiết bị USB %1:%2
+Một trình điều khiển của máy tính này đang dùng thiết bị.
+Một chương trình khác đang dùng thiết bị.
+Không giành được quyền dùng thiết bị.
+Máy tính này đã lấy lại thiết bị.
+Thiết bị đã rời đi sau khi đặt lại.
+Thiết bị đã bị rút ra.
+Thiết bị đã bị đóng.
+Thiết bị không tự mô tả.
+Thiết bị không phản hồi.
+Dịch vụ USB/IP của máy tính này không phản hồi.
+Dịch vụ USB/IP của máy tính này đã không phản hồi.
+Dịch vụ USB/IP đang giữ thiết bị cho người khác.
+Dịch vụ USB/IP đã trả lời cho một thiết bị khác.
+Dịch vụ USB/IP của máy tính này đã nhả thiết bị.
+Dịch vụ USB/IP của máy tính này đã gửi dữ liệu không hợp lệ.
+%1 đã được gỡ.
+Người kia đã lấy lại %1.
+%1 đã bị rút ra trên máy tính kia.
+Không mở được %1 trên máy tính kia.
+%1 đã được tháo ở đây.
+%1 đã dừng sau quá nhiều yêu cầu.
+Đã chặn %1.
+%1 đã dừng. Các thông điệp USB/IP không hợp lệ.
+%1 đã trở lại máy tính này.
+Người kia đã gỡ %1. Thiết bị đã trở lại máy tính này.
+%1 đã bị rút ra.
+Không chia sẻ được %1.
+%1 đã được tháo trên máy tính kia. Thiết bị đã trở lại máy tính này.
+Hiện máy tính kia không nhận được %1.
+Máy tính kia đã chặn %1.
+Đã đóng chia sẻ USB.
+Thiết bị USB đã dừng. Máy tính kia đã gửi dữ liệu không hợp lệ.
+Thiết bị không còn được kết nối.
+Không chia sẻ được %1. %2
+%1 đã rời đi. %2
+%1 đang được dùng trên máy tính kia cho đến khi bạn ngừng chia sẻ.
+Đã chặn %1. Thiết bị loại %2 không được dùng từ máy tính khác.
+Gỡ một thiết bị USB trước khi nhận thêm thiết bị khác.
+%1 không lấy được cổng cục bộ.
+%1 đã sẵn sàng. Gắn thiết bị bằng lệnh trong mục Thiết bị USB.
+Các chương trình khác ở đây liên tục yêu cầu %1. Thiết bị đã bị gỡ.
+%1 đã được gắn.
+%1 đã dừng. Trình khách USB/IP ở đây đã gửi dữ liệu không hợp lệ.
+Đã chặn %1. Thiết bị tự mô tả là %2.
+một bộ chia cổng
+một thiết bị khác
+nội dung không đọc được
+nhiều hơn những gì nó cung cấp
+bàn phím hoặc chuột
+Người kia đã từ chối %1.
+Thiết bị USB không dùng được trong phiên này.
+Không thể cho máy tính khác mượn thiết bị loại %1.
+Thiết bị đã được chia sẻ.
+Trước hết hãy ngừng chia sẻ một thiết bị khác.
+Kết nối lại để chia sẻ thêm thiết bị.
+Thiết bị có quá nhiều loại giao diện.
+Lệnh gắn thiết bị thất bại. %1
+Không khởi động được lệnh gắn thiết bị.
+Không có thiết bị USB nào cho mượn được. Chia sẻ một thiết bị bằng “sudo usbip bind -b <bus ID>” và dịch vụ usbipd.
+Không có thiết bị USB nào cho mượn được. Chia sẻ một thiết bị bằng “usbipd bind --busid <bus ID>” của usbipd-win.
+Không có thiết bị USB nào cho mượn được.
+Đang chờ câu trả lời của bạn
+Đang chờ người kia
+Đang mở trên máy tính kia
+Đang mở
+Sẵn sàng để gắn
+Đang dùng trên máy tính kia
+Đã gắn
+Thiết bị người kia cho mượn sẽ hiện ở đây. Bạn quyết định từng thiết bị. Chương trình ở đây dùng được thiết bị đã gắn cho đến khi bạn gỡ hoặc phiên kết thúc.
+Cho máy kia mượn một thiết bị của máy tính này. Thiết bị rời khỏi máy này cho đến khi bạn ngừng chia sẻ hoặc phiên kết thúc. Bàn phím, chuột và bộ chia cổng vẫn ở đây.
+Máy tính này không có trình khách USB/IP nào mà FluxDesk biết. Gắn được thiết bị trên Linux và Windows.
+Chưa cho mượn gì.
+Quyết định…
+Gắn ngay
+Không có lệnh gắn thiết bị ở đây.
+Lệnh gắn
+Bản FluxDesk này không cho mượn được thiết bị USB.
+Đang tìm thiết bị…
+Ở lại máy tính này.
+Chương trình ở đây dùng được thiết bị cho đến khi bạn gỡ hoặc phiên kết thúc.
+Đây là một ổ đĩa. Tệp trên đó có thể gây hại cho máy tính này, nên chỉ mở những gì bạn tin cậy. %1
+Đây là một bộ điều hợp mạng. Nó có thể chuyển lưu lượng mạng của máy tính này. %1
+Thiết bị này có thể gõ và di chuyển con trỏ ở đây. %1
+Thiết bị USB
+Người kia cho mượn “%1” (%2). Dùng trên máy tính này?
+Dùng
+Đã đề nghị cho mượn %1. Người kia quyết định.
+Máy tính kia có thể đọc, sửa và xóa mọi thứ trên “%1”.
+Máy tính kia nhận được “%1” và mạng phía sau nó.
+“%1” có thể gõ và di chuyển con trỏ trên máy tính kia.
+Cho mượn thiết bị USB
+Máy tính này không dùng được thiết bị trong lúc đang cho mượn.
+Cho mượn
+Đang chờ khung hình đầu tiên…
+Phiên %1
+Điện thoại
+Màn hình
+Bảng nhớ tạm, tệp và tin nhắn
+Không dùng được màn hình ảo
+Toàn màn hình
+Tắt tiếng
+Micrô
+Mic đang bật  ·  Dừng
+Camera đang bật  ·  Dừng
+Một ngón tay di chuyển con trỏ
+Chạm là nhấp tại chỗ bạn chạm
+Cài đặt video
+Kéo để di chuyển khung nhìn
+Vừa toàn bộ màn hình
+Lấp đầy cửa sổ
+Điểm ảnh thực  ·  1:1
+Tốc độ khung hình  ·  %1 fps
+Giới hạn của máy chia sẻ
+Hiệu năng
+Thống kê luồng
+Ngắt mọi màn hình trong phiên này
+FluxDesk  /  Phiên %1  /  %2  ·  %3 × %4  ·  %5
+  ·  Nhập đến %1 phiên
+  ·  Mic đang bật
+  ·  Camera đang bật
+Hình ảnh  ·  %1
+Kích thước đầy đủ
+%1 Mbps
+Nút chuột phải
+Nút chuột giữa
+Ứng dụng gần đây
+Thông báo
+Tăng âm lượng
+Giảm âm lượng
+Khóa điện thoại
+Màn hình ảo mới vừa với màn hình của bạn
+Nếu không, chúng có 1920 × 1080 điểm ảnh, nhẹ hơn cho máy tính chậm.
+Gỡ màn hình ảo này
+Gỡ một màn hình ảo
+Sắp xếp màn hình…
+Cho biết các màn hình của máy tính kia nằm cạnh nhau thế nào, và màn hình nào là chính.
+Chuyển cửa sổ này đến
+Hiện hoặc ẩn màn hình
+Chọn %1
+Theo dõi ở đó
+Khi chỉ xem một màn hình, chuyển sang màn hình đang có hoạt động.
+Không gì cả
+Con trỏ
+Cửa sổ đang dùng
+Xếp kề trên màn hình này	%1
+Trải ra mọi màn hình
+Hiện dưới dạng thẻ trong một cửa sổ
+Độ phân giải
+Khớp với cửa sổ này
+Yêu cầu máy chia sẻ dùng độ phân giải lấp đầy cửa sổ này mà không co giãn.
+Khôi phục ban đầu
+Máy tính đã kết nối
+Phiên %1  /  %2  ·  %3
+Màn hình %1%2   ·   %3   ·   %4 × %5
+Hiện dưới dạng thẻ
+Nhiều màn hình có thể dùng chung một cửa sổ, mỗi màn hình một thẻ.
+Mở màn hình mới trên
+Một màn hình còn chỗ
+Màn hình có ít cửa sổ FluxDesk nhất. Các cửa sổ đang mở giữ nguyên chỗ.
+%1 cửa sổ
+1 cửa sổ
+Không gian làm việc của bạn đã tắt mã nguồn chung.
+Máy chia sẻ có thể bật Chia sẻ tệp trong phần Chia sẻ trước khi kết nối.
+Mở Tệp cho phiên này (%1)
+Nhập × %1  ·  Dừng
+Micrô  ·  Đang gửi
+Micrô  ·  Đang nhận
+Micrô  ·  Đã thu hồi
+Camera  ·  Đang dùng
+Camera  ·  Sẵn sàng
+Thoát toàn màn hình
+Camera đang bật
+%1 đang dùng màn hình này
+Máy tính kia không phản hồi. Hình này không còn trực tiếp.
+ Nhấn Esc để thoát toàn màn hình.
+Máy chia sẻ đã chuyển phiên này sang chỉ xem.
+VP9, do bộ xử lý ở đó tạo ra
+Máy tính kia đang giữ chuột của bạn. Nhấn %1 để lấy lại.
+Kéo để đánh dấu trên màn hình từ xa. Nhấn Escape để quay lại.
+Dùng tay cầm của tôi ở đó
+Trò chơi trên máy tính kia thấy tay cầm của máy này khi cửa sổ này ở phía trước.
+Dùng bố cục bàn phím của máy này cho văn bản
+Ctrl, Alt, Esc, Tab, các phím mũi tên và bàn phím trên màn hình ở cuối cửa sổ này.
+Chạm để di chuyển con trỏ
+Giống bàn di chuột: kéo để di chuyển con trỏ và chạm để nhấp tại vị trí con trỏ. Tắt: chạm vào chỗ bạn muốn nhấp.
+Giữ chuột trong trò chơi
+Khi một chương trình ẩn con trỏ để xoay góc nhìn, chuột ở lại trong cửa sổ này và gửi quãng di chuyển.
+Giữ chuột ngay	%1
+Hiện chữ ngay khi bạn gõ
+Khi kết nối chậm, chữ hiện ra trước khi máy tính kia trả lời.
+Tự động · Khớp phím tắt
+Bàn phím PC · Ctrl cho phím tắt
+Bàn phím Apple · Command cho phím tắt
+Alt+Tab, phím Windows và Command+Tab
+Gửi sang bên kia khi toàn màn hình
+Luôn gửi sang bên kia
+Giữ ở máy tính này
+Gửi F11
+Ctrl+Alt+Del trong Remote Desktop…
+Windows tự xử lý Ctrl+Alt+Del trên màn hình đăng nhập của nó. Nếu máy tính kia đang chạy một phiên Windows Remote Desktop, trước hết hãy chọn cửa sổ của phiên đó. Gửi Ctrl+Alt+End đến phiên đó?
+Đổi phím trên màn hình này
+Đặt lại mọi ánh xạ phím
+Control của Windows / Mac
+Mở Windows security trên máy tính kia? Chia sẻ màn hình có thể dừng cho đến khi màn hình nền được mở khóa.
+Windows security
+Một số màu giữ nguyên. Máy tính kia không báo hồ sơ màu cho mọi màn hình.
+Bàn phím và chuột ở đó đã bị chặn. Người ở đó vẫn thấy màn hình.
+Không chặn được bàn phím và chuột ở đó. Máy Mac đó phải cho phép FluxDesk trong Trợ năng và Ghi màn hình.
+Không chặn được bàn phím và chuột ở đó. Nhật ký trên máy tính đó cho biết lý do.
+Không chặn được bàn phím và chuột ở đó. Hãy thiết lập lại trong Cài đặt, Khởi động và đăng nhập trên máy đó.
+Có người ở đó đã lấy lại bàn phím và chuột.
+Bàn phím và chuột ở đó đã hoạt động trở lại.
+Môi trường desktop ở đó hỏi chia sẻ màn hình nào. Hình ảnh sẽ hiện khi có người trả lời.
+Chế độ riêng tư đang bật. Màn hình ở đó bị tối, bàn phím và chuột ở đó bị chặn.
+Chế độ riêng tư không bật được. Người ở đó có thể thấy màn hình. Máy Mac đó phải cho phép FluxDesk trong Trợ năng và Ghi màn hình.
+Chế độ riêng tư không bật được. Người ở đó có thể thấy màn hình. Nhật ký trên máy tính đó cho biết lý do.
+Chế độ riêng tư không bật được. Người ở đó có thể thấy màn hình. Hãy thiết lập lại trong Cài đặt, Khởi động và đăng nhập trên máy đó.
+Chế độ riêng tư đã kết thúc. Người ở đó có thể thấy màn hình.
+Chế độ riêng tư đang tắt. Người ở đó có thể thấy màn hình.
+Bạn chỉ xem được điện thoại này. Để bạn dùng được, chủ máy phải bật điều khiển trong FluxDesk ở đó.
+Tắt máy tính kia?
+Khởi động lại máy tính kia ở chế độ an toàn có mạng?
+Khởi động lại máy tính kia?
+Người ở đó phải cho phép. Chương trình ở đó có thể mất công việc chưa lưu.
+Không ai kết nối được cho đến khi máy được bật lại.
+Chế độ an toàn chỉ khởi động trình điều khiển cơ bản. Lần khởi động lại sau đó sẽ trở lại bình thường.
+Máy tính đã lưu sẽ mở lại phiên này khi máy đó hoạt động trở lại.
+Tay cầm %1 đang chơi trên máy tính kia.
+FluxDesk · Công cụ phiên %1
+Máy chia sẻ không cho phép bảng nhớ tạm, tệp hay tin nhắn trong phiên này.
+Duyệt tệp chia sẻ
+Đánh dấu màn hình này
+Con trỏ laser
+Bút mờ dần
+Làm tối các màn hình ở đó và chặn bàn phím, chuột ở đó. Máy tính sẽ khóa khi phiên này kết thúc.
+Chặn bàn phím và chuột ở đó
+Người ở đó vẫn thấy màn hình. Họ có thể lấy lại bàn phím và chuột bằng cách giữ Esc trong ba giây.
+Màu HDR
+Màn hình hiển thị HDR ở đó được truyền với màu 10 bit. Máy tính này hiển thị HDR khi có thể.
+Khớp màu của máy chia sẻ
+Hiện màu màn hình của máy tính kia đúng như ở đó, theo hồ sơ màu của chúng. Tốn thời gian bộ xử lý cho mỗi hình.
+Nguồn
+Khởi động lại…
+Tắt máy…
+Khởi động lại ở Chế độ an toàn có mạng…
+Cho người ở đó xem máy tính này thay vì xem máy của họ.
+%1 thêm một micrô cho chương trình khác trên máy Mac này.
+%1 gỡ micrô của nó dành cho chương trình khác khỏi máy Mac này.
+Máy tính không hoàn tất bắt tay VNC trong %1 giây.
+Máy tính đã đóng kết nối VNC.
+Kết nối VNC mã hóa thất bại: %1
+Kết nối VNC thất bại: %1
+ Bản cập nhật chứa một hình chữ nhật %1 cỡ %2 × %3 tại %4,%5 trên màn hình %6 × %7.
+ SHA-256 được đưa ra %1, đã tin cậy %2.
+%1 Có thể có người đang chặn kết nối. FluxDesk đã không đăng nhập.
+Không mã hóa được cho RSA-AES.
+Máy chủ VNC đã gửi dữ liệu mã hóa bị hỏng hoặc giả mạo.
+Máy chủ VNC vẫn gửi dữ liệu trong khi lẽ ra phải chờ câu trả lời của bạn.
+Máy tính này không phản hồi giống máy chủ VNC.
+Máy chủ VNC này dùng phiên bản giao thức không được hỗ trợ.
+Máy chủ VNC này yêu cầu cách đăng nhập mà trình xem này không hỗ trợ.
+Máy chủ VNC này chỉ cung cấp phiên bản VeNCrypt cũ.
+Máy chủ VNC không chấp nhận VeNCrypt 0.2.
+Máy chủ VNC đã gửi danh sách phương thức VeNCrypt không hợp lệ.
+Máy chủ VNC đã gửi câu trả lời không hợp lệ trước TLS.
+Máy chủ VNC không khởi động được TLS.
+Máy chủ VNC đã gửi dữ liệu không mong đợi trước khi TLS bắt đầu.
+Khóa RSA của máy chủ VNC có độ dài không được hỗ trợ là %1 bit.
+Máy chủ VNC đã gửi khóa RSA không hợp lệ.
+Máy tính này trước đây đã chứng minh danh tính bằng chứng chỉ hợp lệ, nhưng giờ lại đưa ra một khóa lạ.
+Máy tính này đưa ra khóa khác với khóa bạn đã tin cậy.
+Khóa RSA, %1 bit\nNhư các trình xem VNC khác hiển thị: %2\n\nVân tay SHA-256:\n%3
+Máy chủ VNC đã gửi dữ liệu trao đổi khóa RSA-AES không hợp lệ.
+Không khởi động được mã hóa RSA-AES.
+Không xác minh được bắt tay RSA-AES. Có thể có người đang can thiệp vào kết nối.
+Máy chủ VNC yêu cầu một kiểu đăng nhập RSA-AES không xác định.
+ · khóa bạn đã tin cậy
+ · chỉ phần đăng nhập được mã hóa
+Máy chủ VNC đã từ chối kết nối
+Đăng nhập VNC thất bại
+Máy chủ VNC đưa ra tham số đăng nhập không dùng được.
+Đăng nhập VNC thất bại. Hãy kiểm tra mật khẩu.
+Máy chủ VNC đã gửi tên màn hình nền không hợp lệ.
+Máy tính này trước đây đã chứng minh danh tính, nhưng giờ chỉ đưa ra kiểu kết nối không chứng minh được.
+Máy chủ VNC này sẽ nhận mật khẩu không mã hóa (VeNCrypt Plain), trình xem này từ chối việc đó.
+Máy chủ VNC này yêu cầu cách đăng nhập mà trình xem này không hỗ trợ. Hãy bật VeNCrypt có TLS, RSA-AES hoặc mật khẩu VNC trên máy chủ, hoặc kết nối qua đường hầm SSH.
+Máy tính này trước đây dùng mã hóa, nhưng giờ không cung cấp nữa.
+Đã hủy vì máy tính không cung cấp mã hóa.
+Máy chủ không gửi chứng chỉ nào.
+Chứng chỉ của máy chủ VNC không hợp lệ: %1
+Máy tính này trước đây đã chứng minh danh tính bằng chứng chỉ hợp lệ, nhưng lần này thì không.
+Máy tính này đưa ra chứng chỉ khác với chứng chỉ bạn đã tin cậy.
+Chứng chỉ cho: %1\nCấp bởi: %2\nHiệu lực từ %3 đến %4\nVấn đề: %5\n\nVân tay SHA-256:\n%6
+Bạn không tin cậy khóa của máy tính.
+Bạn không tin cậy chứng chỉ của máy tính.
+Máy chủ VNC đưa ra trao đổi khóa yếu (Diffie-Hellman %1 bit).
+ · chưa xác minh danh tính
+ · chứng chỉ bạn đã tin cậy
+ · chứng chỉ đã xác minh
+Không chuẩn bị được trao đổi khóa RSA-AES.
+Không chuẩn bị được đăng nhập Apple Remote Desktop.
+RSA-AES cho phép tên tài khoản và mật khẩu mỗi thứ tối đa 255 byte.
+Máy chủ VNC đã gửi dữ liệu không mong đợi trong lúc đăng nhập RSA-AES.
+Máy chủ VNC báo kích thước màn hình không được hỗ trợ là %1 × %2.
+Không đủ bộ nhớ cho màn hình từ xa.
+Máy chủ VNC đã gửi thông điệp bảng nhớ tạm không hợp lệ.
+Máy chủ VNC đã gửi hơn 1 MiB văn bản bảng nhớ tạm.
+Máy chủ VNC đã gửi thông điệp không được hỗ trợ (loại %1).
+Máy chủ VNC đã vẽ ra ngoài màn hình từ xa.
+Máy chủ VNC dùng kiểu mã hóa hình mà trình xem này không yêu cầu (%1).
+Hình chữ nhật VNC không hợp lệ.
+Máy chủ VNC đã sao chép từ bên ngoài màn hình từ xa.
+Máy chủ VNC đã gửi quá nhiều hình chữ nhật RRE.
+Một hình chữ nhật RRE nằm ngoài vùng của nó.
+Một hình chữ nhật Hextile nằm ngoài ô của nó.
+Một hình chữ nhật ZRLE lớn hơn mức vùng của nó cho phép.
+Không bắt đầu được giải nén ZRLE.
+Một hình chữ nhật ZRLE giải nén vượt ra ngoài vùng của nó.
+Máy chủ VNC đã gửi dữ liệu ZRLE bị hỏng (zlib %1: %2).
+Máy chủ VNC đã gửi dữ liệu ZRLE bị hỏng (còn %1 trên %2 byte, %3 đầu ra).
+Máy chủ VNC đã gửi dữ liệu ZRLE không hợp lệ (%1).
+Bản dựng này không có ZRLE.
+Máy chủ VNC đã gửi con trỏ quá lớn.
+Máy chủ VNC đã gửi một bản cập nhật vẽ lại màn hình của nó quá nhiều lần.
+Máy chủ VNC đã gửi văn bản bảng nhớ tạm không hợp lệ.
+VNC · %1
+Khi bật, văn bản mới sao chép sẽ chuyển sang bảng nhớ tạm bên kia. FluxDesk ghi nhớ lựa chọn của bạn cho máy tính này.
+Quên danh tính đã lưu
+Chỉ khi chứng chỉ hoặc khóa của máy tính được thay có chủ ý.
+Có mã hóa, nhưng danh tính máy tính này chưa được xác minh. Cách này ngăn được nghe lén, nhưng không ngăn được người có khả năng chặn kết nối.
+Không mã hóa. VNC gửi màn hình, phím bấm và bảng nhớ tạm ở dạng nguyên. Chỉ dùng bên trong VPN hoặc qua đường hầm SSH đến 127.0.0.1.
+Quên chứng chỉ hoặc khóa cùng kiểu mã hóa mà FluxDesk ghi nhớ cho %1?\n\nChỉ làm việc này nếu bạn biết chứng chỉ hoặc khóa của máy tính đã được thay. Lần kết nối sau sẽ yêu cầu bạn kiểm tra vân tay mới.
+Đã quên. Mở lại VNC để kiểm tra danh tính mới của máy tính.
+ Danh tính máy tính chưa được xác minh, nên người chặn kết nối có thể nhận được thông tin đăng nhập này.
+Máy tính này yêu cầu tên tài khoản và mật khẩu. Không lưu gì cả.%1
+Mật khẩu VNC
+Mật khẩu VNC cho %1. Không lưu gì cả.%2
+Kết nối VNC không mã hóa
+%1 chỉ cung cấp VNC không mã hóa. Bất kỳ ai trên đường mạng giữa hai máy tính đều có thể xem màn hình và những gì bạn gõ, và có thể thử dò ra mật khẩu VNC từ dữ liệu bắt được.\n\nChỉ tiếp tục bên trong VPN hoặc mạng riêng mà bạn tin cậy. Để bảo vệ phiên, hãy bật VeNCrypt có TLS trên máy đó, hoặc chuyển tiếp cổng VNC qua đường hầm SSH và kết nối đến 127.0.0.1.
+Kết nối trong VPN của tôi
+Kiểm tra danh tính của máy tính
+Không có gì trên máy này bảo đảm rằng bạn đã đến đúng %1. Hãy so vân tay bên dưới với vân tay hiển thị trên máy đó, và chỉ tiếp tục nếu khớp. Sau đó FluxDesk ghi nhớ cho %2 và từ chối vân tay khác.
+Phê duyệt camera một lần trên máy tính kia. Ở đó sẽ cần quản trị viên.
+Camera chưa được thiết lập trên máy tính kia. Thử lại trong Cài đặt, Camera, ở đó.
+Chương trình trên máy tính kia không dùng được camera từ đây. Nhật ký của máy đó cho biết lý do.
+Máy tính kia không còn dùng camera của bạn.
+Chọn “%1” làm camera trong chương trình ở đó. Camera của bạn bật khi được dùng.
+Một chương trình ở đó đang thấy camera của bạn
+Sẵn sàng. Camera tắt cho đến khi chương trình ở đó dùng
+Đang chờ phê duyệt trên máy tính kia
+Chưa thiết lập trên máy tính kia
+Không thể trên máy tính kia
+Dùng camera của tôi ở đó
+Không có kết quả. Thử tên khác hoặc xóa bộ lọc.
+Thời điểm
+Hết hạn
+Lần báo cáo cuối
+Báo cáo
+Lịch hẹn
+Tìm trong mọi cột
+Xuất hoạt động
+JSON (*.json)
+Xuất thất bại
+Văn bản và hình ảnh trong bảng nhớ tạm
+Tệp và in PDF
+Bảng trắng và đánh dấu trực tiếp
+Lưu video, âm thanh hoặc ảnh chụp
+Âm thanh hệ thống
+Micrô
+Hỗ trợ bằng camera
+Đã lấy ra đến %1. Hãy trả lại khi dùng xong. FluxDesk không lưu bí mật này.
+Bí mật
+Đã sao chép. FluxDesk sẽ xóa bảng nhớ tạm sau 30 giây.
+Cộng tác
+Chọn những gì được phép cho lần chia sẻ sau. Tệp được lưu vào nơi được thả, hoặc Tải xuống > FluxDesk. Hình ảnh cần được chấp nhận. Văn bản và hình ảnh đã sao chép được chuyển theo cả hai chiều khi bảng nhớ tạm đang bật.
+Hỗ trợ bằng camera · mỗi người tự bật camera của mình
+Khóa máy tính này khi phiên kết thúc
+Khi đó ai ngồi ở đây cũng phải đăng nhập lại. Nếu mất kết nối, máy sẽ khóa sau 20 giây.
+ phút
+Không giới hạn cục bộ
+Văn bản hiển thị (không bắt buộc)
+Thời hạn lời mời
+Thời lượng phiên
+Thời gian chờ khi không hoạt động
+Hình mờ
+Thời gian rảnh tính từ lần nhập từ xa hoặc thao tác cộng tác cuối. Chỉ xem cũng tính là rảnh. Giới hạn và hình mờ bắt buộc của nhóm được ưu tiên.
+Không gian làm việc FluxDesk
+Ngắt mọi phiên trước khi chuyển không gian làm việc.
+ · Phòng ban: %1
+Không gian làm việc cá nhân
+Chưa phân nhóm
+Đang liên hệ không gian làm việc…
+Khóa không gian làm việc mới
+Gửi khóa riêng này cho người nhận qua kênh tin cậy. Bạn không thể lấy lại khóa.
+Nhập máy chủ của nhóm. Dùng khóa riêng của bạn, hoặc mở đăng nhập một lần và dán khóa tạm thời vào đây.
+Khóa không gian làm việc hoặc khóa SSO dùng một lần
+Mã xác thực 6 chữ số, nếu được bật
+Dùng chứng chỉ thiết bị (.p12 hoặc .pfx) cho lần đăng nhập này
+Duy trì đăng nhập trên máy tính này
+Tham gia không gian làm việc
+Chọn chứng chỉ thiết bị
+PKCS #12 (*.p12 *.pfx)
+Chứng chỉ thiết bị
+Mật khẩu chứng chỉ cho %1
+Đăng nhập một lần
+Dán khóa dùng một lần từ trình duyệt trong vòng 90 giây.
+Đăng nhập bằng thư mục người dùng
+Trước hết hãy nhập máy chủ của nhóm.
+Tên người dùng thư mục cho %1
+Mật khẩu thư mục cho %1
+Khóa của bạn không bao giờ được lưu. Không gian làm việc quyết định phiên đăng nhập kéo dài bao lâu và có thể kết thúc nó bất cứ lúc nào.
+Ngắt các phiên đang hoạt động để chuyển không gian làm việc.
+Tự quản lý nhóm của mình? Hướng dẫn Teams đi kèm trình bày cách cài máy chủ, vai trò và chính sách.
+Từ
+Chỉ cục bộ
+Chọn một lời mời để kết nối.
+Không có lời mời nào đang chờ. Làm mới để kiểm tra lại.
+Phiên trong không gian làm việc
+Máy chia sẻ
+Người nhận
+Khách qua trình duyệt
+Chia sẻ với khách qua trình duyệt
+Kết thúc phiên đã chọn
+Kết thúc phiên
+Rút lại lời mời này hoặc kết thúc phiên này?
+Mỗi khóa xác định một người hoặc một máy trạm. Chọn người nhận để chia sẻ thiết bị này.
+Nhóm truy cập
+Vai trò
+Chia sẻ với người đã chọn
+Trước hết hãy chọn thành viên khác.
+Chọn thành viên khác để nhắn tin.
+Trò chuyện đã bị tắt đối với liên hệ này.
+Tin nhắn · %1
+Không gian làm việc lưu 100 tin nhắn cuối của cặp này. Đừng gửi bí mật và lời mời ở đây.
+Thêm thành viên
+Thu hồi
+Đổi khóa
+Dùng nhà cung cấp danh tính của bạn để quản lý tài khoản này.
+Thu hồi khóa
+Đổi khóa mới
+Thu hồi khóa của %1 và kết thúc các phiên của họ?
+Đổi khóa của %1 và kết thúc các phiên của họ?
+Sửa quyền truy cập
+ ngày
+Không hết hạn
+Quyền truy cập từ bây giờ
+Mọi nhóm
+Phòng ban (nhóm)
+Người xem và khách có thể xem, trò chuyện và vẽ khi được phép. Thành viên có thể chia sẻ máy. Thay đổi quyền truy cập sẽ thay thời hạn và kết thúc các phiên đang hoạt động.
+Đây là các thiết bị tự khai báo trong nhóm truy cập của bạn. Báo cáo gần đây không đồng nghĩa với được truy cập. Hãy nhờ chủ sở hữu gửi lời mời.
+Đánh thức qua máy chủ nhóm
+Đánh thức thiết bị
+Gửi yêu cầu đánh thức cho %1 trên mạng của máy chủ?
+Đã gửi gói tin. Hỏi người dùng thiết bị để xác nhận máy đã khởi động.
+Thiết bị
+Phiên bản
+Tình trạng
+Tải danh bạ để xem các thiết bị đã đăng ký.
+Tải thiết bị
+%1 · %2 · %3 luồng · %4 màn hình
+%1%2 / %3 MiB trống · %4 · Qt %5 · Kernel %6 · %7
+Sắp hết chỗ · 
+Gần đây
+Đã cũ · %1
+%1 đang hiển thị · giới hạn %2 thiết bị · %3 đã cũ hoặc sắp hết chỗ. Di chuột để xem chi tiết.
+Báo cả dung lượng đĩa thư mục chính, kernel, Qt và ấn bản cho chủ sở hữu và quản trị viên
+Báo cả phần cứng, phần mềm đã cài, tình trạng cập nhật và cài đặt bảo mật
+Được gửi cùng các lần báo cáo, tối đa 15 phút một lần, hoặc khi có thay đổi.
+Cho phép bảo trì đã được duyệt từ không gian làm việc này
+Chỉ chẩn đoán
+Bảo trì
+Cho phép bảo trì
+Cho phép quản trị viên chạy tập lệnh bảo trì đã ký, cài gói phần mềm đã ký và chạy quy trình đã ký trên thiết bị này khi FluxDesk đang chạy? Chẩn đoán chỉ thu thập thông tin.
+Đã cho phép. Thiết bị này kiểm tra công việc đã duyệt mỗi phút khi FluxDesk đang chạy.
+Ngừng cho phép
+Công việc nền đang tắt trên thiết bị này.
+Lịch sử công việc
+Các công việc chạy trên thiết bị này được liệt kê ở đây.
+Đăng ký thiết bị này
+Chia sẻ tên gọi, hệ điều hành, kiến trúc, số luồng CPU, số màn hình và phiên bản ứng dụng với không gian làm việc của bạn.\nBáo cáo mỗi phút cho đến khi bạn đăng xuất. Mục đăng ký vẫn còn cho đến khi bị xóa.\n\nTên gọi của thiết bị
+Không có thông tin ổ đĩa. Tắt báo cáo tình trạng để đăng ký.
+Phản hồi đăng ký không hợp lệ.
+Đã đăng ký, có báo cáo tình trạng cho lần đăng nhập này.
+Đã đăng ký. Việc báo cáo đang bật cho lần đăng nhập này.
+ Đang thu thập danh mục thiết bị.
+Ngừng báo cáo
+Xóa mục đăng ký
+Ngừng báo cáo và xóa mục đăng ký đã chọn?
+Hỗ trợ · %1
+%1 · %2 · %3\nHạn trả lời đầu tiên %4   ·   Lịch hẹn %5
+Đã đóng
+Đã phản hồi
+Quá hạn
+Tải lại
+%1%2
+ · đã đặt %1
+Lịch
+Xuất lịch hẹn
+Lịch (*.ics)
+Được lưu trong không gian làm việc. Đừng ghi bí mật vào đây.
+Chẩn đoán
+FluxDesk %1 · %2 · %3 · %4 luồng · %5 màn hình · %6 GiB trống trên ổ hệ thống
+Soạn chi tiết hệ thống ở đây để xem lại. Gửi bằng Trả lời.
+Trả lời
+Giao việc và xóa lịch đã đặt
+Nhập các sửa đổi lịch…
+Chọn các lịch hẹn đã sửa
+Không nhập được
+Hãy dùng bản xuất hiện tại của phiếu này với cùng ID sự kiện và giờ UTC theo bước 30 phút.
+Các lịch hẹn này đã khớp.
+Thay lịch hẹn của phiếu này bằng các giờ bắt đầu (giờ địa phương) sau?\n
+Xem lại sửa đổi lịch
+ tuần
+Một lần
+Lặp lại mỗi bảy ngày vào cùng giờ UTC.
+Đặt 30 phút (giờ địa phương)
+Gửi đánh giá
+Chủ đề ngắn, không kèm bí mật hay liên kết mời
+Cao
+Khẩn
+Thấp
+Yêu cầu trợ giúp
+Mỗi thành viên tối đa %1 yêu cầu đang mở.
+Liên hệ quản trị viên để được hỗ trợ.
+Mức ưu tiên
+Người yêu cầu
+Giao cho
+Đánh giá %1/5
+Không cấp quyền truy cập. Giờ theo địa phương.
+Trao đổi
+Giao cho tôi
+Đóng yêu cầu
+Kho bí mật
+Lấy ra thông tin đăng nhập với lý do nêu rõ. Mỗi lần lấy đều được ghi nhật ký và bí mật chỉ hiện trong cửa sổ này.
+Đích
+Chưa có thông tin đăng nhập nào được chia sẻ với bạn.
+Đang tải thông tin đăng nhập…
+Đang chờ phê duyệt
+Thông tin đăng nhập
+Lý do
+Đã yêu cầu
+Không có yêu cầu nào đang chờ bạn.
+Phản hồi từ kho bí mật không hợp lệ.
+Đã lấy ra đến %1
+Yêu cầu %1
+Đang được dùng
+Cần phê duyệt
+Có sẵn
+Số thông tin đăng nhập: %1. Bí mật không bao giờ được lưu trên thiết bị này.
+Lấy ra
+Lấy ra %1
+Lý do ghi vào nhật ký kiểm tra
+Nhập lý do để lấy thông tin đăng nhập này.
+Đã yêu cầu phê duyệt. Hãy lấy lại sau khi quản trị viên phê duyệt.
+Trả lại
+Đã trả lại.
+Phê duyệt
+Từ chối
+Đã phê duyệt yêu cầu.
+Đã từ chối yêu cầu.
+Được phép trong chia sẻ của nhóm
+Yêu cầu hình mờ cho người xem
+Thời lượng (phút)
+Rảnh (phút, 0 là tắt)
+Từ (UTC)
+Đến (UTC)
+Khung giờ truy cập hằng ngày. Không tính giờ kết thúc. Chỉ chủ sở hữu thay đổi được chính sách này.
+Lưu chính sách nhóm
+Cập nhật chính sách
+Lưu chính sách và kết thúc mọi phiên cùng lời mời của nhóm?
+Người thực hiện
+Hành động
+Chi tiết
+500 sự kiện mới nhất. Di chuột để xem đầy đủ.
+Báo cáo sử dụng
+Mức sử dụng của nhóm
+Lượt phê duyệt
+Người xem
+Số giây
+Số màn hình cao nhất
+Chọn khoảng thời gian rồi chạy báo cáo.
+Xuất JSON
+Chạy báo cáo
+Không có lượt phê duyệt nào trong khoảng này.
+Số giây được tính từ lúc phê duyệt đến lần kiểm tra quyền thành công cuối cùng.
+Tải nhật ký kiểm tra
+Qua FluxDesk
+Qua FluxDesk, bằng tài khoản
+Cấu hình OpenSSH
+Đã lưu ở đây
+Được bảo vệ
+Tiêu chuẩn
+Sự kiện
+Ghi chú riêng
+Chưa có hoạt động. Các kết nối và lượt chia sẻ đã hoàn tất sẽ hiện ở đây khi bật lịch sử.
+Lọc theo ngày, sự kiện, thiết bị hoặc ghi chú
+Lưu 500 sự kiện cuối
+Sửa ghi chú
+Ghi chú phiên
+Ghi chú cục bộ, không chứa bí mật
+Lịch sử đã thay đổi. Hãy chọn lại sự kiện.
+Không lưu được ghi chú.
+Xóa lịch sử cục bộ
+Xóa mọi hoạt động và ghi chú cục bộ?
+Không xóa được lịch sử.
+Lập chỉ mục 500 bản ghi mới nhất trên thiết bị này
+Quên sẽ xóa mục cục bộ và giữ lại tệp. Xem lại dọn dẹp sẽ bỏ qua các tệp được bảo vệ, bị mất hoặc đã thay đổi.
+Tệp cục bộ
+Lưu giữ
+Bản ghi mới sẽ hiện ở đây khi bật lập chỉ mục.
+Lọc theo ngày, tệp, định dạng hoặc trạng thái bảo vệ
+Hiện thư mục
+Bản ghi đã bị di chuyển, thay đổi hoặc không còn dùng được.
+Các bản ghi đã thay đổi. Hãy chọn lại tệp.
+Không cập nhật được chỉ mục bản ghi.
+Bảo vệ
+Bỏ bảo vệ
+Lưu trữ bản sao…
+Trước hết hãy chọn một bản ghi.
+Chọn thư mục lưu trữ cục bộ hoặc đã gắn
+Lưu trữ bản ghi
+Sao chép %1 đến %2? Người có quyền vào thư mục đó có thể đọc bản ghi. Dọn dẹp cục bộ sẽ giữ nguyên bản sao này.
+Các bản ghi đã thay đổi. Làm mới rồi chọn lại.
+Đang sao chép và xác minh bản ghi…
+Lưu trữ thất bại. Kiểm tra bản ghi, thư mục và các bản sao đã có.
+Đã xác minh bản lưu trữ · %1
+Hủy tải lên kho lưu trữ
+Lưu trữ vào không gian làm việc
+Kho lưu trữ của không gian làm việc không nhận tệp .%1.
+Tải một bản sao của %1 lên kho lưu trữ %2? Người có quyền truy cập kho lưu trữ trong không gian làm việc có thể tải xuống.
+Đang tải lên kho lưu trữ của không gian làm việc… %1%
+Đã lưu trữ. Không gian làm việc đã xác minh bản tải lên.
+Đang kiểm tra bản ghi trước khi tải lên…
+Thời gian lưu giữ
+Giữ tất cả
+Xem lại dọn dẹp
+Không có bản ghi nguyên vẹn nào đủ điều kiện dọn dẹp.
+Xem lại việc dọn bản ghi
+Chuyển %1 bản ghi này vào thùng rác của hệ thống? Gồm cả các tệp đang bị bộ lọc tìm kiếm ẩn.
+Chuyển vào thùng rác
+Các bản ghi đã thay đổi. Hãy xem lại việc dọn dẹp.
+Đã chuyển %1 vào thùng rác. Bỏ qua %2.
+Không cập nhật được chỉ mục.
+Terminal, tệp và cổng trên mọi máy tính có máy chủ SSH. Các máy tính FluxDesk đã lưu không cần địa chỉ, và không cần máy chủ hay tài khoản nếu đã được cho phép.
+Địa chỉ
+ssh me@server.example.org
+Địa chỉ hoặc lệnh SSH
+Nhập một địa chỉ, ví dụ me@server.example.org.
+Chưa có kết nối nào. Nhập địa chỉ ở trên, hoặc chọn Kết nối mới để lưu một kết nối.
+Lọc theo tên, địa chỉ hoặc nhóm
+Đã lưu một bản sao ở đây. Cấu hình OpenSSH của bạn vẫn giữ nguyên.
+Xóa kết nối
+Xóa %1? Mật khẩu đã lưu cho nó cũng bị xóa.
+Không xóa được kết nối này.
+Đã sao chép. Dán vào %1 để dùng máy tính này với ssh, scp, git và trình soạn thảo.
+Đã tạo %1. Nửa công khai đang ở trong bảng nhớ tạm.
+Mở terminal
+Mở tệp
+Sửa…
+Xóa…
+Tạo khóa…
+Máy tính không có FluxDesk
+Mở chúng bằng VNC hoặc Windows Remote Desktop, hoặc đánh thức chúng qua mạng.
+Địa chỉ MAC
+Tên máy chủ hoặc IP
+ID máy chia sẻ
+Chưa có gì ở đây. Máy tính có FluxDesk không cần danh sách này: hãy kết nối bằng mã.
+Tìm theo tên, nhóm hoặc địa chỉ
+Sửa máy tính
+Đặt tên cho máy và địa chỉ của nó trên mạng. Địa chỉ MAC chỉ dùng để đánh thức máy.
+studio.example.org hoặc 192.168.1.20
+Không bắt buộc · 32 chữ số thập lục phân
+ID máy chia sẻ tin cậy
+Nhập tên máy tính.
+Nhập địa chỉ MAC hợp lệ hoặc để trống.
+Dùng tên máy chủ hoặc IPv4 và cổng không bắt buộc, không kèm URL hay thông tin đăng nhập.
+Kiểm tra 32 chữ số của ID máy chia sẻ tin cậy.
+Danh sách máy tính đã thay đổi. Xem lại danh sách rồi thử lại.
+Không lưu được máy tính.
+Mở bằng
+Trước hết hãy sửa máy tính để lưu ID máy chia sẻ đã xác minh.
+Kết nối bằng liên kết đã ký
+Dán lời mời mới đã ký cho ID máy chia sẻ %1
+Thiếu chữ ký hoặc ID không khớp. Không kết nối.
+Danh sách máy tính đã thay đổi. Hãy chọn lại mục.
+Xóa máy tính đã lưu này?
+Không xóa được máy tính.
+Dành cho máy Mac đã bật Chia sẻ màn hình, và các máy chủ VNC khác
+Trước hết hãy sửa máy tính và lưu địa chỉ của nó.
+Đã mở trình xem VNC.
+Windows Remote Desktop
+Trong FluxDesk
+Đã mở trình khách RDP.
+Ứng dụng Windows Remote Desktop
+VNC trong ứng dụng khác
+Dùng ứng dụng mà hệ thống của bạn có cho việc này
+Mở trình khách của hệ thống
+Mở %1 cho %2 trong một ứng dụng riêng? Việc xác thực, quyền và bảo mật kết nối của ứng dụng đó sẽ được áp dụng.
+Trong Remote Desktop, Ctrl+Alt+End mở Windows security (Ctrl+Alt+Del).
+Đã mở trong ứng dụng khác. Tiếp tục trong cửa sổ của nó.
+Máy tính của bạn không có ứng dụng cho việc này.
+Đăng nhập vào Windows
+Trước hết hãy lưu tên hoặc địa chỉ của máy Windows.
+Đăng nhập Windows
+Mở %1 trong ứng dụng Windows Remote Desktop của bạn?
+Hãy cài trình khách Remote Desktop tương thích để đăng nhập vào Windows.
+Liên kết FluxDesk đã ký…
+Đối chiếu liên kết với ID máy chia sẻ bạn đã lưu
+Đánh thức
+Để đánh thức, trước hết hãy sửa máy tính và lưu địa chỉ MAC của nó.
+Đã yêu cầu máy thức dậy. Đợi một phút.
+Không liên lạc được mạng.
+Ký lời mời Cá nhân
+Kèm cùng một ID công khai trong mọi lời mời Cá nhân từ hồ sơ Windows và ấn bản này.
+Việc ký sẽ tạo một ID cục bộ
+Không cập nhật được ID thiết bị được bảo vệ.
+Quên ID
+Quên ID này
+Xóa khóa ký này? Các lối tắt đã lưu trên máy khác sẽ cần ID mới.
+Không xóa được ID thiết bị.
+OK
+&Không
+&Có
+Hủy bỏ
+Đặt lại
+Thử lại
+Khôi phục mặc định
+Bỏ qua
+Khô&ng cho tất cả
+Lưu tất cả
+Bỏ thay đổi
+Có cho &tất cả
+Hiện chi tiết...
+Ẩn chi tiết...
+Ẩn ứng dụng khác
+Tùy chọn...
+Dịch vụ
+Ẩn %1
+Hiện tất cả
+&Cắt
+&Sao chép
+&Làm lại
+&Hoàn tác
+&Dán
+Chọn tất cả
+Sao chép địa chỉ &liên kết
+Bước &xuống
+Bước &lên
+&Chọn tất cả
+Nhập giá trị:
+&Mở
+&Lưu
+Hiện 
+Bạn có chắc muốn xóa '%1' không?
+Danh sách vị trí và dấu trang
+&Tên tệp:
+Thư mục mới
+Thư mục cha
+&Thư mục mới
+Tìm trong:
+Tạo thư mục mới
+Loại tệp:
+Tìm thư mục
+Hiện tệp ẩ&n
+Lưu thành
+Thanh bên
+Xem dạng danh sách
+C&họn
+&Xóa
+Mọi tệp (*)
+Mọi tệp (*)
+Thư mục
+Đổ&i tên
+Không xóa được thư mục.
+Thư mục:
+Tiến
+Tiến tới
+Đi đến thư mục cha
+Vị trí gần đây
+Quay lại
+Chuyển sang dạng xem chi tiết
+Tạo thư mục mới
+Xem chi tiết
+Chuyển sang dạng xem danh sách
+Loại
+Máy tính của tôi
+Ngày sửa đổi
+Xem trước khi in
+In
+Vừa trang
+Phóng to
+Ngang
+Thu nhỏ
+Vừa chiều rộng
+Dọc
+Thiết lập trang
+Thiết lập trang
+Hiện tổng quan mọi trang
+Trang đầu
+Trang cuối
+Hiện từng trang
+Xuất ra PDF
+Trang trước
+Trang sau
+Hiện hai trang đối diện
+Không tìm thấy máy chủ
+Kết nối bị từ chối
+Kết nối quá thời gian chờ
+Đang cố kết nối trong khi một kết nối đang được thiết lập
+Socket chưa được kết nối
+Thao tác socket quá thời gian chờ
+Không liên lạc được mạng
+Thao tác trên socket không được hỗ trợ
+Loại proxy không hợp lệ cho thao tác này
+Thao tác mạng quá thời gian chờ
+Máy chủ từ xa đã đóng kết nối
+Bộ mô tả socket không hợp lệ
+Không liên lạc được máy chủ
+Loại giao thức không được hỗ trợ
+Gói dữ liệu quá lớn để gửi
+Mạng ngắt kết nối khi đặt lại
+Cố dùng socket IPv6 trên nền tảng không hỗ trợ IPv6
+Không nhận được thông điệp
+Không có quyền
+Không ghi được
+Một socket khác đang lắng nghe trên cùng cổng
+Không gửi được thông điệp
+Địa chỉ liên kết đã được dùng
+Lỗi mạng
+Thao tác socket không được hỗ trợ
+Thao tác trên đối tượng không phải socket
+Không khởi tạo được socket quảng bá
+Lỗi không xác định
+Không khởi tạo được socket không chặn
+Địa chỉ được bảo vệ
+Địa chỉ không dùng được
+Lỗi tạm thời
+Hết tài nguyên
+Kết nối bị phía bên kia đặt lại
+Chưa cung cấp tên máy chủ
+Loại địa chỉ không xác định
+Tên máy chủ không hợp lệ
